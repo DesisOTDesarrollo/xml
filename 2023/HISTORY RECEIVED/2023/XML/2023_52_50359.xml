@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" version="1.0"> <SetDTE ID="IDf384b58a762a492fb858c0e6457edbbe"><Caratula version="1.0">    <RutEmisor>78178530-K</RutEmisor>    <RutEnvia>4883806-5</RutEnvia>    <RutReceptor>77783690-0</RutReceptor>    <FchResol>2014-08-22</FchResol>    <NroResol>80</NroResol>    <TmstFirmaEnv>2023-08-23T17:46:17</TmstFirmaEnv>      <SubTotDTE><TpoDTE>52</TpoDTE><NroDTE>1</NroDTE></SubTotDTE></Caratula><DTE version="1.0"><Documento ID="D052F50359">
+<!-- DTE vs. 2.1.77-->
+<Encabezado>
+<IdDoc>
+<TipoDTE>52</TipoDTE>
+<Folio>50359</Folio>
+<FchEmis>2023-08-23</FchEmis>
+<IndTraslado>6</IndTraslado>
+<TpoTranVenta>1</TpoTranVenta>
+<FmaPago>2</FmaPago>
+</IdDoc>
+<Emisor>
+<RUTEmisor>78178530-K</RUTEmisor>
+<RznSoc>ROLAND VORWERK Y CIA LTDA</RznSoc>
+<GiroEmis>DISTRIBUIDORA</GiroEmis>
+<Acteco>465909</Acteco>
+<DirOrigen>AV.EINSTEIN 840</DirOrigen>
+<CmnaOrigen>RECOLETA</CmnaOrigen>
+<CiudadOrigen>SANTIAGO</CiudadOrigen>
+<CdgVendedor>000000000</CdgVendedor>
+</Emisor>
+<Receptor>
+<RUTRecep>77783690-0</RUTRecep>
+<CdgIntRecep>77783690</CdgIntRecep>
+<RznSocRecep>DOLPHIN MEDICAL SPA</RznSocRecep>
+<GiroRecep>VENTA AL POR MAYOR NO ESPECIALIZADA</GiroRecep>
+<CorreoRecep>e_intercambio_empresas@gsuite.cl</CorreoRecep>
+<DirRecep>CALLAO 2970 OF 806 2970</DirRecep>
+<CmnaRecep>LAS CONDES</CmnaRecep>
+<CiudadRecep>SANTIAGO</CiudadRecep>
+<CiudadPostal>8320000</CiudadPostal>
+</Receptor>
+<Transporte>
+<DirDest>CALLE CLUB HIPICO 4676 BODEGA B1.6 NUCLEO OCHAGAVIA</DirDest>
+<CmnaDest>PEDRO AGUIRRE CERDA</CmnaDest>
+<CiudadDest>SANTIAGO</CiudadDest>
+</Transporte>
+<Totales>
+<MntTotal>0</MntTotal>
+</Totales>
+</Encabezado>
+<Detalle>
+<NroLinDet>1</NroLinDet>
+<CdgItem>
+<TpoCodigo>INT1</TpoCodigo>
+<VlrCodigo>TRASLADO</VlrCodigo>
+</CdgItem>
+<NmbItem>FLETE</NmbItem>
+<DscItem>RETIRAR MOPA SECA 90CM AVION C/MANGO VIRUTEX PRO</DscItem>
+<QtyItem>1</QtyItem>
+<UnmdItem>unid</UnmdItem>
+<MontoItem>0</MontoItem>
+</Detalle>
+<TED version="1.0"><DD><RE>78178530-K</RE><TD>52</TD><F>50359</F><FE>2023-08-23</FE><RR>77783690-0</RR><RSR>DOLPHIN MEDICAL SPA</RSR><MNT>0</MNT><IT1>FLETE</IT1><CAF version="1.0"><DA><RE>78178530-K</RE><RS>ROLAND VORWERK Y COMPANIA LIMITADA</RS><TD>52</TD><RNG><D>31101</D><H>61100</H></RNG><FA>2021-05-18</FA><RSAPK><M>wbLTC5tTQz36tQEpVOJlEAjmUg+LsYuJszDCQF+EKtlHa+LYnlzmbvjYAWCkm+ZOB9xeQ6DZxrd6QEBUQ/ogAw==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">cMeDSNEa8xRG8B8AN1yiTK5PU92cMgfhVZvEkEHrVk4hZwlCPeRA7Bv5LbfBc8NxDAevCmPxjGveP0w1a0wu+Q==</FRMA></CAF><TSTED>2023-08-23T12:32:44</TSTED></DD><FRMT algoritmo="SHA1withRSA">h0JCZ3VVvdTufzAICHO262A0h/WNBnG/wl1vGU2gCNAViM2VoTXsKMdwuhFp1pF/YLcw76lvuo26H9JdX9VR7w==</FRMT></TED><TmstFirma>2023-08-23T12:32:44</TmstFirma></Documento><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI="#D052F50359"><Transforms><Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>4NNg6kXoG5P1q0VGFzrZB6Ttuek=</DigestValue></Reference></SignedInfo><SignatureValue>wQSWEohNcojVqXViTDaE9mDxy7HdHSz2WEEAXVNHetByCsJmOxfUaFk0z2mh7dukSqPCJTj9YLYREs8MUjWlu0Zg/ftIslJ+WOTHUgcXDQ9qkT2nMiSm8pVjj5dg3ZtlZvKq9jp5rsHCkrDSLBrzb+oughYMFnDBTkEHFAEr7oo99zIycD5yVOx/rIg6NLcBXHBE3PjOBin0eytiucbrvtyjJuEgmNMm3+VmWqPwxeLI51t4pSwbIC5p2Np1XS7wyd8Rclb9u7V+VkqV+2ZOHZBAxXQ2JRXNU9IquSetrA1BmKd22t2qddobnUnBPCoSrWN4/mcEsd0Npy/un5X8Cw==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>2yzTPUuYnB4j3u/cWwGMdu00pEk4OVD+g7a0kgZ6NiT5HyGXmOSczCY9SqpgpsWikVypf3cEhYdALAD7zAAVTmfA5zOJ/Ia06fGpZEcqkLKqhNkE+2IbUKWhhNAD5JEkYxu16kOADp6R/2S4FEqVDVWiFD2itQ2gdqRYchf2bq3VOl7FXMoM1i1YAT8EcVterVQslvA4hhqh2sob7yoWHp1FF5c2SfFxuh4bFhS9g7hj20LLgQrLfZcg4xDcVtMXtPDfAnvQvZ3Eno7BrSiHptwMrMlruFqlS+8E1ubDWxeWYOS/yZW+ZtlVYgTYY8ssc7WvnWtxTEeVuVzAvRzNkw==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIIBzCCBe+gAwIBAgIKQMMu/wABAAIQTDANBgkqhkiG9w0BAQsFADCBvzELMAkGA1UEBhMCQ0wx
+HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE
+ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMR4wHAYDVQQD
+ExVFLUNFUlRDSElMRSBDQSBGRVMgMDIxJjAkBgkqhkiG9w0BCQEWF3NjbGllbnRlQGUtY2VydGNo
+aWxlLmNsMB4XDTIyMDcxMzIxMDkyOVoXDTI1MDcxMjIxMDkyOVowggECMQswCQYDVQQGEwJDTDEq
+MCgGA1UECAwhUkVHScOTTiBNRVRST1BPTElUQU5BIERFIFNBTlRJQUdPMREwDwYDVQQHEwhTYW50
+aWFnbzEiMCAGA1UEChMZUk9MQU5EIFZPUldFUksgWSBDSUEgTFREQTFHMEUGA1UECxM+RElTVFJJ
+QlVJRE9SQSBBUlRJQ1VMT1MgREUgRVNDUklUT1JJTyBBU0VPIENPTVBVVEFDSU9OIFkgT1RST1Mx
+IzAhBgNVBAMTGlJPTEFORE8gVk9SV0VSSyBNQVRURU5TT0hOMSIwIAYJKoZIhvcNAQkBFhNIUk9K
+QVNAT0ZGSUNFUFJPLkNMMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2yzTPUuYnB4j
+3u/cWwGMdu00pEk4OVD+g7a0kgZ6NiT5HyGXmOSczCY9SqpgpsWikVypf3cEhYdALAD7zAAVTmfA
+5zOJ/Ia06fGpZEcqkLKqhNkE+2IbUKWhhNAD5JEkYxu16kOADp6R/2S4FEqVDVWiFD2itQ2gdqRY
+chf2bq3VOl7FXMoM1i1YAT8EcVterVQslvA4hhqh2sob7yoWHp1FF5c2SfFxuh4bFhS9g7hj20LL
+gQrLfZcg4xDcVtMXtPDfAnvQvZ3Eno7BrSiHptwMrMlruFqlS+8E1ubDWxeWYOS/yZW+ZtlVYgTY
+Y8ssc7WvnWtxTEeVuVzAvRzNkwIDAQABo4ICvTCCArkwggFfBgNVHSAEggFWMIIBUjCCAU4GCCsG
+AQQBw1IFMIIBQDA9BggrBgEFBQcCARYxaHR0cHM6Ly93d3cuZS1jZXJ0Y2hpbGUuY2wvcG9saXRp
+Y2FzLXktcHJhY3RpY2FzLzCB/gYIKwYBBQUHAgIwgfEege4ARQBsACAAcgBlAHMAcABvAG4AZABl
+AHIAIABlAHMAdABlACAAZgBvAHIAbQB1AGwAYQByAGkAbwAgAGUAcwAgAHUAbgAgAHIAZQBxAHUA
+aQBzAGkAdABvACAAaQBuAGQAaQBzAHAAZQBuAHMAYQBiAGwAZQAgAHAAYQByAGEAIABkAGEAcgAg
+AGkAbgBpAGMAaQBvACAAYQBsACAAcAByAG8AYwBlAHMAbwAgAGQAZQAgAGMAZQByAHQAaQBmAGkA
+YwBhAGMAaQDzAG4ALgAgAFAAbwBzAHQAZQByAGkAbwByAG0AZQBuAHQAZQAsMB0GA1UdDgQWBBSP
+DfgYGEEzCuVbQEhhNQ3cxt3CaDALBgNVHQ8EBAMCBPAwIwYDVR0RBBwwGqAYBggrBgEEAcEBAaAM
+FgowNDg4MzgwNi01MB8GA1UdIwQYMBaAFHTWIbP0WugtfLtZBmND72m0OpMEMEAGA1UdHwQ5MDcw
+NaAzoDGGL2h0dHA6Ly9jcmwuZWNlcnRjaGlsZS5jbC9FLUNFUlRDSElMRUNBRkVTMDIuY3JsMD0G
+CCsGAQUFBwEBBDEwLzAtBggrBgEFBQcwAYYhaHR0cDovL29jc3BmZXMuZWNlcnRjaGlsZS5jbC9v
+Y3NwMDwGCSsGAQQBgjcVBwQvMC0GJSsGAQQBgjcVCIHd0k2X1DqGiZ0Gh4jOb4OvzGBFhtLsCIbH
+yn0CAWQCAQcwIwYDVR0SBBwwGqAYBggrBgEEAcEBAqAMFgo5NjkyODE4MC01MA0GCSqGSIb3DQEB
+CwUAA4ICAQBgn75n+gCyor4Dw2eAWnEsBUHBSUV0Cf5jJ2zJzJe15ZbPVCFFSODnDlYHl95tkxQX
+aXIafd/HzoLJfLPn7Ckbc5IUsDYrLaMEqGki6BeUQFpQDkoJF8Tr3fPShCCubYr5R+Tl8yxTAx58
+jQf7Z7Hc9xKKoKIsC29epz5Xa+Z/G/M6KR/LCqUljwiFAFrPjMapcaoJA2BL2oy3CZqjkVFyrnx9
+rsxpPDXMb5iF5J6ZNerknMCWuBKSab8B0dLQ82NJm4jJr9dcraLBuLVbyxE3e8PEMAjbMGVpbD/Z
+t/hxESbAa9djQB70zyBYKmJhXp2R1CpNSkI7ZNsGMxlQ5kBZzq02tCWZJZL16VSvhD9dLdL+PVhm
+aGyjK4z7f3NWbC3D7IoV/CmqBJGmIjo64mLI2RzlrqyXrxU4uV3gD14Y5BaeT11l6uO/X+LdJc1v
+1PCuT5+UisQp5WDady8yGc+ofH1cq9Cx24mAkPZphK+a1XJA/hVjtF3d2YAp85hTMem+uJH150bb
+VxtzwOksSHqml2JvBsSsrKiawBZJWMcev7/R5qGiBKg60UaDIq9EBzq4WboTldlgF31XkepnHfMf
+p5r3mU3DzL1OCdPCGcE+i6epSsbRTE2XEUCZqqFjMANAmkCIQSIjBlyVviU4UliMzN6WPaEI/E+d
+MvpTNVCQ0w==</X509Certificate></X509Data></KeyInfo></Signature></DTE></SetDTE></EnvioDTE>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd">
+<SetDTE ID="IDb7cce2acbc6e462d8a187a9a5d417d54">
+<Caratula version="1.0">
+<RutEmisor>99520000-7</RutEmisor>
+<RutEnvia>13272698-1</RutEnvia>
+<RutReceptor>77783690-0</RutReceptor>
+<FchResol>2010-04-01</FchResol>
+<NroResol>61</NroResol>
+<TmstFirmaEnv>2021-11-02T20:33:02</TmstFirmaEnv>
+
+<SubTotDTE><TpoDTE>33</TpoDTE><NroDTE>1</NroDTE></SubTotDTE></Caratula>
+<DTE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0">
+      <Documento ID="T33F12967385">
+        <Encabezado>
+          <IdDoc>
+            <TipoDTE>33</TipoDTE>
+            <Folio>12967385</Folio>
+            <FchEmis>2021-11-02</FchEmis>
+            <TipoDespacho>1</TipoDespacho>
+            <FmaPago>1</FmaPago>
+            <TermPagoGlosa>SS Prepago</TermPagoGlosa>
+            <FchVenc>2021-11-02</FchVenc>
+          </IdDoc>
+          <Emisor>
+            <RUTEmisor>99520000-7</RUTEmisor>
+            <RznSoc>COPEC S.A.</RznSoc>
+            <GiroEmis>Distribuidora de Combustibles, Servicio Carga Eléctrica y Exportación</GiroEmis>
+            <CorreoEmisor>emisionfacturas@copec.cl</CorreoEmisor>
+            <Acteco>466100</Acteco>
+            <Sucursal>FACTURERA CUPON INTE</Sucursal>
+            <CdgSIISucur>064222945</CdgSIISucur>
+            <DirOrigen>El Bosque Norte 0211 / Av. Isidora Goyenechea 2915, Piso 20</DirOrigen>
+            <CmnaOrigen>Las Condes</CmnaOrigen>
+          </Emisor>
+          <Receptor>
+            <RUTRecep>77783690-0</RUTRecep>
+            <CdgIntRecep>77783690-0</CdgIntRecep>
+            <RznSocRecep>DOLPHIN MEDICAL SPA</RznSocRecep>
+            <GiroRecep>COM DE INSUMOS MEDICOS</GiroRecep>
+            <Contacto>LAS CONDES</Contacto>
+            <CorreoRecep>jcid@dolphinmedical.cl;jvaras@dolphinmedical.cl;</CorreoRecep>
+            <DirRecep>LAS CONDES</DirRecep>
+            <CmnaRecep>LAS CONDES</CmnaRecep>
+            <DirPostal>CALLAO 2970 OF 806 PROVIDENCIA SANT</DirPostal>
+            <CmnaPostal>LAS CONDES</CmnaPostal>
+          </Receptor>
+          <Totales>
+            <MntNeto>175435</MntNeto>
+            <MntExe>0</MntExe>
+            <TasaIVA>19</TasaIVA>
+            <IVA>33333</IVA>
+            <ImptoReten>
+              <TipoImp>28</TipoImp>
+              <TasaImp>1</TasaImp>
+              <MontoImp>1</MontoImp>
+            </ImptoReten>
+            <MntTotal>200000</MntTotal>
+          </Totales>
+        </Encabezado>
+        <Detalle>
+          <NroLinDet>1</NroLinDet>
+          <CdgItem>
+            <TpoCodigo>INT1</TpoCodigo>
+            <VlrCodigo>311</VlrCodigo>
+          </CdgItem>
+          <NmbItem>PETROLEO DIESEL GRADO B NU 1202</NmbItem>
+          <QtyItem>280</QtyItem>
+          <Subcantidad>
+            <SubQty>111.52950</SubQty>
+            <SubCod>IEV-|Fecha corte:03/11/2021</SubCod>
+          </Subcantidad>
+          <Subcantidad>
+            <SubQty>80.21400</SubQty>
+            <SubCod>IEF|Fecha corte:03/11/2021</SubCod>
+          </Subcantidad>
+          <Subcantidad>
+            <SubQty>715.00000</SubQty>
+            <SubCod>PBase</SubCod>
+          </Subcantidad>
+          <Subcantidad>
+            <SubQty>200000</SubQty>
+            <SubCod>SubTotal</SubCod>
+          </Subcantidad>
+          <UnmdItem>LT</UnmdItem>
+          <PrcItem>626.55357</PrcItem>
+          <CodImpAdic>28</CodImpAdic>
+          <MontoItem>175435</MontoItem>
+        </Detalle>
+        <SubTotInfo>
+          <NroSTI>1</NroSTI>
+          <GlosaSTI>IEF|28|Total DTE|FCorte:2021-11-03</GlosaSTI>
+          <SubTotNetoSTI>22460</SubTotNetoSTI>
+        </SubTotInfo>
+        <SubTotInfo>
+          <NroSTI>2</NroSTI>
+          <GlosaSTI>IEV-|28|Total DTE|FCorte:2021-11-03</GlosaSTI>
+          <SubTotNetoSTI>31228</SubTotNetoSTI>
+        </SubTotInfo>
+        <TED version="1.0">
+          <DD>
+            <RE>99520000-7</RE>
+            <TD>33</TD>
+            <F>12967385</F>
+            <FE>2021-11-02</FE>
+            <RR>77783690-0</RR>
+            <RSR>DOLPHIN MEDICAL SPA</RSR>
+            <MNT>200000</MNT>
+            <IT1>PETROLEO DIESEL GRADO B NU 1202</IT1>
+            <CAF version="1.0">
+              <DA>
+                <RE>99520000-7</RE>
+                <RS>COMPANIA DE PETROLEOS DE CHILE COPEC SA</RS>
+                <TD>33</TD>
+                <RNG>
+                  <D>12938201</D>
+                  <H>12998200</H>
+                </RNG>
+                <FA>2021-09-22</FA>
+                <RSAPK>
+                  <M>0Xv3YbAPaLRAXEa8fdStItg/Xua2CU4RLdHb6htLWhwff6PJrHsq26IFdw2bEOkcYJnJff4d4r7g2Mff/LmUOQ==</M>
+                  <E>Aw==</E>
+                </RSAPK>
+                <IDK>300</IDK>
+              </DA>
+              <FRMA algoritmo="SHA1withRSA">ZSLP33gmZixhAKq1hb0RoCR/Tf8UzWJMt+zHBu6ysaF9IXKr4yx2SzyyHGC30zKfUZNLT3A3UGVd/x10mK0U3w==</FRMA>
+            </CAF>
+            <TSTED>2021-11-02T19:39:56</TSTED>
+          </DD>
+          <FRMT algoritmo="SHA1withRSA">HYpfLNkjTCjHVdjgMqrbtoaUt2D68Bgc2onOQikxmFqHEYbNYOJM18K/b2lVtvghC0UR2JTGy5y3
+PYBxyIZtig==</FRMT>
+        </TED>
+        <TmstFirma>2021-11-02T19:39:56</TmstFirma>
+      </Documento>
+      <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+	<SignedInfo>
+		<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+		<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+		<Reference URI="#T33F12967385">
+			<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+			<DigestValue>pqAee4zUG/7Rxii41A5AByREcZw=</DigestValue>
+		</Reference>
+	</SignedInfo>
+	<SignatureValue>gq3PY4BdDylWhsvDdStBaxdumkrIsItKq4+vgTuNDMTM0ikipOLD44c2JtRZUshwGFiUg8Wt3jTp
+Qcm51bpPeBeja15VTi0ERitHw2kNpIL+23PhBhmraK4TPH6HGtgF+WFWNC12djyOxx1jSzKm8YN9
+nkx+jZvYj8e8xkdltMKh+jVRDHDJcHuyba89B9FpuYJ7x/1BP+brsUHA6qBPCvw26oQFTcYPJAq5
+dYD/CmylyYpwDxpm/+ku5U1ImJ/lm+9lQflIe34s6GY0M+M8/fGebzQOuwqCAAoHeewlfIIMesxr
+dap/NJN/4LC3VgK3BzH4lUsz4yzWCFKX6KNpeg==</SignatureValue>
+	<KeyInfo>
+		<KeyValue>
+			<RSAKeyValue>
+				<Modulus>2DP4jo+vvNvK7kTQaYV1hxAevFF70LOvo+XDjPQKVrooAwa33Bg4Q76HGGOvFJQgk6G/KC+PJPde
+8wArPmNdwMElAqF1YotRHEx4/85mmFJiu67LDhrw6yJDS1dl73cKF57a38k6Si2O3ooQzpCoOtqm
+zl9M3b/G0rT+yCujnnxn0AcQNFrbZtrvJiC8JDGnTL111QkNCznzbS4ZnZd+iNf8m7/77gPjIgG4
++8PEPDhfHMDhn+CP1xpsXgrO+4qPfrxqPHdewgQf7UFTiyMiddwrDVS5le9qyf9G4DWKm5warUmi
+LVw1TyUWsHCi9NfJXcvmHbiT4fkf401CiRxTvQ==</Modulus>
+				<Exponent>AQAB</Exponent>
+			</RSAKeyValue>
+		</KeyValue>
+		<X509Data>
+			<X509Certificate>MIIGczCCBVugAwIBAgIDBdZEMA0GCSqGSIb3DQEBCwUAMIGmMQswCQYDVQQGEwJDTDEYMBYGA1UE
+ChMPQWNlcHRhLmNvbSBTLkEuMUgwRgYDVQQDEz9BY2VwdGEuY29tIEF1dG9yaWRhZCBDZXJ0aWZp
+Y2Fkb3JhIENsYXNlIDIgUGVyc29uYSBOYXR1cmFsIC0gRzQxHjAcBgkqhkiG9w0BCQEWD2luZm9A
+YWNlcHRhLmNvbTETMBEGA1UEBRMKOTY5MTkwNTAtODAeFw0yMTA1MTkxNTE5MDRaFw0yNDA1MTkx
+NTE5MDRaMIGMMQswCQYDVQQGEwJDTDEYMBYGA1UEDBMPUEVSU09OQSBOQVRVUkFMMSswKQYDVQQD
+EyJTRVJHSU8gR0FCUklFTCBWSUxMQUdSQSBWSUxMQUxPQk9TMSEwHwYJKoZIhvcNAQkBFhJzdmls
+bGFncmFAY29wZWMuY2wxEzARBgNVBAUTCjEwNzEzMzU1LTAwggEiMA0GCSqGSIb3DQEBAQUAA4IB
+DwAwggEKAoIBAQDYM/iOj6+828ruRNBphXWHEB68UXvQs6+j5cOM9ApWuigDBrfcGDhDvocYY68U
+lCCTob8oL48k917zACs+Y13AwSUCoXVii1EcTHj/zmaYUmK7rssOGvDrIkNLV2XvdwoXntrfyTpK
+LY7eihDOkKg62qbOX0zdv8bStP7IK6OefGfQBxA0Wttm2u8mILwkMadMvXXVCQ0LOfNtLhmdl36I
+1/ybv/vuA+MiAbj7w8Q8OF8cwOGf4I/XGmxeCs77io9+vGo8d17CBB/tQVOLIyJ13CsNVLmV72rJ
+/0bgNYqbnBqtSaItXDVPJRawcKL018ldy+YduJPh+R/jTUKJHFO9AgMBAAGjggLAMIICvDAfBgNV
+HSMEGDAWgBRlpas+P8i2UW0Rfl/DCgfmQ6AItjAdBgNVHQ4EFgQUyTnensJUuQMkK4hzkLzMHDyM
+S8QwCwYDVR0PBAQDAgTwMB0GA1UdJQQWMBQGCCsGAQUFBwMCBggrBgEFBQcDBDARBglghkgBhvhC
+AQEEBAMCBaAwgfUGA1UdIASB7TCB6jCB5wYIKwYBBAG1awIwgdowMQYIKwYBBQUHAgEWJWh0dHBz
+Oi8vYWNnNC5hY2VwdGEuY29tL0NQUy1BY2VwdGFjb20wgaQGCCsGAQUFBwICMIGXMBYWD0FjZXB0
+YS5jb20gUy5BLjADAgEJGn1FbCB0aXR1bGFyIGhhIHNpZG8gdmFsaWRhZG8gZW4gZm9ybWEgb25s
+aW5lLCBxdWVkYW5kbyBoYWJpbGl0YWRvIGVsIENlcnRpZmljYWRvIHBhcmEgdXNvIHRyaWJ1dGFy
+aW8sIHBhZ29zLCBjb21lcmNpbyB5IG90cm9zLjBaBgNVHRIEUzBRoBgGCCsGAQQBwQECoAwWCjk2
+OTE5MDUwLTigJAYIKwYBBQUHCAOgGDAWDAo5NjkxOTA1MC04BggrBgEEAcEBAoEPaW5mb0BhY2Vw
+dGEuY29tMF0GA1UdEQRWMFSgGAYIKwYBBAHBAQGgDBYKMTA3MTMzNTUtMKAkBggrBgEFBQcIA6AY
+MBYMCjEwNzEzMzU1LTAGCCsGAQQBwQECgRJzdmlsbGFncmFAY29wZWMuY2wwRwYIKwYBBQUHAQEE
+OzA5MDcGCCsGAQUFBzABhitodHRwczovL2FjZzQuYWNlcHRhLmNvbS9hY2c0L29jc3AvQ2xhc2Uy
+LUc0MD8GA1UdHwQ4MDYwNKAyoDCGLmh0dHBzOi8vYWNnNC5hY2VwdGEuY29tL2FjZzQvY3JsL0Ns
+YXNlMi1HNC5jcmwwDQYJKoZIhvcNAQELBQADggEBALLJWhKm/7tE2A/ThYK4AjqtxfsMuB1460vp
+cQiFs6bedSjnXlK4RSD0+kAPpNMim5xeykX2gtfaWjz9FANBA4YrO7j9Pjrxxyhlj8f/RgMJ+gfl
+5gSPiqINeSHHdwftCKocwtiBXMdvLOFBuEj787puElbR1Z6ul6K/v9M0p6oonrCRYF2NnzL7G376
+6CA76Uf21xWcO+j0LM8Lv2MLKWfBiQ3El0z5Q3ctsdtUbDpovqzTjLyAoJQDfbiMGvkqq54sqlKV
+WngsBMb2hBT5n/dbcI4RhjrPGLIyBbxDBIiFfhVHvlgkxpvO12Hm+mgl74GuPNpczWOAho3K0lab
+tlY=</X509Certificate>
+		</X509Data>
+	</KeyInfo>
+</Signature>
+    </DTE></SetDTE>
+</EnvioDTE>

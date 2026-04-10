@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioBOLETA version="1.0" xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioBOLETA_v11.xsd">
+  <SetDTE ID="SETDTE1a696c53f92e4b5da48c7c7df088ca24">
+    <Caratula version="1.0">
+      <RutEmisor>77783690-0</RutEmisor>
+      <RutEnvia>77783690-0</RutEnvia>
+      <RutReceptor>60803000-K</RutReceptor>
+      <FchResol>2014-08-22</FchResol>
+      <NroResol>80</NroResol>
+      <TmstFirmaEnv>2023-09-29T09:30:16</TmstFirmaEnv>
+      
+    <SubTotDTE><TpoDTE>39</TpoDTE><NroDTE>1</NroDTE></SubTotDTE></Caratula>
+    
+  <DTE version="1.0">
+      <Documento ID="F6102T39">
+        <Encabezado>
+          <IdDoc>
+            <TipoDTE>39</TipoDTE>
+            <Folio>6102</Folio>
+            <FchEmis>2023-09-29</FchEmis>
+            <IndServicio>3</IndServicio>
+            <FchVenc>2023-09-29</FchVenc>
+          </IdDoc>
+          <Emisor>
+            <RUTEmisor>77783690-0</RUTEmisor>
+            <RznSocEmisor>DOLPHIN MEDICAL SPA</RznSocEmisor>
+            <GiroEmisor>IMPORTACION, EXPORTACION, COMERCIALIZACION DE EQUIPOS</GiroEmisor>
+            <DirOrigen>Callao #2970 Of. 806</DirOrigen>
+            <CmnaOrigen>Las Condes</CmnaOrigen>
+            <CiudadOrigen>Santiago</CiudadOrigen>
+          </Emisor>
+          <Receptor>
+            <RUTRecep>66666666-6</RUTRecep>
+            <RznSocRecep>CLIENTE BOLETA</RznSocRecep>
+            <Contacto>+56 229520165</Contacto>
+            <DirRecep>Callao 2970 Oficina 806</DirRecep>
+            <CmnaRecep>LAS CONDES</CmnaRecep>
+            <CiudadRecep>SANTIAGO</CiudadRecep>
+          </Receptor>
+          <Totales>
+            <MntNeto>45000</MntNeto>
+            <IVA>8550</IVA>
+            <MntTotal>53550</MntTotal>
+          </Totales>
+        </Encabezado>
+        <Detalle>
+          <NroLinDet>1</NroLinDet>
+          <CdgItem>
+            <TpoCodigo>INT1</TpoCodigo>
+            <VlrCodigo>T-250-09</VlrCodigo>
+          </CdgItem>
+          <NmbItem>CINTA MARCADORA NEGRA</NmbItem>
+          <DscItem>CINTA MARCADORA NEGRA  L:60072201-10 C:(1.00) V:24/08/2023</DscItem>
+          <QtyItem>1</QtyItem>
+          <UnmdItem>UN</UnmdItem>
+          <PrcItem>22500</PrcItem>
+          <MontoItem>22500</MontoItem>
+        </Detalle>
+        <Detalle>
+          <NroLinDet>2</NroLinDet>
+          <CdgItem>
+            <TpoCodigo>INT1</TpoCodigo>
+            <VlrCodigo>T-250-04</VlrCodigo>
+          </CdgItem>
+          <NmbItem>CINTA MARCADORA ROJA</NmbItem>
+          <DscItem>CINTA MARCADORA ROJA  L:34-0320-02 C:(1.00) V:24/08/2023</DscItem>
+          <QtyItem>1</QtyItem>
+          <UnmdItem>UN</UnmdItem>
+          <PrcItem>22500</PrcItem>
+          <MontoItem>22500</MontoItem>
+        </Detalle>
+        <TED version="1.0">
+          <DD>
+            <RE>77783690-0</RE>
+            <TD>39</TD>
+            <F>6102</F>
+            <FE>2023-09-29</FE>
+            <RR>66666666-6</RR>
+            <RSR>CLIENTE BOLETA</RSR>
+            <MNT>53550</MNT>
+            <IT1>CINTA MARCADORA NEGRA</IT1>
+            <CAF version="1.0">
+              <DA>
+                <RE>77783690-0</RE>
+                <RS>DOLPHIN MEDICAL SPA</RS>
+                <TD>39</TD>
+                <RNG>
+                  <D>5281</D>
+                  <H>6280</H>
+                </RNG>
+                <FA>2023-03-28</FA>
+                <RSAPK>
+                  <M>qIf54D760qnEuy1zMvwpVDmi70BK7zpyTsSvSjr4qs3koRaaWQ+A3fWQd6jv9P+pYOvCr47D9DLT9m87kkUmkw==</M>
+                  <E>Aw==</E>
+                </RSAPK>
+                <IDK>300</IDK>
+              </DA>
+              <FRMA algoritmo="SHA1withRSA">IEJwjo+03SDKtvZHwCKE+PVsfWRBAifUUfR/PmIh9C258IbAtAIcKMwLBhUK91TuS+o/mnTL9Ux/X4aUBBa/uA==</FRMA>
+            </CAF>
+            <TSTED>2023-09-29T09:30:16</TSTED>
+          </DD>
+          <FRMT algoritmo="SHA1withRSA">TnqG0t4dtcOou4FR7//Mjv3Tjt8vye904T9HPyQGx9ufw80Fj5ygWUYAJqABP8RsbNoKpYw0Xsy+/dOj6rlB+Q==</FRMT>
+        </TED>
+        <TmstFirma>2023-09-29T09:30:20</TmstFirma>
+      </Documento><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI="#F6102T39"><Transforms><Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>tqmF76QZ7P5dqTCV2LhWmr5gCk4=</DigestValue></Reference></SignedInfo><SignatureValue>
+fZxD0eL7GwpxIKRZ1sBA+1qaWfRwEKv69011jnhPtQ7xKYD4DE7KQng+nnjcpwku
+7f4/nJdON17s9LAYfBfGiNzixFt6xWIHsrwneAhMB2Z9n3nxWbbfsXxCPEsCJ4AU
+3iG9zlclEXnoYu4gUdC6E0jYIpa1AHI0KvBUkwRL61WJg+8xwJn1+MPbwFOx59SQ
+Ok1M22GFJ8r/8zSmNJP4shSKFu+CzQ9+s6lppXXujmwnhecy+o9UZqBYq7ChwUaZ
+MkFIQyIWn4LWX0QMT1qNYhpPS2Y0zxAl7NRoXYCHC+lX2G6003eP9DfWPrAfMz5V
+zEVqs1nuyF2/o9YYqZ1Ryw==
+</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>
+otLCdB0xOC8Fs2qqfWEE7F9Ho+qkHwFeb6K/7IY+BunEfvYZdQK/3sUMRItnNQT0
+tTPbc+UKA5+iBLQTP10d+tfrbw/CYeqz+in/XGj3zl83MhoeyevnYwBZDb4oieD1
+MpSRKrc3Cfa5CAFxfjlgeigUme3h3LmEJmtWUEL6pnyBIyJ+rQMJDyjQIamIsrpu
+Ex3lmssGVlgNPiR/acX4LXImuX1pAdm92cNCWHYVwAtojwBF1Sy8SDz0D0jkmFTv
++fnrl45tiJ5NB6AMwGIrA0qZ1fNSn9urQ4/rriYgq8gix2us4YC5KVNykEzzCOFe
+j59Bh+4s208RleL0CtHnLQ==
+</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>
+MIIGRjCCBS6gAwIBAgIIXec5RlZLODgwDQYJKoZIhvcNAQELBQAwga8xCzAJBgNV
+BAYTAkNMMRQwEgYDVQQKDAtFLVNpZ24gUy5BLjE5MDcGA1UECwwwVGVybXMgb2Yg
+dXNlIGF0IHd3dy5lc2lnbi1sYS5jb20vYWN1ZXJkb3RlcmNlcm9zMSswKQYDVQQD
+DCJFLVNpZ24gQ2xhc3MgMiBGaXJtYSBUcmlidXRhcmlhIENBMSIwIAYJKoZIhvcN
+AQkBFhNlLXNpZ25AZXNpZ24tbGEuY29tMB4XDTIzMDQyNzE2MDAwMFoXDTI2MDQy
+NjE2MDAwMFowgaYxCzAJBgNVBAYTAkNMMRQwEgYDVQQKDAtFLVNpZ24gUy5BLjE5
+MDcGA1UECwwwVGVybXMgb2YgdXNlIGF0IHd3dy5lc2lnbi1sYS5jb20vYWN1ZXJk
+b3RlcmNlcm9zMRwwGgYDVQQDDBNKT1JHRSBWQVJBUyBWQVNRVUVaMSgwJgYJKoZI
+hvcNAQkBFhlqdmFyYXNAZG9scGhpbm1lZGljYWwuY29tMIIBIjANBgkqhkiG9w0B
+AQEFAAOCAQ8AMIIBCgKCAQEAotLCdB0xOC8Fs2qqfWEE7F9Ho+qkHwFeb6K/7IY+
+BunEfvYZdQK/3sUMRItnNQT0tTPbc+UKA5+iBLQTP10d+tfrbw/CYeqz+in/XGj3
+zl83MhoeyevnYwBZDb4oieD1MpSRKrc3Cfa5CAFxfjlgeigUme3h3LmEJmtWUEL6
+pnyBIyJ+rQMJDyjQIamIsrpuEx3lmssGVlgNPiR/acX4LXImuX1pAdm92cNCWHYV
+wAtojwBF1Sy8SDz0D0jkmFTv+fnrl45tiJ5NB6AMwGIrA0qZ1fNSn9urQ4/rriYg
+q8gix2us4YC5KVNykEzzCOFej59Bh+4s208RleL0CtHnLQIDAQABo4ICazCCAmcw
+gYAGCCsGAQUFBwEBBHQwcjBKBggrBgEFBQcwAoY+aHR0cDovL3BraS5lc2lnbi1s
+YS5jb20vY2FjZXJ0cy9wa2lDbGFzczJGaXJtYVRyaWJ1dGFyaWFDQS5jcnQwJAYI
+KwYBBQUHMAGGGGh0dHA6Ly9vY3NwLmVzaWduLWxhLmNvbTAdBgNVHQ4EFgQUijYs
+FCxg5kuffoD4R7PIW9m6F2EwDAYDVR0TAQH/BAIwADAfBgNVHSMEGDAWgBT5SvrC
+x27C5xKcV0U1hBptKOlKpDCByAYDVR0gBIHAMIG9MIG6BgwrBgEEAYLKagEEAQIw
+gakwfgYIKwYBBQUHAgIwch5wAEMAZQByAHQAaQBmAGkAYwBhAGQAbwAgAHAAYQBy
+AGEAIAB1AHMAbwAgAFQAcgBpAGIAdQB0AGEAcgBpAG8ALAAgAEMAbwBtAGUAcgBj
+AGkAbwAsACAAUABhAGcAbwBzACAAeQAgAE8AdAByAG8AczAnBggrBgEFBQcCARYb
+aHR0cDovL3d3dy5lc2lnbi1sYS5jb20vY3BzMFEGA1UdHwRKMEgwRqBEoEKGQGh0
+dHA6Ly9wa2kuZXNpZ24tbGEuY29tL2NybC9wa2lDbGFzczJGaXJtYVRyaWJ1dGFy
+aWEvZW5kdXNlci5jcmwwDgYDVR0PAQH/BAQDAgWgMB0GA1UdJQQWMBQGCCsGAQUF
+BwMCBggrBgEFBQcDBDAiBgNVHREEGzAZoBcGCCsGAQQBwQEBoAsWCTczMTU3ODEt
+MTAjBgNVHRIEHDAaoBgGCCsGAQQBwQECoAwWCjk5NTUxNzQwLUswDQYJKoZIhvcN
+AQELBQADggEBAETO0KwdsiHoEDSb6ubzzdoyEQ/2XJ+VUCU8lWK208WwHd49Ai6V
+jitPoi+Ngvrudyp4FflH8qyWSCY81uZrg2uxnnuaGCpZflvyAyjwPbAjx0vUK1ms
+Jmpmnyl5HnIraPdElNHbsziQ2WUGQRykUwGFPxIToBZFdyDXT4URzQLztBtjkbuo
+N4+Kl4Ji9u39xD81bB+plpHp8ALmGkGliS9GdaXYWXl0+KThNwJHT0j0Ocf7UqyG
+vlioSLuskR3i66yIGBzZVUwSyu69ca3VkfAQIjzvAL5qzFnR/8XnWzai3jaq42Ha
+Kd4pzLRkwSjsY5Q23G+GGhyV5HZiBE1aKgU=
+</X509Certificate></X509Data></KeyInfo></Signature>
+    </DTE></SetDTE>
+  
+<Personalizados><DocPersonalizado DOCID="F6102T39" xmlns="http://www.sii.cl/SiiDte"><CamposUser_HDR><str_User1>Para el Dr. Ricardo Acevedo Basado en Pedidos de cliente 32789.HOSP. EXEQUIEL GONZALEZ CORTES</str_User1><str_User2>HOSP. EXEQUIEL GONZALEZ CORTES</str_User2><str_User4>Contado</str_User4><str_User5>OFICINA</str_User5><int_User7>1</int_User7></CamposUser_HDR><CamposUser_DET><NumLinea>1</NumLinea></CamposUser_DET></DocPersonalizado></Personalizados></EnvioBOLETA>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd">
+<SetDTE ID="ID8452fb11517242b18ead40718fa2cc5f">
+<Caratula version="1.0">
+<RutEmisor>96907830-9</RutEmisor>
+<RutEnvia>13272698-1</RutEnvia>
+<RutReceptor>77783690-0</RutReceptor>
+<FchResol>2008-09-30</FchResol>
+<NroResol>118</NroResol>
+<TmstFirmaEnv>2022-04-11T14:54:46</TmstFirmaEnv>
+
+<SubTotDTE><TpoDTE>33</TpoDTE><NroDTE>1</NroDTE></SubTotDTE></Caratula>
+<DTE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0">
+      <Documento ID="T33F1629652">
+        <Encabezado>
+          <IdDoc> <TipoDTE>33</TipoDTE> <Folio>1629652</Folio> <FchEmis>2022-04-11</FchEmis> <FchVenc>2022-04-11</FchVenc> </IdDoc>
+          <Emisor> <RUTEmisor>96907830-9</RUTEmisor> <RznSoc>Despegar.com Chile SpA</RznSoc> <GiroEmis>AGENCIAS Y ORGANIZADORES DE VIAJES; ACTIVIDADES DE ASISTENCIA A TURISTAS N.C.P.</GiroEmis> <Acteco>630400</Acteco> <DirOrigen>Cerro El Plomo 6000, oficina 401, Comuna de las Condes</DirOrigen> <CmnaOrigen>Santiago</CmnaOrigen> <CiudadOrigen>Santiago</CiudadOrigen> </Emisor>
+          <Receptor>
+            <RUTRecep>77783690-0</RUTRecep>
+            <RznSocRecep>Dolphin Medical SpA</RznSocRecep>
+            <GiroRecep>VENTA AL POR MAYOR DE INSTRUMENTOS CIENT</GiroRecep>
+            <DirRecep>Callao 2970, oficina 806,SANTIAGO,LAS CONDES,Chile</DirRecep>
+            <CmnaRecep>LAS CONDES</CmnaRecep>
+          </Receptor>
+          <Totales>
+            <MntNeto>23951</MntNeto>
+            <TasaIVA>19</TasaIVA>
+            <IVA>4551</IVA>
+            <MntTotal>28502</MntTotal>
+          </Totales>
+        </Encabezado>
+        <Detalle>
+          <NroLinDet>1</NroLinDet>
+          <NmbItem>TASAS POR SERVICIOS TURISTICOS-RUT-765748798</NmbItem>
+          <DscItem />
+          <QtyItem>1</QtyItem>
+          <UnmdItem>UNID</UnmdItem>
+          <PrcItem>23951</PrcItem>
+          <MontoItem>23951</MontoItem>
+        </Detalle>
+        <TED version="1.0">
+          <DD>
+            <RE>96907830-9</RE>
+            <TD>33</TD>
+            <F>1629652</F>
+            <FE>2022-04-11</FE>
+            <RR>77783690-0</RR>
+            <RSR>Dolphin Medical SpA</RSR>
+            <MNT>28502</MNT>
+            <IT1>TASAS POR SERVICIOS TURISTICOS-RUT-76574</IT1>
+            <CAF version="1.0">
+              <DA>
+                <RE>96907830-9</RE>
+                <RS>DESPEGAR.COM CHILE SPA</RS>
+                <TD>33</TD>
+                <RNG>
+                  <D>1625430</D>
+                  <H>1640429</H>
+                </RNG>
+                <FA>2022-02-15</FA>
+                <RSAPK>
+                  <M>zlN4yrOc2o8P8HC/avjRPAxJ/cxS4bTxDSSpFBOE1yMm0tppIZ7aVDM6nrjpmHrHcbJwc9Hb39uBJ0AEHKnDiw==</M>
+                  <E>Aw==</E>
+                </RSAPK>
+                <IDK>300</IDK>
+              </DA>
+              <FRMA algoritmo="SHA1withRSA">A1SKMKZ21/fCVQjSvw3emgxR6Y9U5K6+GXg2q31yXVbFJ067S9Otbjs6Ug+7ihY44qEVVvRJz79jJwUDPbNeNA==</FRMA>
+            </CAF>
+            <TSTED>2022-04-11T14:52:45</TSTED>
+          </DD>
+          <FRMT algoritmo="SHA1withRSA">G2kXgyHOoHYsN/FU6JA32Xw1g47wXVhvXm11Js7qOMlYNwg4nqFFXxW6ELxTFARhiLO3WNepK5uU
+eLXMHQBEVA==</FRMT>
+        </TED>
+        <TmstFirma>2022-04-11T14:52:45</TmstFirma>
+      </Documento>
+      <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+	<SignedInfo>
+		<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+		<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+		<Reference URI="#T33F1629652">
+			<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+			<DigestValue>d7AW7X3gmgEjoLQKleD7GvWiCw0=</DigestValue>
+		</Reference>
+	</SignedInfo>
+	<SignatureValue>AWEhDk92ryPqBIiU0lPIJY2s++q0XCr9iTwn6pwTlvq72UMj8dZg5AAEsGsqiw8qpP6+RnsCzZUj
+snjri4KfY6h1+ntBTDWYD3UExdoyUqrq+4UXjwA+YxhTeTUMCZViktnzPeFvLK1KukXMdOdql+5P
+yJ6+pljp0mm4vPF8HhvWqWOGIveOF6rYgU/LS7b8oIq2v28lR1wphZdruYBizYa8+JZZgwz1GNFI
+SfQa50YUuh/SBPbT5/lNoFDDtgcQ10QDeTHVMPGdiDS+1AJC8+WMCtjyWULa3d03RY+vN6+G21EW
+hDsY8Olh6hzuIKjb8zBsVttaxosKyPQxGvVMoQ==</SignatureValue>
+	<KeyInfo>
+		<KeyValue>
+			<RSAKeyValue>
+				<Modulus>u9FtzA3LMMJeB252B26mRhZRLjEgs5KT44kmMkmNoCvRjrSno0ssAGtBJIO0IsO2AgkeaO074iRA
+/HB3p8B5mSodqPl7RcjxKHiF3K3efiZDQJ69BgCe2IolNX600NLToCFANt7zLThcMEjZpXn9apMZ
+rGpvkWgfFPufWTIe9yJ3UkGJKFBY/pBX8kg/QOWI5zoHSmYDJZ/g3ouvZYdQDfJUW2MTz4UM+Jxe
+g4Ei39j2Vr8Bgzd7bZAHUveHJHQRiqz+2biOnsGppb9OtB98e2t5NZP37/b6zGRz/0EYrS0h1roh
+Jq+PUDDhS2WIi+JiRcxIG2uN+pa5S5l3o0uBOQ==</Modulus>
+				<Exponent>AQAB</Exponent>
+			</RSAKeyValue>
+		</KeyValue>
+		<X509Data>
+			<X509Certificate>MIIGazCCBVOgAwIBAgIDBPKGMA0GCSqGSIb3DQEBCwUAMIGmMQswCQYDVQQGEwJDTDEYMBYGA1UE
+ChMPQWNlcHRhLmNvbSBTLkEuMUgwRgYDVQQDEz9BY2VwdGEuY29tIEF1dG9yaWRhZCBDZXJ0aWZp
+Y2Fkb3JhIENsYXNlIDIgUGVyc29uYSBOYXR1cmFsIC0gRzQxHjAcBgkqhkiG9w0BCQEWD2luZm9A
+YWNlcHRhLmNvbTETMBEGA1UEBRMKOTY5MTkwNTAtODAeFw0yMDA5MTUxMzM0MTNaFw0yMjA5MTUx
+MzM0MTNaMIGEMQswCQYDVQQGEwJDTDEYMBYGA1UEDBMPUEVSU09OQSBOQVRVUkFMMSIwIAYDVQQD
+ExlESVJLIERVU0FOIFpBTkRFRSBNRURPVklDMSMwIQYJKoZIhvcNAQkBFhRkemFuZGVlQGRlc3Bl
+Z2FyLmNvbTESMBAGA1UEBRMJOTIxMjk1MC0wMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKC
+AQEAu9FtzA3LMMJeB252B26mRhZRLjEgs5KT44kmMkmNoCvRjrSno0ssAGtBJIO0IsO2AgkeaO07
+4iRA/HB3p8B5mSodqPl7RcjxKHiF3K3efiZDQJ69BgCe2IolNX600NLToCFANt7zLThcMEjZpXn9
+apMZrGpvkWgfFPufWTIe9yJ3UkGJKFBY/pBX8kg/QOWI5zoHSmYDJZ/g3ouvZYdQDfJUW2MTz4UM
++Jxeg4Ei39j2Vr8Bgzd7bZAHUveHJHQRiqz+2biOnsGppb9OtB98e2t5NZP37/b6zGRz/0EYrS0h
+1rohJq+PUDDhS2WIi+JiRcxIG2uN+pa5S5l3o0uBOQIDAQABo4ICwDCCArwwHwYDVR0jBBgwFoAU
+ZaWrPj/ItlFtEX5fwwoH5kOgCLYwHQYDVR0OBBYEFGXouLFyO90x7nh87L7PA8dh1DTKMAsGA1Ud
+DwQEAwIE8DAdBgNVHSUEFjAUBggrBgEFBQcDAgYIKwYBBQUHAwQwEQYJYIZIAYb4QgEBBAQDAgWg
+MIH1BgNVHSAEge0wgeowgecGCCsGAQQBtWsCMIHaMDEGCCsGAQUFBwIBFiVodHRwczovL2FjZzQu
+YWNlcHRhLmNvbS9DUFMtQWNlcHRhY29tMIGkBggrBgEFBQcCAjCBlzAWFg9BY2VwdGEuY29tIFMu
+QS4wAwIBCRp9RWwgdGl0dWxhciBoYSBzaWRvIHZhbGlkYWRvIGVuIGZvcm1hIG9ubGluZSwgcXVl
+ZGFuZG8gaGFiaWxpdGFkbyBlbCBDZXJ0aWZpY2FkbyBwYXJhIHVzbyB0cmlidXRhcmlvLCBwYWdv
+cywgY29tZXJjaW8geSBvdHJvcy4wWgYDVR0SBFMwUaAYBggrBgEEAcEBAqAMFgo5NjkxOTA1MC04
+oCQGCCsGAQUFBwgDoBgwFgwKOTY5MTkwNTAtOAYIKwYBBAHBAQKBD2luZm9AYWNlcHRhLmNvbTBd
+BgNVHREEVjBUoBcGCCsGAQQBwQEBoAsWCTkyMTI5NTAtMKAjBggrBgEFBQcIA6AXMBUMCTkyMTI5
+NTAtMAYIKwYBBAHBAQKBFGR6YW5kZWVAZGVzcGVnYXIuY29tMEcGCCsGAQUFBwEBBDswOTA3Bggr
+BgEFBQcwAYYraHR0cHM6Ly9hY2c0LmFjZXB0YS5jb20vYWNnNC9vY3NwL0NsYXNlMi1HNDA/BgNV
+HR8EODA2MDSgMqAwhi5odHRwczovL2FjZzQuYWNlcHRhLmNvbS9hY2c0L2NybC9DbGFzZTItRzQu
+Y3JsMA0GCSqGSIb3DQEBCwUAA4IBAQC03QGmuIFZLXFI7l3qZNN4zZkKroxDFNg1isrqWvuswrki
+R1OkZy3uBqtO8sN6MU7yvRxAjevowmUngbZvO2pbP3WB10J4zconb95hj/6Pq8vGWZGC/P5wQNG+
+qdL+AyXNky5LNSknWo51wmlr/P8vaWigrUxJYS+HOmdx+m63SRPHQrGoxJRhzh0EgwJpbkFLh3cs
+eDKAHGmFb6BEzqLQoJazkuf4QusUlLJLSxmAUaVx3ub6gHExzB+to/F4hBmYvekRRIROMM5q5ha5
+IsRAUVrV7ydFSJV09TT2dVtUpi02itavG4welcxnn/c5XDwd4OZYmST+S/TITJDpt5Au</X509Certificate>
+		</X509Data>
+	</KeyInfo>
+</Signature>
+    </DTE></SetDTE>
+</EnvioDTE>

@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd">
+    <SetDTE ID="EC20220310175249">
+        <Caratula version="1.0">
+            <RutEmisor>77783110-0</RutEmisor>
+            <RutEnvia>13171884-5</RutEnvia>
+            <RutReceptor>77783690-0</RutReceptor>
+            <FchResol>2009-09-01</FchResol>
+            <NroResol>127</NroResol>
+            <TmstFirmaEnv>2022-03-10T17:52:49</TmstFirmaEnv>
+            <SubTotDTE>
+                <TpoDTE>33</TpoDTE>
+                <NroDTE>1</NroDTE>
+            </SubTotDTE>
+        </Caratula>
+    <DTE version="1.0" xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Documento ID="F122310T33">
+        <Encabezado>
+            <IdDoc>
+                <TipoDTE>33</TipoDTE>
+                <Folio>122310</Folio>
+                <FchEmis>2022-03-10</FchEmis>
+                <FmaPago>1</FmaPago>
+                <FchVenc>2022-03-10</FchVenc>
+            </IdDoc>
+            <Emisor>
+                <RUTEmisor>77783110-0</RUTEmisor>
+                <RznSoc>AG.AD.WALDEMAR ADELSDORFER  Y CIA. LTDA.</RznSoc>
+                <GiroEmis>AGENCIA DE ADUANAS</GiroEmis>
+                <Acteco>630910</Acteco>
+                <DirOrigen>BLANCO 625 OF 105</DirOrigen>
+                <CmnaOrigen>VALPARAISO</CmnaOrigen>
+                <CiudadOrigen>VALPARAISO</CiudadOrigen>
+            </Emisor>
+            <Receptor>
+                <RUTRecep>77783690-0</RUTRecep>
+                <RznSocRecep>DOLPHIN MEDICAL SPA</RznSocRecep>
+                <GiroRecep>VENTA AL POR MAYOR DE OTROS PRODUCTOS N.</GiroRecep>
+                <DirRecep>CALLAO 2970 OF. 806</DirRecep>
+                <CmnaRecep>LAS CONDES</CmnaRecep>
+                <CiudadRecep>SANTIAGO</CiudadRecep>
+            </Receptor>
+            <Totales>
+                <MntNeto>114109</MntNeto>
+                <TasaIVA>19</TasaIVA>
+                <IVA>21681</IVA>
+                <MntTotal>135790</MntTotal>
+                <MontoNF>7791130</MontoNF>
+                <SaldoAnterior>-7445222</SaldoAnterior>
+                <VlrPagar>481698</VlrPagar>
+            </Totales>
+        </Encabezado>
+        <Detalle>
+            <NroLinDet>1</NroLinDet>
+            <CdgItem>
+                <TpoCodigo>INTADN</TpoCodigo>
+                <VlrCodigo>HONORARIOS</VlrCodigo>
+            </CdgItem>
+            <NmbItem>HONORARIOS</NmbItem>
+            <QtyItem>1</QtyItem>
+            <PrcItem>97964.00</PrcItem>
+            <MontoItem>97964</MontoItem>
+        </Detalle>
+        <Detalle>
+            <NroLinDet>2</NroLinDet>
+            <CdgItem>
+                <TpoCodigo>INTADN</TpoCodigo>
+                <VlrCodigo>IVAGCP</VlrCodigo>
+            </CdgItem>
+            <IndExe>2</IndExe>
+            <NmbItem>I.V.A. GCP</NmbItem>
+            <QtyItem>1</QtyItem>
+            <Subcantidad>
+                <SubQty>9222.83</SubQty>
+                <SubCod>US</SubCod>
+            </Subcantidad>
+            <PrcItem>7445222.00</PrcItem>
+            <MontoItem>7445222</MontoItem>
+        </Detalle>
+        <Detalle>
+            <NroLinDet>3</NroLinDet>
+            <CdgItem>
+                <TpoCodigo>INTADN</TpoCodigo>
+                <VlrCodigo>GASTOS_DESP</VlrCodigo>
+            </CdgItem>
+            <NmbItem>GASTOS DE DESPACHO</NmbItem>
+            <QtyItem>1</QtyItem>
+            <PrcItem>16145</PrcItem>
+            <MontoItem>16145</MontoItem>
+        </Detalle>
+        <Detalle>
+            <NroLinDet>4</NroLinDet>
+            <CdgItem>
+                <TpoCodigo>INTADN</TpoCodigo>
+                <VlrCodigo>DESEMBOLSO</VlrCodigo>
+            </CdgItem>
+            <IndExe>2</IndExe>
+            <NmbItem>AEROSAN  BO-2762764/8-3-2022</NmbItem>
+            <QtyItem>1</QtyItem>
+            <Subcantidad>
+                <SubQty>300758</SubQty>
+                <SubCod>NETO</SubCod>
+            </Subcantidad>
+            <PrcItem>300758</PrcItem>
+            <MontoItem>300758</MontoItem>
+        </Detalle>
+        <Detalle>
+            <NroLinDet>5</NroLinDet>
+            <CdgItem>
+                <TpoCodigo>INTADN</TpoCodigo>
+                <VlrCodigo>DESEMBOLSO</VlrCodigo>
+            </CdgItem>
+            <IndExe>2</IndExe>
+            <NmbItem>AEROSAN  BO-2762767/8-3-2022</NmbItem>
+            <QtyItem>1</QtyItem>
+            <Subcantidad>
+                <SubQty>45150</SubQty>
+                <SubCod>NETO</SubCod>
+            </Subcantidad>
+            <PrcItem>45150</PrcItem>
+            <MontoItem>45150</MontoItem>
+        </Detalle>
+        <Detalle>
+            <NroLinDet>6</NroLinDet>
+            <CdgItem>
+                <TpoCodigo>INTSG</TpoCodigo>
+                <VlrCodigo>INFADN</VlrCodigo>
+            </CdgItem>
+            <NmbItem>INFORMACION ADUANERA</NmbItem>
+            <DscItem>ID_DI=276584
+FECHA_ACEPTA=2022-03-07
+NUM_ACEPTA=1010276584-8
+ADUANA=METROPOLITANA
+TPOOPERACION=IMPORT.CTDO/NORMAL
+NAVE=AMERICAN AIRLINES
+TOTAL_KGBRUTOS=459.0
+FECHA_VENCGCP=2022-03-22
+FECHA_PAGOGCP=2022-03-07
+NRO_CEMB=OBA2202005
+FECHA_CEMB=2022-03-03
+NRO_MANIF=926855
+FECHA_MANIF=2022-03-03
+ID_GUIADESP=97689
+FECHA_GUIADESP=2022-03-08
+BULTO1:QBULTOS=26
+BULTO1:TIPO_BULTO=CAJA DE CARTON
+BULTO1:CONTENIDO=SIN-CODIGO
+BULTO1:DESC_MERC=SET DE TROCARES; HANGZHOU OPTCLA
+BULTO1:ID_PART=90189089
+TOT_FOB=35920.00
+TOT_FLETE=12431.25
+TOT_SEGURO=190.00
+TOT_CIF=48541.25
+AJUSTE=0.00
+VAL_ADNERO_US=48541.25
+VAL_ADNERO_PESOS=3.9185409475E7
+TIPO_CAMBIO=807.26
+MULTAS=0.00
+PAGODIR_DESEMBSN=S
+FACTURADOR=Maria Mendez
+PROVISION=0.00
+VALOR_PAGODIR=7445222.00</DscItem>
+            <MontoItem>0</MontoItem>
+        </Detalle>
+        <Referencia>
+            <NroLinRef>1</NroLinRef>
+            <TpoDocRef>801</TpoDocRef>
+            <FolioRef>.</FolioRef>
+            <FchRef>2022-03-10</FchRef>
+            <RazonRef>.</RazonRef>
+        </Referencia>
+        <TED version="1.0">
+            <DD>
+                <RE>77783110-0</RE>
+                <TD>33</TD>
+                <F>122310</F>
+                <FE>2022-03-10</FE>
+                <RR>77783690-0</RR>
+                <RSR>DOLPHIN MEDICAL SPA</RSR>
+                <MNT>135790</MNT>
+                <IT1>HONORARIOS</IT1>
+                <CAF version="1.0">
+                    <DA>
+                        <RE>77783110-0</RE>
+                        <RS>AGENCIA DE ADUANAS WALDEMAR ADELSDORFER</RS>
+                        <TD>33</TD>
+                        <RNG>
+                            <D>121029</D>
+                            <H>124100</H>
+                        </RNG>
+                        <FA>2021-12-21</FA>
+                        <RSAPK>
+                            <M>xSRt6BeC7Dzg/MDT2BREHQcL/EbIxd+9jx4u33bqmanz1SJ6bXTy8KUaoSeKehaAHEVjEtfYF0Bifp/B4AQNkQ==</M>
+                            <E>Aw==</E>
+                        </RSAPK>
+                        <IDK>300</IDK>
+                    </DA>
+                    <FRMA algoritmo="SHA1withRSA">iO+zTg4+ny0w9ltBJ7OuVmRwxVX9brf/eKZi8cOit9mwVzod7k9sPcG0yi0nExCgKuLY6+WzrdXFBRtDWHf5mg==</FRMA>
+                </CAF>
+                <TSTED>2022-03-10T16:56:00</TSTED>
+            </DD>
+            <FRMT algoritmo="SHA1withRSA">VuElBkDYuv3Exr53qZ4smsIl3hiohNlB8QSRdVH1nzx6ogPjhBo5/jyZLpg4rURlTMMJ+EnIvdoxuX1ionI8MQ==</FRMT>
+        </TED>
+        <TmstFirma>2022-03-10T16:56:00.928</TmstFirma>
+    </Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+<Reference URI="#F122310T33">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" />
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+<DigestValue>fOGCMKQsjiUbaLKrMk/7OSKpPK0=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue>
+bylo6At7+sFvPAgAxhPt19Qfa5mU3XD8kGsOCSBq+JFguiedTEn0yYGaOfaypk94njLSfNYraVWw
+z64pwLDnxJTW056gFTiS38HVFM5dPy5O+3u0rJhOsHzqdEDXuYHtyDxk5vWop8ftQCov2ZGL0sFx
+4AD822nCgQ11JmWYZXw=
+</SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus>nwBTgMpetaKD5EFDCtG5W3ndB8x4gODUv6bj4dj8Lyl52TiO4T/ChVjIhwyAmtMyEllVNjKaC7Vn
+goxhpkHGmWWPjNeMvlOmd/YN4Cvy2Q4eMzuSIMZQb6NbLjOYk0jVRezaBi9ZO5AmjaHbT2CHpDql
+Uhc6hzqHwuoOgNBiq8E=</Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate>
+MIIGSzCCBTOgAwIBAgIKQx2mbwAAAA8F9jANBgkqhkiG9w0BAQUFADCB0jELMAkGA1UEBhMCQ0wx
+HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE
+ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMTAwLgYDVQQD
+EydFLUNFUlRDSElMRSBDQSBGSVJNQSBFTEVDVFJPTklDQSBTSU1QTEUxJzAlBgkqhkiG9w0BCQEW
+GHNjbGllbnRlc0BlLWNlcnRjaGlsZS5jbDAeFw0xOTA5MTAxMzU0NDJaFw0yMjA5MDkxMzU0NDJa
+MIHMMQswCQYDVQQGEwJDTDEUMBIGA1UECAwLVkFMUEFSQcONU08xEzARBgNVBAcTClZhbHBhcmFp
+c28xOTA3BgNVBAoMMEFnZW5jaWEgQWR1YW5hcyBXYWxkZW1hciBBZGVsc2RvcmZlciBZIEPDrWEu
+THRkYTEKMAgGA1UECwwBKjEeMBwGA1UEAxMVRE9SQSBPUkVMTEFOQSBHQUpBUkRPMSswKQYJKoZI
+hvcNAQkBFhx3ZXJuZXIuYWRlbHNkb3JmZXJAZ21haWwuY29tMIGfMA0GCSqGSIb3DQEBAQUAA4GN
+ADCBiQKBgQCfAFOAyl61ooPkQUMK0blbed0HzHiA4NS/puPh2PwvKXnZOI7hP8KFWMiHDICa0zIS
+WVU2MpoLtWeCjGGmQcaZZY+M14y+U6Z39g3gK/LZDh4zO5IgxlBvo1suM5iTSNVF7NoGL1k7kCaN
+odtPYIekOqVSFzqHOofC6g6A0GKrwQIDAQABo4ICqTCCAqUwggFPBgNVHSAEggFGMIIBQjCCAT4G
+CCsGAQQBw1IFMIIBMDAtBggrBgEFBQcCARYhaHR0cDovL3d3dy5lLWNlcnRjaGlsZS5jbC9DUFMu
+aHRtMIH+BggrBgEFBQcCAjCB8R6B7gBFAGwAIAByAGUAcwBwAG8AbgBkAGUAcgAgAGUAcwB0AGUA
+IABmAG8AcgBtAHUAbABhAHIAaQBvACAAZQBzACAAdQBuACAAcgBlAHEAdQBpAHMAaQB0AG8AIABp
+AG4AZABpAHMAcABlAG4AcwBhAGIAbABlACAAcABhAHIAYQAgAGQAYQByACAAaQBuAGkAYwBpAG8A
+IABhAGwAIABwAHIAbwBjAGUAcwBvACAAZABlACAAYwBlAHIAdABpAGYAaQBjAGEAYwBpAPMAbgAu
+ACAAUABvAHMAdABlAHIAaQBvAHIAbQBlAG4AdABlACwwHQYDVR0OBBYEFItcCNEnyCIVcY1OmAQG
+Tgrkgw+AMAsGA1UdDwQEAwIE8DAjBgNVHREEHDAaoBgGCCsGAQQBwQEBoAwWCjA3Mjc5MTY4LTEw
+HwYDVR0jBBgwFoAUeOE+n9ISs3o8jc0wDlOzQykHs1UwPgYDVR0fBDcwNTAzoDGgL4YtaHR0cDov
+L2NybC5lLWNlcnRjaGlsZS5jbC9lY2VydGNoaWxlY2FGRVMuY3JsMDoGCCsGAQUFBwEBBC4wLDAq
+BggrBgEFBQcwAYYeaHR0cDovL29jc3AuZWNlcnRjaGlsZS5jbC9vY3NwMD0GCSsGAQQBgjcVBwQw
+MC4GJisGAQQBgjcVCILcgy+Fk4xmhdWdF4Li3CeB7+w8YYGa5xWGr+AVAgFkAgEEMCMGA1UdEgQc
+MBqgGAYIKwYBBAHBAQKgDBYKOTY5MjgxODAtNTANBgkqhkiG9w0BAQUFAAOCAQEAYxrgzDS9ijsp
+NhuuLCzmQxviui/IZjNOzyJofKE7TYOJ8cTqaFEru+tehDMIAUkQqBBsgs25sbDnK8HijXqbSYXL
+vPzU/Gwy4zzZXTpcHgedowU+94+juOUpWVuXSPRFFO+OiUAuDcI4VaKcMm2MRh8G1z+f3HJZrNWc
+kWrX9V5+1r4w0rzjD6y2Hl2n1t/Jys7HnlsFbsz9nHSfaeQiw9/u8EFWoy2Th9tu3H7gcmuCNsNh
+RtInAsDhd2qjsgKZfjxUFr3vADIUJr7gnyl21tFDt0G+EMtsYoDAGKQl28F9B+zHl5tPj3jRHiCd
+dFu+sQwc02Zk5pe4n2q3GL51yA==
+</X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature></DTE>
+
+    </SetDTE>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+<Reference URI="#EC20220310175249">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" />
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+<DigestValue>M1dZdfDetoV/3Ij90kswLmTnEaY=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue>
+G+RtXB1MPNjZi5ZgTO92/u2/bJVGvIJrea7zq9RuiBCF9cNf7xpyBcfI8H1W7sjCuXkDBwi73UzQ
+LpI7mssoyBFYTbq4GIwP2j9dHILuVk/01t6K2qr/J+8BUhi/EIONaKjvHX+4f2J8OjhXiWIXHyya
+vKWrqQwYNayjxutJ6N0=
+</SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus>
+t2LHxMZUKtw7V5N1+y5s2OSCdvlhqLSzadKrcIMo5HCdzRzcnUAc/3HBquoTKhPYhRqoVxXiuvXD
+Tkoi9VidZBsSQOLVG1wKiKQTK2bgXt4t1H9CNrLo47pMmqfpR5Mz7l/WxRyIeyPVuwakw28V+PHT
+cNpoTMjPjiwBdGseJX0=
+</Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate>
+MIIGdDCCBVygAwIBAgIKWxzTFgAAABHNFjANBgkqhkiG9w0BAQUFADCB0jELMAkGA1UEBhMCQ0wx
+HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE
+ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMTAwLgYDVQQD
+EydFLUNFUlRDSElMRSBDQSBGSVJNQSBFTEVDVFJPTklDQSBTSU1QTEUxJzAlBgkqhkiG9w0BCQEW
+GHNjbGllbnRlc0BlLWNlcnRjaGlsZS5jbDAeFw0yMDA3MjMxMzE5MjhaFw0yMzA3MjMxMzE5Mjha
+MIH1MQswCQYDVQQGEwJDTDEqMCgGA1UECAwhUkVHScOTTiBNRVRST1BPTElUQU5BIERFIFNBTlRJ
+QUdPMSowKAYDVQQHDCFSRUdJw5NOIE1FVFJPUE9MSVRBTkEgREUgU0FOVElBR08xFzAVBgNVBAoT
+DkVkaS1UcmFkZSBTLkEuMSkwJwYDVQQLEyBUcmFuc21pc2lvbiBlbGVjdHJvbmljYSBkZSBEYXRv
+czEjMCEGA1UEAxMaSnVhbiBFbnJpcXVlIE9ydHV6YXIgRUxUT04xJTAjBgkqhkiG9w0BCQEWFmpl
+b3J0dXphcmVAZWRpdHJhZGUuY2wwgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJAoGBALdix8TGVCrc
+O1eTdfsubNjkgnb5Yai0s2nSq3CDKORwnc0c3J1AHP9xwarqEyoT2IUaqFcV4rr1w05KIvVYnWQb
+EkDi1RtcCoikEytm4F7eLdR/Qjay6OO6TJqn6UeTM+5f1sUciHsj1bsGpMNvFfjx03DaaEzIz44s
+AXRrHiV9AgMBAAGjggKpMIICpTCCAU8GA1UdIASCAUYwggFCMIIBPgYIKwYBBAHDUgUwggEwMC0G
+CCsGAQUFBwIBFiFodHRwOi8vd3d3LmUtY2VydGNoaWxlLmNsL0NQUy5odG0wgf4GCCsGAQUFBwIC
+MIHxHoHuAEUAbAAgAHIAZQBzAHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYAbwByAG0AdQBsAGEA
+cgBpAG8AIABlAHMAIAB1AG4AIAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBkAGkAcwBwAGUAbgBz
+AGEAYgBsAGUAIABwAGEAcgBhACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEAbAAgAHAAcgBvAGMA
+ZQBzAG8AIABkAGUAIABjAGUAcgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQAG8AcwB0AGUAcgBp
+AG8AcgBtAGUAbgB0AGUALDAdBgNVHQ4EFgQUA7MRcemf/U8c25a8ktzbOQeY0F4wCwYDVR0PBAQD
+AgTwMCMGA1UdEQQcMBqgGAYIKwYBBAHBAQGgDBYKMTMxNzE4ODQtNTAfBgNVHSMEGDAWgBR44T6f
+0hKzejyNzTAOU7NDKQezVTA+BgNVHR8ENzA1MDOgMaAvhi1odHRwOi8vY3JsLmUtY2VydGNoaWxl
+LmNsL2VjZXJ0Y2hpbGVjYUZFUy5jcmwwOgYIKwYBBQUHAQEELjAsMCoGCCsGAQUFBzABhh5odHRw
+Oi8vb2NzcC5lY2VydGNoaWxlLmNsL29jc3AwPQYJKwYBBAGCNxUHBDAwLgYmKwYBBAGCNxUIgtyD
+L4WTjGaF1Z0XguLcJ4Hv7DxhgcueFIaoglgCAWQCAQQwIwYDVR0SBBwwGqAYBggrBgEEAcEBAqAM
+Fgo5NjkyODE4MC01MA0GCSqGSIb3DQEBBQUAA4IBAQBqsipC3w3NlYdYifFwmWmFh6NNQskldvlD
+53c3Awu2olZ3Ec2ASbDCl98PYoUhzp7nyXiv5pUzL2XCNeuKA19XXeg7O08ojl+hmwoTw2U4TR/v
+VSY/hnQp2+qPPOOdfcMuhkns5KqIXaiYsUDTs94JXHpGphv9wfmv6MgmaylalHCdNhdv6wzDNw97
+sciQxH+fhCRKmtZ/FBLRWIWDIklOVZ9Bx8wiVV58gLJ4/jGqVQeO75m83vAFP3iU/7y4GPMEB/+X
+CF+huLMsZ7pR92CJ+nc0D0ZfVqQpCYuPmNtjQKZizYa6SAmHL96VdzWcuPfrnII+Lso1z/2PdawA
+E8Og
+</X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature></EnvioDTE>

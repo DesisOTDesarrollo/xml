@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd">
+<SetDTE ID="ID86bd6e4efc624b0c82fda842a57262a2">
+<Caratula version="1.0">
+<RutEmisor>76337075-5</RutEmisor>
+<RutEnvia>15347744-2</RutEnvia>
+<RutReceptor>77783690-0</RutReceptor>
+<FchResol>2014-08-22</FchResol>
+<NroResol>80</NroResol>
+<TmstFirmaEnv>2026-01-19T16:35:55</TmstFirmaEnv>
+
+
+<SubTotDTE><TpoDTE>34</TpoDTE><NroDTE>1</NroDTE></SubTotDTE></Caratula>
+<DTE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0">
+      <Documento ID="T34F36181">
+        <Encabezado>
+          <IdDoc>
+            <TipoDTE>34</TipoDTE>
+            <Folio>36181</Folio>
+            <FchEmis>2026-01-19</FchEmis>
+            <TipoDespacho>1</TipoDespacho>
+            <FmaPago>1</FmaPago>
+            <FchVenc>2026-01-19</FchVenc>
+          </IdDoc>
+          <Emisor>
+            <RUTEmisor>76337075-5</RUTEmisor>
+            <RznSoc>IMPORTADORA USAEXPRESS LIMITADA</RznSoc>
+            <GiroEmis>SERVICIOS DE COURRIER</GiroEmis>
+            <Acteco>630390</Acteco>
+            <DirOrigen>Av. FRANCISCO BILBAO 985</DirOrigen>
+            <CmnaOrigen>PROVIDENCIA</CmnaOrigen>
+            <CiudadOrigen>SANTIAGO</CiudadOrigen>
+          </Emisor>
+          <Receptor>
+            <RUTRecep>77783690-0</RUTRecep>
+            <RznSocRecep>DOLPHIN MEDICAL Y CIA. LTDA.</RznSocRecep>
+            <GiroRecep>COMERCIAL</GiroRecep>
+            <DirRecep>CALLAO 2970 OF 806</DirRecep>
+            <CmnaRecep>LAS CONDES</CmnaRecep>
+            <CiudadRecep>SANTIAGO</CiudadRecep>
+          </Receptor>
+          <Totales>
+            <MntExe>14957</MntExe>
+            <MntTotal>14957</MntTotal>
+          </Totales>
+        </Encabezado>
+        <Detalle>
+          <NroLinDet>1</NroLinDet>
+          <NmbItem>SERVICIO DE TRANSPORTE AEREO GUIA GA 59633 MANIFIESTO 1465VUELO 5Y033</NmbItem>
+          <QtyItem>1</QtyItem>
+          <PrcItem>14957</PrcItem>
+          <MontoItem>14957</MontoItem>
+        </Detalle>
+        <TED version="1.0">
+          <DD>
+            <RE>76337075-5</RE>
+            <TD>34</TD>
+            <F>36181</F>
+            <FE>2026-01-19</FE>
+            <RR>77783690-0</RR>
+            <RSR>DOLPHIN MEDICAL Y CIA. LTDA.</RSR>
+            <MNT>14957</MNT>
+            <IT1>SERVICIO DE TRANSPORTE AEREO GUIA GA 596</IT1>
+            <CAF version="1.0">
+              <DA>
+                <RE>76337075-5</RE>
+                <RS>IMPORTADORA USAEXPRESS LIMITADA</RS>
+                <TD>34</TD>
+                <RNG>
+                  <D>36071</D>
+                  <H>36270</H>
+                </RNG>
+                <FA>2025-11-28</FA>
+                <RSAPK>
+                  <M>m230sqBDnjk6gOB3O/gC3H5bq4ZZ7jIt2HDXHasONuw2c9IfFL7k8aECjo49L5WtGUSkagWdjF81g7TwXHknOQ==</M>
+                  <E>Aw==</E>
+                </RSAPK>
+                <IDK>300</IDK>
+              </DA>
+              <FRMA algoritmo="SHA1withRSA">dJKrKXqdNjOrsgpqN6EWecNkvm38bKTkF6fMvNEqaxcjXpN+HdD//Y3OPyE2dWveIgyp0eDRrjNREMwlJPnZPA==</FRMA>
+            </CAF>
+            <TSTED>2026-01-19T16:30:16</TSTED>
+          </DD>
+          <FRMT algoritmo="SHA1withRSA">HrscNjQ0bgyJWoZqlmdGxzc/aHxfuMHBxusW671I/X6S7jM3uGjxTi1Y/oyhiHEqpV7F00+JAGR8
+icpaRBDNBg==</FRMT>
+        </TED>
+        <TmstFirma>2026-01-19T16:30:16</TmstFirma>
+      </Documento>
+      <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+	<SignedInfo>
+		<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+		<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+		<Reference URI="#T34F36181">
+			<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+			<DigestValue>/1t9s7ZFQMsZ/CuOgFzCsEkinNg=</DigestValue>
+		</Reference>
+	</SignedInfo>
+	<SignatureValue>gQiCRVLO2KdCMTlZGeXLVTgz6UFOzSULvcoDIBnY0RYPFcmR0pLCMQqKgDOrxoe4GsdJk6TSPOYl
+tkwOWJvo1Bp/2IF09Kh5UIeyObwvIi5HJGtoPMNWoaWNRtztvxNXreACYzNx/OaqBcMWlu5uag7o
+wV7YNpKkoT7B86nciViheIGR8CetXoAkCFmjN57ZlMt069QVw8GRDStLTuisZXi8R+XM3fj5VhBt
+/ld6T+E57O7QQGXHUJrwMQhvjs9fV87uXAFNkI74WvCZEstRh273rujGmwfAdyszggGkUmHtPKMJ
+K8dM7G5N7nOKVX7uXOpXpvsD88rMgxLvhG2d8A==</SignatureValue>
+	<KeyInfo>
+		<KeyValue>
+			<RSAKeyValue>
+				<Modulus>voe8uTU6qhhFcRjpdFYjLAC6WtDMDUeAnJTmFu8yC/SNxaj0dzirUaGb1FgfBDPMHsoiaPMx2j0+
+7UdJbAgWEWhFa/2qqu7nPIOnPys2YKW1VOirwd3UPENCmBt9T3ZyNdz/mg8ZC/6mh66oqZVSSa16
+zccd2X0MXrnJHq00/P2I9H8oyRYCrEmjGtep/ObUx/TAPwm9eDXWMIMQRzkJPKUDY23qfibH2dgi
+lbcyNo1SwLbWCseL28zKPb2fxOTyCE24osBBY73sHS4q33yAyXHLGnZbAcpI5+//F4HW3MVNznUT
+nWwnOcjJXWUN9KKGHHTzPe+rFnnUlj9Uh9X6HQ==</Modulus>
+				<Exponent>AQAB</Exponent>
+			</RSAKeyValue>
+		</KeyValue>
+		<X509Data>
+			<X509Certificate>MIIGaTCCBVGgAwIBAgIDBnOcMA0GCSqGSIb3DQEBCwUAMIGmMQswCQYDVQQGEwJDTDEYMBYGA1UE
+ChMPQWNlcHRhLmNvbSBTLkEuMUgwRgYDVQQDEz9BY2VwdGEuY29tIEF1dG9yaWRhZCBDZXJ0aWZp
+Y2Fkb3JhIENsYXNlIDIgUGVyc29uYSBOYXR1cmFsIC0gRzQxHjAcBgkqhkiG9w0BCQEWD2luZm9A
+YWNlcHRhLmNvbTETMBEGA1UEBRMKOTY5MTkwNTAtODAeFw0yNTA3MDQxODAzMDhaFw0yODA3MDQx
+ODAzMDhaMIGBMQswCQYDVQQGEwJDTDEYMBYGA1UEDBMPUEVSU09OQSBOQVRVUkFMMR8wHQYDVQQD
+ExZCRUFUUklaIFNVU0FOQSBST1NBTEVTMSIwIAYJKoZIhvcNAQkBFhNtYWlsbG9uQGZhc3RtYXJr
+LmNsMRMwEQYDVQQFEwoyMjIwNDgxNy02MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA
+voe8uTU6qhhFcRjpdFYjLAC6WtDMDUeAnJTmFu8yC/SNxaj0dzirUaGb1FgfBDPMHsoiaPMx2j0+
+7UdJbAgWEWhFa/2qqu7nPIOnPys2YKW1VOirwd3UPENCmBt9T3ZyNdz/mg8ZC/6mh66oqZVSSa16
+zccd2X0MXrnJHq00/P2I9H8oyRYCrEmjGtep/ObUx/TAPwm9eDXWMIMQRzkJPKUDY23qfibH2dgi
+lbcyNo1SwLbWCseL28zKPb2fxOTyCE24osBBY73sHS4q33yAyXHLGnZbAcpI5+//F4HW3MVNznUT
+nWwnOcjJXWUN9KKGHHTzPe+rFnnUlj9Uh9X6HQIDAQABo4ICwTCCAr0wHwYDVR0jBBgwFoAUZaWr
+Pj/ItlFtEX5fwwoH5kOgCLYwHQYDVR0OBBYEFEQQH6BxHd/1/8NgPDZRtIbX8pR4MAsGA1UdDwQE
+AwIE8DAdBgNVHSUEFjAUBggrBgEFBQcDAgYIKwYBBQUHAwQwEQYJYIZIAYb4QgEBBAQDAgWgMIH1
+BgNVHSAEge0wgeowgecGCCsGAQQBtWsCMIHaMDEGCCsGAQUFBwIBFiVodHRwczovL2FjZzQuYWNl
+cHRhLmNvbS9DUFMtQWNlcHRhY29tMIGkBggrBgEFBQcCAjCBlzAWFg9BY2VwdGEuY29tIFMuQS4w
+AwIBCRp9RWwgdGl0dWxhciBoYSBzaWRvIHZhbGlkYWRvIGVuIGZvcm1hIG9ubGluZSwgcXVlZGFu
+ZG8gaGFiaWxpdGFkbyBlbCBDZXJ0aWZpY2FkbyBwYXJhIHVzbyB0cmlidXRhcmlvLCBwYWdvcywg
+Y29tZXJjaW8geSBvdHJvcy4wWgYDVR0SBFMwUaAYBggrBgEEAcEBAqAMFgo5NjkxOTA1MC04oCQG
+CCsGAQUFBwgDoBgwFgwKOTY5MTkwNTAtOAYIKwYBBAHBAQKBD2luZm9AYWNlcHRhLmNvbTBeBgNV
+HREEVzBVoBgGCCsGAQQBwQEBoAwWCjIyMjA0ODE3LTagJAYIKwYBBQUHCAOgGDAWDAoyMjIwNDgx
+Ny02BggrBgEEAcEBAoETbWFpbGxvbkBmYXN0bWFyay5jbDBHBggrBgEFBQcBAQQ7MDkwNwYIKwYB
+BQUHMAGGK2h0dHBzOi8vYWNnNC5hY2VwdGEuY29tL2FjZzQvb2NzcC9DbGFzZTItRzQwPwYDVR0f
+BDgwNjA0oDKgMIYuaHR0cHM6Ly9hY2c0LmFjZXB0YS5jb20vYWNnNC9jcmwvQ2xhc2UyLUc0LmNy
+bDANBgkqhkiG9w0BAQsFAAOCAQEASHThx9f7lmgIL8/AtaGD19vRPXwpi2F25FjkDbBsUG8w/b3e
+aTQghfnhC/iBNirSq9Gag0+fSA8msHKqqCAstPeQELrbmYKntCJKpeewbyut/EQhdyQDMxj5Fnrz
+M5UC6Mmjr64BoOwnhxe0JmzjDRppVOm8vZKWVHdaxgZ+JUh53FjzCrKmmlJkWRKxTzserAUbOR0P
+DUz9ScT4+PFO2jC2q1wAxYMwd8FB85WvO9vl2ZJUem2M8l/Px7n15WBfycvZpL0QJFAWcMEcHW0u
+Mqi2tFVJ8BB/Nyhu7GfDxM3yanOP2gDojL1Eb1twcP4e7ZuOsrJNAl9aE3lGNv4X8A==</X509Certificate>
+		</X509Data>
+	</KeyInfo>
+</Signature>
+    </DTE></SetDTE>
+</EnvioDTE>

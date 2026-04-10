@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<RespuestaDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" xsi:schemaLocation="http://www.sii.cl/SiiDte RespuestaEnvioDTE_v10.xsd">
+  <Resultado ID="RespuestaDTEMiPE">
+     <Caratula version="1.0">
+      <RutResponde>70770800-K</RutResponde>
+      <RutRecibe>77783690-0</RutRecibe>
+      <IdRespuesta>1002594527</IdRespuesta>
+      <NroDetalles>1</NroDetalles>
+      <TmstFirmaResp>2021-11-15T13:30:34</TmstFirmaResp>
+    </Caratula>
+    <RecepcionEnvio>
+      <NmbEnvio>021636993743704215-2021_33_38988.xml</NmbEnvio>
+      <FchRecep>2021-11-15T13:30:27</FchRecep>
+      <CodEnvio>1323319377</CodEnvio>
+      <EnvioDTEID>IDb60dec6b823344b6b0ecc3f82dca5262</EnvioDTEID>
+      <Digest>WsuhHCBRSzODa/iIaCWeQjH4utU=</Digest>
+      <RutEmisor>77783690-0</RutEmisor>
+      <RutReceptor>70770800-K</RutReceptor>
+      <EstadoRecepEnv>0</EstadoRecepEnv>
+      <RecepEnvGlosa>ERC - Envio Recibido</RecepEnvGlosa>
+      <NroDTE>1</NroDTE>
+      <RecepcionDTE>
+        <TipoDTE>33</TipoDTE>
+        <Folio>38988</Folio>
+        <FchEmis>2021-11-15</FchEmis>
+        <RUTEmisor>77783690-0</RUTEmisor>
+        <RUTRecep>70770800-K</RUTRecep>
+        <MntTotal>175815</MntTotal>
+        <EstadoRecepDTE>0</EstadoRecepDTE>
+        <RecepDTEGlosa>DSR-DTE Recibido Sin Reparos</RecepDTEGlosa>
+      </RecepcionDTE>
+    </RecepcionEnvio>
+  </Resultado>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+<Reference URI="#RespuestaDTEMiPE">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" />
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+<DigestValue>/e1dqqms2LItJ9Ni3GXNkLCkzjA=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue>p7gG9jZ36m5IHfi3gbyqm0wO5c045bN6J14dnGY47nk6Ts+wyC+/pMFuNJ+2/HlK
+qMHMu1AhhvJS4C4+RdIPb5IEObjWBvjTeFouNGj6UbAERR1e7KNERfZRiGSsVebp
+6vh+WZfo/IqIdKTS6mtdrwAhlm7lmz2DlE5FEgVAym0=</SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus>
+rb+VbkKjcKMpHpN4+51JGjRUka/QGD5b91UjuMbhllGNhT41RRLFc1HQrelKacRg
+nOeQd8eBFCO5E3KD60ZrjqEgVbjHtgeDKQIDNS6RpUmcIx8dEi/oEMF/Xbvd+kma
+rqx7r3zL6EdOrMBqPchfDk3B7U4cGkXtMzJaCXhFPUc=
+</Modulus>
+<Exponent>
+AQAB
+</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate>MIIENDCCAxygAwIBAgICGSowDQYJKoZIhvcNAQEFBQAwgasxFjAUBgNVBAMTDVNJ
+SSBSb290IEZ1bmMxGjAYBgNVBAcTEVNhbnRpYWdvIGRlIENoaWxlMR0wGwYDVQQI
+ExRSZWdpb24gTWV0cm9wb2xpdGFuYTELMAkGA1UEBhMCQ0wxIDAeBgkqhkiG9w0B
+CQEWEXNvcG9ydGUtY2FAc2lpLmNsMScwJQYDVQQKEx5TZXJ2aWNpbyBkZSBJbXB1
+ZXN0b3MgSW50ZXJub3MwHhcNMTcwNDI0MTM0NTU4WhcNMjAwNDIzMTM0NTU4WjCB
+yzEkMCIGA1UECxMbRGVwYXJ0YW1lbnRvIGRlIEluZm9ybWF0aWNhMScwJQYDVQQK
+Ex5TZXJ2aWNpbyBkZSBJbXB1ZXN0b3MgSW50ZXJub3MxCzAJBgNVBAYTAkNMMQow
+CAYDVQQIFAF9MRowGAYDVQQHExFTYW50aWFnbyBkZSBDaGlsZTEjMCEGCSqGSIb3
+DQEJARYUYW5kcmVzLmxveW9sYUBzaWkuY2wxIDAeBgNVBAMTF0FuZHJlcyBMb3lv
+bGEgQXN0dWRpbGxvMIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCtv5VuQqNw
+oykek3j7nUkaNFSRr9AYPlv3VSO4xuGWUY2FPjVFEsVzUdCt6UppxGCc55B3x4EU
+I7kTcoPrRmuOoSBVuMe2B4MpAgM1LpGlSZwjHx0SL+gQwX9du936SZqurHuvfMvo
+R06swGo9yF8OTcHtThwaRe0zMloJeEU9RwIDAQABo4HDMIHAMAkGA1UdEwQCMAAw
+TwYDVR0fBEgwRjBEoEKgQIY+aHR0cDovL3d3dy5zaWkuY2wvcGFnaW5hL3JlZ2lz
+dHJvX2NvbnRyaWJ1eWVudGVzL0xhdGVzdENSTC5jcmwwPQYDVR0RBDYwNKAYBggr
+BgEEAcEBAaAMEwoxMDc1MzcwNC1roBgGCCsGAQQBwQEDoAwTCjYwODAzMDAwLUsw
+IwYDVR0SBBwwGqAYBggrBgEEAcEBAqAMEwo2MDgwMzAwMC1LMA0GCSqGSIb3DQEB
+BQUAA4IBAQBm8fiao9sWVRpI5Xr+kt/c/BUccfSFYo3psh1Zuj5ywDHoGZnX5F0u
+n68cHPLzYEvp2ZpVxwQBh3XP8LRdnNaxoZ2hmaCOAK3W3LfG/VB3NnPETt07gMum
+fXJId2V19k+yoOoSGC3kqpbX4BVe8loSgvS0BVJYC8tPN+QbvcfgaMt9ry880OBf
+aimgpeQ+m0ApYVLNqfKY9piYGra4zTqX9q9nPdTpmSkR5Samk0oJ8eQeG4iEJUP9
+6cmL+b03sdpQ376Ft3oRyL2WEm41LZo0ZfpBF+Ptcwwis/BdWNfCKlKI35hMC9pG
+7e+MiVpgOHD+Romz5+AtaMyfaA6u7Kdx</X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature></RespuestaDTE>

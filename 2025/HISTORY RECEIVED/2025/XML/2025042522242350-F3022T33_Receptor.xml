@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns:envio="http://www.sii.cl/SiiDte" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" version="1.0">
+	<SetDTE ID="RE77038596-2_RR77783690-0_TS2025-04-26T022750">
+	<Caratula version="1.0">
+	<RutEmisor>77038596-2</RutEmisor>
+	<RutEnvia>6679279-K</RutEnvia>
+	<RutReceptor>77783690-0</RutReceptor>
+	<FchResol>2014-08-22</FchResol>
+	<NroResol>80</NroResol>
+	<TmstFirmaEnv>2025-04-26T02:27:50</TmstFirmaEnv>
+	<SubTotDTE>
+	<TpoDTE>33</TpoDTE>
+	<NroDTE>1</NroDTE>
+	</SubTotDTE>
+	</Caratula>
+	
+<DTE version="1.0">
+	<Documento ID="F3022T33">
+          <Encabezado>
+            <IdDoc>
+              <TipoDTE>33</TipoDTE>
+              <Folio>3022</Folio>
+              <FchEmis>2025-04-25</FchEmis>
+              <FmaPago>1</FmaPago>
+              <FchVenc>2025-04-25</FchVenc>
+            </IdDoc>
+            <Emisor>
+              <RUTEmisor>77038596-2</RUTEmisor>
+              <RznSoc>GASTRONOMIA Y HOTELERIA MUNICH SPA</RznSoc>
+              <GiroEmis>RESTAURANT Y SERVIICO MOVIL DE COMIDA</GiroEmis>
+              <Acteco>561000</Acteco>
+              <DirOrigen>BALMACEDA 2933</DirOrigen>
+              <CmnaOrigen>PENAFLOR</CmnaOrigen>
+              <CiudadOrigen>SANTIAGO</CiudadOrigen>
+            </Emisor>
+            <Receptor>
+              <RUTRecep>77783690-0</RUTRecep>
+              <RznSocRecep>DOLPHIN MEDICAL SPA</RznSocRecep>
+              <GiroRecep>VENTAS ARTICULOS MEDICOS</GiroRecep>
+              <DirRecep>CALLAO 2970</DirRecep>
+              <CmnaRecep>LAS CONDES</CmnaRecep>
+              <CiudadRecep>SANTIAGO</CiudadRecep>
+            </Receptor>
+            <Totales>
+              <MntNeto>349832</MntNeto>
+              <MntExe>0</MntExe>
+              <TasaIVA>19</TasaIVA>
+              <IVA>66468</IVA>
+              <MntTotal>416300</MntTotal>
+            </Totales>
+          </Encabezado>
+          <Detalle>
+            <NroLinDet>1</NroLinDet>
+            <NmbItem>LIMONADA DE FRAMBUESA Y MENTA</NmbItem>
+            <DscItem>LIMONADA DE FRAMBUESA Y MENTA</DscItem>
+            <QtyItem>7.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>3193.2</PrcItem>
+            <MontoItem>22352</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>2</NroLinDet>
+            <NmbItem>LIMONADA MENTA JENGIBRE</NmbItem>
+            <DscItem>LIMONADA MENTA JENGIBRE</DscItem>
+            <QtyItem>4.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>2941.1</PrcItem>
+            <MontoItem>11764</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>3</NroLinDet>
+            <NmbItem>BILZ</NmbItem>
+            <DscItem>BILZ</DscItem>
+            <QtyItem>2.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>1680.6</PrcItem>
+            <MontoItem>3361</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>4</NroLinDet>
+            <NmbItem>PRISMA SIN GAS</NmbItem>
+            <DscItem>PRISMA SIN GAS</DscItem>
+            <QtyItem>5.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>1512.6</PrcItem>
+            <MontoItem>7563</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>5</NroLinDet>
+            <NmbItem>CACHANTUN</NmbItem>
+            <DscItem>CACHANTUN</DscItem>
+            <QtyItem>1.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>1512.6</PrcItem>
+            <MontoItem>1513</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>6</NroLinDet>
+            <NmbItem>KEM</NmbItem>
+            <DscItem>KEM</DscItem>
+            <QtyItem>1.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>1680.6</PrcItem>
+            <MontoItem>1681</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>7</NroLinDet>
+            <NmbItem>AGUA PRISMA CON GAS</NmbItem>
+            <DscItem>AGUA PRISMA CON GAS</DscItem>
+            <QtyItem>2.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>1512.6</PrcItem>
+            <MontoItem>3025</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>8</NroLinDet>
+            <NmbItem>PEPSI ZERO</NmbItem>
+            <DscItem>PEPSI ZERO</DscItem>
+            <QtyItem>4.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>1680.6</PrcItem>
+            <MontoItem>6722</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>9</NroLinDet>
+            <NmbItem>PAPAS FRITAS TRADICIONAL</NmbItem>
+            <DscItem>PAPAS FRITAS TRADICIONAL</DscItem>
+            <QtyItem>6.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>3193.2</PrcItem>
+            <MontoItem>19159</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>10</NroLinDet>
+            <NmbItem>PURE</NmbItem>
+            <DscItem>PURE</DscItem>
+            <QtyItem>4.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>2689.0</PrcItem>
+            <MontoItem>10756</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>11</NroLinDet>
+            <NmbItem>PALTA PALMITO</NmbItem>
+            <DscItem>PALTA PALMITO</DscItem>
+            <QtyItem>3.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>4369.7</PrcItem>
+            <MontoItem>13109</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>12</NroLinDet>
+            <NmbItem>MEDIA ENSALADA SURTIDA</NmbItem>
+            <DscItem>MEDIA ENSALADA SURTIDA</DscItem>
+            <QtyItem>1.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>5714.2</PrcItem>
+            <MontoItem>5714</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>13</NroLinDet>
+            <NmbItem>ARROZ</NmbItem>
+            <DscItem>ARROZ</DscItem>
+            <QtyItem>2.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>2689.0</PrcItem>
+            <MontoItem>5378</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>14</NroLinDet>
+            <NmbItem>CRUDO</NmbItem>
+            <DscItem>CRUDO</DscItem>
+            <QtyItem>2.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>10840.3</PrcItem>
+            <MontoItem>21681</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>15</NroLinDet>
+            <NmbItem>CEVICHE COCHAYUYO</NmbItem>
+            <DscItem>CEVICHE COCHAYUYO</DscItem>
+            <QtyItem>1.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>4117.6</PrcItem>
+            <MontoItem>4118</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>16</NroLinDet>
+            <NmbItem>EMPANADA QUESO</NmbItem>
+            <DscItem>EMPANADA QUESO</DscItem>
+            <QtyItem>4.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>3193.2</PrcItem>
+            <MontoItem>12773</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>17</NroLinDet>
+            <NmbItem>SCHNITZEL DE POLLO</NmbItem>
+            <DscItem>SCHNITZEL DE POLLO</DscItem>
+            <QtyItem>1.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>6302.5</PrcItem>
+            <MontoItem>6303</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>18</NroLinDet>
+            <NmbItem>MEDIO PERNIL</NmbItem>
+            <DscItem>MEDIO PERNIL</DscItem>
+            <QtyItem>3.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>8403.3</PrcItem>
+            <MontoItem>25210</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>19</NroLinDet>
+            <NmbItem>CHULETA KASLER</NmbItem>
+            <DscItem>CHULETA KASLER</DscItem>
+            <QtyItem>4.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>9075.6</PrcItem>
+            <MontoItem>36302</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>20</NroLinDet>
+            <NmbItem>ENSALADA SALMON</NmbItem>
+            <DscItem>ENSALADA SALMON</DscItem>
+            <QtyItem>1.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>8235.2</PrcItem>
+            <MontoItem>8235</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>21</NroLinDet>
+            <NmbItem>SUPREMA DE AVE</NmbItem>
+            <DscItem>SUPREMA DE AVE</DscItem>
+            <QtyItem>1.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>5714.2</PrcItem>
+            <MontoItem>5714</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>22</NroLinDet>
+            <NmbItem>ENSALADA CAMARON</NmbItem>
+            <DscItem>ENSALADA CAMARON</DscItem>
+            <QtyItem>1.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>7983.1</PrcItem>
+            <MontoItem>7983</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>23</NroLinDet>
+            <NmbItem>LOMO LISO</NmbItem>
+            <DscItem>LOMO LISO</DscItem>
+            <QtyItem>2.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>10756.3</PrcItem>
+            <MontoItem>21513</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>24</NroLinDet>
+            <NmbItem>GOULASH</NmbItem>
+            <DscItem>GOULASH</DscItem>
+            <QtyItem>1.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>4957.9</PrcItem>
+            <MontoItem>4958</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>25</NroLinDet>
+            <NmbItem>MIX HOJAS VERDES</NmbItem>
+            <DscItem>MIX HOJAS VERDES</DscItem>
+            <QtyItem>2.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>6050.4</PrcItem>
+            <MontoItem>12101</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>26</NroLinDet>
+            <NmbItem>LOMO VETADO</NmbItem>
+            <DscItem>LOMO VETADO</DscItem>
+            <QtyItem>2.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>10756.3</PrcItem>
+            <MontoItem>21513</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>27</NroLinDet>
+            <NmbItem>MINI HAMBURGUESA</NmbItem>
+            <DscItem>MINI HAMBURGUESA</DscItem>
+            <QtyItem>1.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>4957.9</PrcItem>
+            <MontoItem>4958</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>28</NroLinDet>
+            <NmbItem>EXTRA TOMATE</NmbItem>
+            <DscItem>EXTRA TOMATE</DscItem>
+            <QtyItem>1.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>672.2</PrcItem>
+            <MontoItem>672</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>29</NroLinDet>
+            <NmbItem>STRUDEL CON HELADO</NmbItem>
+            <DscItem>STRUDEL CON HELADO</DscItem>
+            <QtyItem>1.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>4621.8</PrcItem>
+            <MontoItem>4622</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>30</NroLinDet>
+            <NmbItem>CARROT CAKE</NmbItem>
+            <DscItem>CARROT CAKE</DscItem>
+            <QtyItem>1.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>2100.8</PrcItem>
+            <MontoItem>2101</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>31</NroLinDet>
+            <NmbItem>COPA HELADO SIMPLE</NmbItem>
+            <DscItem>COPA HELADO SIMPLE</DscItem>
+            <QtyItem>6.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>2436.9</PrcItem>
+            <MontoItem>14621</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>32</NroLinDet>
+            <NmbItem>STRUDEL SOLO</NmbItem>
+            <DscItem>STRUDEL SOLO</DscItem>
+            <QtyItem>1.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>3193.2</PrcItem>
+            <MontoItem>3193</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>33</NroLinDet>
+            <NmbItem>TE HOJA</NmbItem>
+            <DscItem>TE HOJA</DscItem>
+            <QtyItem>3.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>2100.8</PrcItem>
+            <MontoItem>6302</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>34</NroLinDet>
+            <NmbItem>CAFE ESSPRESO</NmbItem>
+            <DscItem>CAFE ESSPRESO</DscItem>
+            <QtyItem>1.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>1848.7</PrcItem>
+            <MontoItem>1849</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>35</NroLinDet>
+            <NmbItem>JUGO DE FRUTILLA</NmbItem>
+            <DscItem>JUGO DE FRUTILLA</DscItem>
+            <QtyItem>1.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>2943.0</PrcItem>
+            <MontoItem>2943</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>36</NroLinDet>
+            <NmbItem>PURE PICANTE</NmbItem>
+            <DscItem>PURE PICANTE</DscItem>
+            <QtyItem>3.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>2690.0</PrcItem>
+            <MontoItem>8070</MontoItem>
+          </Detalle>
+        		<TED version="1.0"><DD><RE>77038596-2</RE><TD>33</TD><F>3022</F><FE>2025-04-25</FE><RR>77783690-0</RR><RSR>DOLPHIN MEDICAL SPA</RSR><MNT>416300</MNT><IT1>LIMONADA DE FRAMBUESA Y MENTA</IT1><CAF version="1.0"><DA><RE>77038596-2</RE><RS>GASTRONOMIA Y HOTELERIA MUNICH SPA</RS><TD>33</TD><RNG><D>2750</D><H>3246</H></RNG><FA>2025-01-03</FA><RSAPK><M>6AYFjKu/z5m3aNNoIOtaDP96/xSkbqTk/lwhId7MEkQFFPMn+zM0NxzQq+TS0rsbTEmdmpNaic4WzKrGtyrIgQ==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">DjN/VWI6rNSHiuHyE33ZXx3YbOPa5oS34MEQGG6kRu5POjRCkDMep3PxFeh54hs3idll4Q+AvZZKxvqBYQ3Tdw==</FRMA></CAF><TSTED>2025-04-25T22:27:43</TSTED></DD><FRMT algoritmo="SHA1withRSA">X7bhNNRwkA1ttT3e5bLrnhSutX6jpd89XERHxKPuRww7TGpmEL/GTmm2Ei7SZsNEZiv8CVLYEJuBZf2qKI8ljg==</FRMT></TED>
+			<TmstFirma>2025-04-25T22:27:43</TmstFirma>
+	</Documento>
+	<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+	<SignedInfo>
+	<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+	<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+	<Reference URI="#F3022T33">
+	<Transforms>
+	<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+	</Transforms>
+	<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+	<DigestValue>2hlGqFMnWOp3SeJOwWZiavzZfOg=</DigestValue>
+	</Reference>
+	</SignedInfo>
+	<SignatureValue>1ftoaH5tYhf2NDEoJwqv+rHrClo+nHerUhJaYbm79+oUccWgvHzdKo+m4LdkTWM6
+55XpX8LAfSA76cIVmDKJf33xM6APWMltqfqdYKAgzJ8kt7WjMomqwxZaNwi4ffiW
+GsMgzkZSW9CB5l1+x0IztEwNy3jgRDJpHq/vSQI7uPhXPcL7HW8mCq1yalsfnqZE
+hs4raNqSITQjKfNsP1MPjKJb40cOO2bA17cPLdB1pH4zDDnIT2mSA6rdUYd2Z4Zz
+nzAprOxcoKwMPxHoaqe5HPrkoIysr84RQQ6zggGhyHGsoCtWYlpaAGvyIHz1RlyN
+Ppe8jIm4GwzCX0A2K19nMA==</SignatureValue>
+	<KeyInfo>
+	<KeyValue>
+<RSAKeyValue>
+<Modulus>
+2L20ztnbgsor1ELKyKKQhhjGoc2pqyCw0X71YYEK7ecW1V5fXMZX9K/Sr2+P+ywH
+xiS1ud8r90AzgjUIV+M8hP7ewVcKwG5BzAX6KQkfxHLTJ4GZk0TLWwG+63VdxkH8
+29aSq5MzVYZuz1MqvHnU0XbUIq2Os73pSjoiA6GTUHhD6a18q26BHOzXwFZeGSW4
+7HeOwCQF4/1/6PCC/25IdJFdXPEYR7Osn46HqBpmLanCmFZ/hmj1NjFEsa5hhpgx
+TZtn31z2T//uiC7WvVhrjyamdKztVWRtfAg335cQD/zVj23GFd16TEZmJFcGNmo+
+reiAZpUzXluJTgcEQukrrw==
+</Modulus>
+<Exponent>
+AQAB
+</Exponent>
+</RSAKeyValue>
+</KeyValue>
+	<X509Data>
+<X509Certificate>MIIGpjCCBY6gAwIBAgIIA7dWNZukeKwwDQYJKoZIhvcNAQELBQAwgboxHjAcBgkq
+hkiG9w0BCQEWD3NvcG9ydGVAaWRvay5jbDEiMCAGA1UEAwwZSURPSyBGSVJNQSBF
+TEVDVFJPTklDQSBWMjEXMBUGA1UECwwOUlVULTc2NjEwNzE4LTQxIDAeBgNVBAsM
+F0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMRkwFwYDVQQKDBBCUE8gQWR2aXNvcnMg
+U3BBMREwDwYDVQQHDAhTYW50aWFnbzELMAkGA1UEBhMCQ0wwHhcNMjQxMTA4MTYx
+MDQ3WhcNMjUxMTAyMTQyMjUxWjB0MSQwIgYDVQQDDBtIRUxFTkEgU09MRURBRCBS
+SU9TIE1FTkRPWkExHjAcBgkqhkiG9w0BCQEWD2hyaW9zQG11bmljaC5jbDESMBAG
+A1UEBRMJNjY3OTI3OS1LMQswCQYDVQQGEwJDTDELMAkGA1UEBwwCUk0wggEiMA0G
+CSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDYvbTO2duCyivUQsrIopCGGMahzamr
+ILDRfvVhgQrt5xbVXl9cxlf0r9Kvb4/7LAfGJLW53yv3QDOCNQhX4zyE/t7BVwrA
+bkHMBfopCR/EctMngZmTRMtbAb7rdV3GQfzb1pKrkzNVhm7PUyq8edTRdtQirY6z
+velKOiIDoZNQeEPprXyrboEc7NfAVl4ZJbjsd47AJAXj/X/o8IL/bkh0kV1c8RhH
+s6yfjoeoGmYtqcKYVn+GaPU2MUSxrmGGmDFNm2ffXPZP/+6ILta9WGuPJqZ0rO1V
+ZG18CDfflxAP/NWPbcYV3XpMRmYkVwY2aj6t6IBmlTNeW4lOBwRC6SuvAgMBAAGj
+ggLzMIIC7zAJBgNVHRMEAjAAMB8GA1UdIwQYMBaAFPBsM7+sl5NYeqHgzp7s6N77
+ZT76MIGYBgNVHSAEgZAwgY0wgYoGCisGAQQBg4weAQQwfDAsBggrBgEFBQcCARYg
+aHR0cHM6Ly9wc2MuaWRvay5jbC9vcGVuL2Nwcy5wZGYwTAYIKwYBBQUHAgIwQB4+
+AEMAZQByAHQAaQBmAGkAYwBhAGQAbwAgAHAAYQByAGEAIAB1AHMAbwAgAFQAcgBp
+AGIAdQB0AGEAcgBpAG8wggGuBgNVHR8EggGlMIIBoTCCAZ2ggdeggdSGgdFodHRw
+Oi8vY2FmaXJtYS5pZG9rLmNsL2VqYmNhL3B1YmxpY3dlYi93ZWJkaXN0L2NlcnRk
+aXN0P2NtZD1jcmwmaXNzdWVyPUU9c29wb3J0ZUBpZG9rLmNsLENOPUlET0slMjBG
+SVJNQSUyMEVMRUNUUk9OSUNBJTIwVjQsT1U9UlVULTc2NjEwNzE4LTQsT1U9QXV0
+b3JpZGFkJTIwQ2VydGlmaWNhZG9yYSxPPUJQTyUyMEFkdmlzb3JzJTIwU3BBLEw9
+U2FudGlhZ28sQz1DTKKBwKSBvTCBujEeMBwGCSqGSIb3DQEJARYPc29wb3J0ZUBp
+ZG9rLmNsMSIwIAYDVQQDDBlJRE9LIEZJUk1BIEVMRUNUUk9OSUNBIFY0MRcwFQYD
+VQQLDA5SVVQtNzY2MTA3MTgtNDEgMB4GA1UECwwXQXV0b3JpZGFkIENlcnRpZmlj
+YWRvcmExGTAXBgNVBAoMEEJQTyBBZHZpc29ycyBTcEExETAPBgNVBAcMCFNhbnRp
+YWdvMQswCQYDVQQGEwJDTDAdBgNVHQ4EFgQUIn9tb9sdBQ+geIUVKk6eWBiDCTww
+CwYDVR0PBAQDAgSQMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKNzY2MTA3MTgt
+NDAjBgNVHREEHDAaoBgGCCsGAQQBwQEBoAwWCjA2Njc5Mjc5LUswDQYJKoZIhvcN
+AQELBQADggEBAALJuN7kCnpv9QKaumWq9Np+5Y7g2dI0f86k0nllsnPEzgT7uJZn
+bgXFWriE/Chv//ss5CvgGgy2hRyrMvAZEn95XhMjI6SyNh6efyi2nJ1pnv6rNGhH
+1eKALIze4tQPJJ8jhvjo9BWuO+LFZiBMEYC2+WR+hyKgY4d7RNUIVECWFplWSp7p
+/HQYiQmcstB1+eh672/3bE4nTtl/4xhspFbGhJXYEYh1/Ke+C3koHVjrLRNqFAEu
+QdgsOADbzZz3vvJqBh/gjOGonRZ+7JlDYMbfXEWPK0U/EP1if0Yfx2W/vLV7Sujj
+DwzghdN/IUOAOveXXogrYCAeqiOib11sa28=</X509Certificate>
+</X509Data>
+	</KeyInfo>
+	</Signature>
+	</DTE>
+
+	</SetDTE>
+	<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+	<SignedInfo>
+	<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+	<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+	<Reference URI="#RE77038596-2_RR77783690-0_TS2025-04-26T022750">
+	<Transforms>
+	<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+	</Transforms>
+	<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+	<DigestValue>7VNguxr030K1F+2IsQNgyJQ14S4=</DigestValue>
+	</Reference>
+	</SignedInfo>
+	<SignatureValue>lzq0zHWx3MRxPP3NzgpLQLuYJ4pErO8xiiVt8YGY0oNMMIiU6rOcpRhcgt1XL5z6
+g8bIHA694jeGLrVbFLi8eqT1fNRsp68RyhHi0fsIFSdEvSYMho2Wpf4/Yb+0JUAz
+rnXWTSaYqaFq8aWSwzYtneoB+GtWohuLJVFWnQXp5HHx68AQZb35kNNwS9DsFKSS
+RHXQwNVoaAUkARfYQgC8B4mtb7Sa1733EAYG/+3WDKurb6karKJytZNe5hAa13y8
+5VTY3CMHSn7XnNotx4rIC3hLP/vDf515VtpsOUBFVPJGqnTJwHUuDuQ5BF/RHdkg
+b/x4jKDkyudiJlnR7Dn+ng==</SignatureValue>
+	<KeyInfo>
+	<KeyValue>
+<RSAKeyValue>
+<Modulus>
+2L20ztnbgsor1ELKyKKQhhjGoc2pqyCw0X71YYEK7ecW1V5fXMZX9K/Sr2+P+ywH
+xiS1ud8r90AzgjUIV+M8hP7ewVcKwG5BzAX6KQkfxHLTJ4GZk0TLWwG+63VdxkH8
+29aSq5MzVYZuz1MqvHnU0XbUIq2Os73pSjoiA6GTUHhD6a18q26BHOzXwFZeGSW4
+7HeOwCQF4/1/6PCC/25IdJFdXPEYR7Osn46HqBpmLanCmFZ/hmj1NjFEsa5hhpgx
+TZtn31z2T//uiC7WvVhrjyamdKztVWRtfAg335cQD/zVj23GFd16TEZmJFcGNmo+
+reiAZpUzXluJTgcEQukrrw==
+</Modulus>
+<Exponent>
+AQAB
+</Exponent>
+</RSAKeyValue>
+</KeyValue>
+	<X509Data>
+<X509Certificate>MIIGpjCCBY6gAwIBAgIIA7dWNZukeKwwDQYJKoZIhvcNAQELBQAwgboxHjAcBgkq
+hkiG9w0BCQEWD3NvcG9ydGVAaWRvay5jbDEiMCAGA1UEAwwZSURPSyBGSVJNQSBF
+TEVDVFJPTklDQSBWMjEXMBUGA1UECwwOUlVULTc2NjEwNzE4LTQxIDAeBgNVBAsM
+F0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMRkwFwYDVQQKDBBCUE8gQWR2aXNvcnMg
+U3BBMREwDwYDVQQHDAhTYW50aWFnbzELMAkGA1UEBhMCQ0wwHhcNMjQxMTA4MTYx
+MDQ3WhcNMjUxMTAyMTQyMjUxWjB0MSQwIgYDVQQDDBtIRUxFTkEgU09MRURBRCBS
+SU9TIE1FTkRPWkExHjAcBgkqhkiG9w0BCQEWD2hyaW9zQG11bmljaC5jbDESMBAG
+A1UEBRMJNjY3OTI3OS1LMQswCQYDVQQGEwJDTDELMAkGA1UEBwwCUk0wggEiMA0G
+CSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDYvbTO2duCyivUQsrIopCGGMahzamr
+ILDRfvVhgQrt5xbVXl9cxlf0r9Kvb4/7LAfGJLW53yv3QDOCNQhX4zyE/t7BVwrA
+bkHMBfopCR/EctMngZmTRMtbAb7rdV3GQfzb1pKrkzNVhm7PUyq8edTRdtQirY6z
+velKOiIDoZNQeEPprXyrboEc7NfAVl4ZJbjsd47AJAXj/X/o8IL/bkh0kV1c8RhH
+s6yfjoeoGmYtqcKYVn+GaPU2MUSxrmGGmDFNm2ffXPZP/+6ILta9WGuPJqZ0rO1V
+ZG18CDfflxAP/NWPbcYV3XpMRmYkVwY2aj6t6IBmlTNeW4lOBwRC6SuvAgMBAAGj
+ggLzMIIC7zAJBgNVHRMEAjAAMB8GA1UdIwQYMBaAFPBsM7+sl5NYeqHgzp7s6N77
+ZT76MIGYBgNVHSAEgZAwgY0wgYoGCisGAQQBg4weAQQwfDAsBggrBgEFBQcCARYg
+aHR0cHM6Ly9wc2MuaWRvay5jbC9vcGVuL2Nwcy5wZGYwTAYIKwYBBQUHAgIwQB4+
+AEMAZQByAHQAaQBmAGkAYwBhAGQAbwAgAHAAYQByAGEAIAB1AHMAbwAgAFQAcgBp
+AGIAdQB0AGEAcgBpAG8wggGuBgNVHR8EggGlMIIBoTCCAZ2ggdeggdSGgdFodHRw
+Oi8vY2FmaXJtYS5pZG9rLmNsL2VqYmNhL3B1YmxpY3dlYi93ZWJkaXN0L2NlcnRk
+aXN0P2NtZD1jcmwmaXNzdWVyPUU9c29wb3J0ZUBpZG9rLmNsLENOPUlET0slMjBG
+SVJNQSUyMEVMRUNUUk9OSUNBJTIwVjQsT1U9UlVULTc2NjEwNzE4LTQsT1U9QXV0
+b3JpZGFkJTIwQ2VydGlmaWNhZG9yYSxPPUJQTyUyMEFkdmlzb3JzJTIwU3BBLEw9
+U2FudGlhZ28sQz1DTKKBwKSBvTCBujEeMBwGCSqGSIb3DQEJARYPc29wb3J0ZUBp
+ZG9rLmNsMSIwIAYDVQQDDBlJRE9LIEZJUk1BIEVMRUNUUk9OSUNBIFY0MRcwFQYD
+VQQLDA5SVVQtNzY2MTA3MTgtNDEgMB4GA1UECwwXQXV0b3JpZGFkIENlcnRpZmlj
+YWRvcmExGTAXBgNVBAoMEEJQTyBBZHZpc29ycyBTcEExETAPBgNVBAcMCFNhbnRp
+YWdvMQswCQYDVQQGEwJDTDAdBgNVHQ4EFgQUIn9tb9sdBQ+geIUVKk6eWBiDCTww
+CwYDVR0PBAQDAgSQMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKNzY2MTA3MTgt
+NDAjBgNVHREEHDAaoBgGCCsGAQQBwQEBoAwWCjA2Njc5Mjc5LUswDQYJKoZIhvcN
+AQELBQADggEBAALJuN7kCnpv9QKaumWq9Np+5Y7g2dI0f86k0nllsnPEzgT7uJZn
+bgXFWriE/Chv//ss5CvgGgy2hRyrMvAZEn95XhMjI6SyNh6efyi2nJ1pnv6rNGhH
+1eKALIze4tQPJJ8jhvjo9BWuO+LFZiBMEYC2+WR+hyKgY4d7RNUIVECWFplWSp7p
+/HQYiQmcstB1+eh672/3bE4nTtl/4xhspFbGhJXYEYh1/Ke+C3koHVjrLRNqFAEu
+QdgsOADbzZz3vvJqBh/gjOGonRZ+7JlDYMbfXEWPK0U/EP1if0Yfx2W/vLV7Sujj
+DwzghdN/IUOAOveXXogrYCAeqiOib11sa28=</X509Certificate>
+</X509Data>
+	</KeyInfo>
+	</Signature>
+	</EnvioDTE>

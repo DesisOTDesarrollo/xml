@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd">
+<SetDTE ID="IDc3bd66588744488e95aeb371b7915946">
+<Caratula version="1.0">
+<RutEmisor>61605000-1</RutEmisor>
+<RutEnvia>13272698-1</RutEnvia>
+<RutReceptor>77783690-0</RutReceptor>
+<FchResol>2014-08-22</FchResol>
+<NroResol>80</NroResol>
+<TmstFirmaEnv>2022-11-17T16:50:30</TmstFirmaEnv>
+
+<SubTotDTE><TpoDTE>34</TpoDTE><NroDTE>1</NroDTE></SubTotDTE></Caratula>
+<DTE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0">
+      <Documento ID="T34F1191835">
+        <Encabezado>
+          <IdDoc>
+            <TipoDTE>34</TipoDTE>
+            <Folio>1191835</Folio>
+            <FchEmis>2022-11-17</FchEmis>
+            <FchVenc>2022-11-17</FchVenc>
+          </IdDoc>
+          <Emisor>
+            <RUTEmisor>61605000-1</RUTEmisor>
+            <RznSoc>Instituto de Salud Publica de Chile</RznSoc>
+            <GiroEmis>Laboratorio de Referencia y Fiscalización</GiroEmis>
+            <Acteco>519000</Acteco>
+            <DirOrigen>Marathon 1000</DirOrigen>
+            <CmnaOrigen>Ñuñoa</CmnaOrigen>
+            <CiudadOrigen>Santiago</CiudadOrigen>
+          </Emisor>
+          <Receptor>
+            <RUTRecep>77783690-0</RUTRecep>
+            <CdgIntRecep>77783690-0</CdgIntRecep>
+            <RznSocRecep>DOLPHIN MEDICAL SPA</RznSocRecep>
+            <GiroRecep>VENTA AL POR MENOR DE OTROS PRODUCTOS EN</GiroRecep>
+            <DirRecep>CALLAO 2970 OF. 806</DirRecep>
+            <CmnaRecep>LAS CONDES</CmnaRecep>
+            <CiudadRecep>SANTIAGO</CiudadRecep>
+            <DirPostal />
+            <CmnaPostal />
+          </Receptor>
+          <Totales>
+            <MntNeto>0</MntNeto>
+            <MntExe>46663</MntExe>
+            <MntTotal>46663</MntTotal>
+          </Totales>
+        </Encabezado>
+        <Detalle>
+          <NroLinDet>1</NroLinDet>
+          <CdgItem>
+            <TpoCodigo>INT</TpoCodigo>
+            <VlrCodigo>4111027</VlrCodigo>
+          </CdgItem>
+          <NmbItem>CERTIFICADO DESTINACION ADUANERA,LEY 181</NmbItem>
+          <QtyItem>1</QtyItem>
+          <UnmdItem>UND</UnmdItem>
+          <PrcItem>46663.0</PrcItem>
+          <MontoItem>46663</MontoItem>
+        </Detalle>
+        <Referencia>
+          <NroLinRef>1</NroLinRef>
+          <TpoDocRef>801</TpoDocRef>
+          <FolioRef>1589923</FolioRef>
+          <FchRef>2022-11-17</FchRef>
+        </Referencia>
+        <TED version="1.0">
+          <DD>
+            <RE>61605000-1</RE>
+            <TD>34</TD>
+            <F>1191835</F>
+            <FE>2022-11-17</FE>
+            <RR>77783690-0</RR>
+            <RSR>DOLPHIN MEDICAL SPA</RSR>
+            <MNT>46663</MNT>
+            <IT1>CERTIFICADO DESTINACION ADUANERA,LEY 181</IT1>
+            <CAF version="1.0">
+              <DA>
+                <RE>61605000-1</RE>
+                <RS>INSTITUTO DE SALUD PUBLICA DE CHILE</RS>
+                <TD>34</TD>
+                <RNG>
+                  <D>1100801</D>
+                  <H>1220800</H>
+                </RNG>
+                <FA>2022-02-09</FA>
+                <RSAPK>
+                  <M>xZQYMPHWz5u3LiZVlFm+oR2+w8AWy3DsyMj9Np7N4CZ9KKWj1ZGlfXRTdVbsnqxoHbSGMn587qIbcvFfOISKfQ==</M>
+                  <E>Aw==</E>
+                </RSAPK>
+                <IDK>300</IDK>
+              </DA>
+              <FRMA algoritmo="SHA1withRSA">LRinUrqNeQV6478U8nd4PGOJ+mBzlShqwElqVYjoyKyfZaz1q9LjucnZmsx31+2eBeaVqfo4XTs6U83ENf+YYw==</FRMA>
+            </CAF>
+            <TSTED>2022-11-17T16:41:38</TSTED>
+          </DD>
+          <FRMT algoritmo="SHA1withRSA">SEoQc+pXJiKWiF1OXM5lyhP3cZ70iO3Xu4baEtbqYBPC8e8SwAouxxQwAPc3QmFMpcsb5Emg2EOw
+A52KIIZo6A==</FRMT>
+        </TED>
+        <TmstFirma>2022-11-17T16:41:38</TmstFirma>
+      </Documento>
+      <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+	<SignedInfo>
+		<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+		<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+		<Reference URI="#T34F1191835">
+			<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+			<DigestValue>gow7FcPenD9VJ2YUYJO9l8ObUGA=</DigestValue>
+		</Reference>
+	</SignedInfo>
+	<SignatureValue>HLPT3EVzofQOOrFJLwiU2NVeo1XSWHGwdz7YI/MGuYDB7cXE7CqWFfXczXBmEyGYELoB0dp7DAg2
+r03GvQ1QMQjnsn0FGIY9dhAD3ZxClufgFv8tUBiyRKAgyB+XwSkoPgi/aHklqXgBTs6qYgDTNR93
+ZhbB5mB/NQjm5cmO+mlVFc8l4z6We2C6hRYxi3H58JESH95D/BSHtgkD9dsaPURyp/QLNFzIenai
+BnYku0iat6oZS84A4ZInAdMweSBt16GU5tRCORnkC89NXYd+XXbnlFccaqMR8cHx9I+/lvIMYwIy
+V6KZb+0u1mWrPWrLqkYftgeJKVhfhGKt3O6Z2A==</SignatureValue>
+	<KeyInfo>
+		<KeyValue>
+			<RSAKeyValue>
+				<Modulus>v5xtkcQ76czRMIJhQcl3WrascE1TXI6Fjx6SoeiXYo4SE75AAs0tcgAmrmZ/dGouC0pdpZdFO2Da
+mybPYSOjsyI7TIo5VQlYVh5depkQQaUuUMgnDUt4eAWqvvYeHMET5Dp0+Qtt39fLXP4fvuSDK/G+
+lj9pRN5Sy0lqAP2xhUu8q/Kog9edHQscqOrWMoCy8ko7nEEdQtLfyvWBeQRgSpllbCoaZmJagbav
+vuJE7yzY+NwwxCAARMITL0B9ZJ4jtVU7FVGHrfVMgQi9ZkxjlJrv6fsqFvcA4JbGBGIZNYcC+UXm
+EcUBj4C64DXEDzON9wWMKhjRo8cJhBSHucwKew==</Modulus>
+				<Exponent>AQAB</Exponent>
+			</RSAKeyValue>
+		</KeyValue>
+		<X509Data>
+			<X509Certificate>MIIGbjCCBVagAwIBAgIDBggxMA0GCSqGSIb3DQEBCwUAMIGmMQswCQYDVQQGEwJDTDEYMBYGA1UE
+ChMPQWNlcHRhLmNvbSBTLkEuMUgwRgYDVQQDEz9BY2VwdGEuY29tIEF1dG9yaWRhZCBDZXJ0aWZp
+Y2Fkb3JhIENsYXNlIDIgUGVyc29uYSBOYXR1cmFsIC0gRzQxHjAcBgkqhkiG9w0BCQEWD2luZm9A
+YWNlcHRhLmNvbTETMBEGA1UEBRMKOTY5MTkwNTAtODAeFw0yMjEwMTgxMzQ4MDJaFw0yMzEwMTgx
+MzQ4MDJaMIGJMQswCQYDVQQGEwJDTDEYMBYGA1UEDBMPUEVSU09OQSBOQVRVUkFMMSowKAYDVQQD
+EyFKT1NTRUxZTiBERUwgUElMQVIgQUdVQVlPIEFSQVZFTkExHzAdBgkqhkiG9w0BCQEWEGphZ3Vh
+eW9AaXNwY2guY2wxEzARBgNVBAUTCjE3NzU4MjE5LTAwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAw
+ggEKAoIBAQC/nG2RxDvpzNEwgmFByXdatqxwTVNcjoWPHpKh6JdijhITvkACzS1yACauZn90ai4L
+Sl2ll0U7YNqbJs9hI6OzIjtMijlVCVhWHl16mRBBpS5QyCcNS3h4Baq+9h4cwRPkOnT5C23f18tc
+/h++5IMr8b6WP2lE3lLLSWoA/bGFS7yr8qiD150dCxyo6tYygLLySjucQR1C0t/K9YF5BGBKmWVs
+KhpmYlqBtq++4kTvLNj43DDEIABEwhMvQH1kniO1VTsVUYet9UyBCL1mTGOUmu/p+yoW9wDglsYE
+Yhk1hwL5ReYRxQGPgLrgNcQPM433BYwqGNGjxwmEFIe5zAp7AgMBAAGjggK+MIICujAfBgNVHSME
+GDAWgBRlpas+P8i2UW0Rfl/DCgfmQ6AItjAdBgNVHQ4EFgQU4d1Amx2fqZnljNtd+Kj4RecHFecw
+CwYDVR0PBAQDAgTwMB0GA1UdJQQWMBQGCCsGAQUFBwMCBggrBgEFBQcDBDARBglghkgBhvhCAQEE
+BAMCBaAwgfUGA1UdIASB7TCB6jCB5wYIKwYBBAG1awIwgdowMQYIKwYBBQUHAgEWJWh0dHBzOi8v
+YWNnNC5hY2VwdGEuY29tL0NQUy1BY2VwdGFjb20wgaQGCCsGAQUFBwICMIGXMBYWD0FjZXB0YS5j
+b20gUy5BLjADAgEJGn1FbCB0aXR1bGFyIGhhIHNpZG8gdmFsaWRhZG8gZW4gZm9ybWEgb25saW5l
+LCBxdWVkYW5kbyBoYWJpbGl0YWRvIGVsIENlcnRpZmljYWRvIHBhcmEgdXNvIHRyaWJ1dGFyaW8s
+IHBhZ29zLCBjb21lcmNpbyB5IG90cm9zLjBaBgNVHRIEUzBRoBgGCCsGAQQBwQECoAwWCjk2OTE5
+MDUwLTigJAYIKwYBBQUHCAOgGDAWDAo5NjkxOTA1MC04BggrBgEEAcEBAoEPaW5mb0BhY2VwdGEu
+Y29tMFsGA1UdEQRUMFKgGAYIKwYBBAHBAQGgDBYKMTc3NTgyMTktMKAkBggrBgEFBQcIA6AYMBYM
+CjE3NzU4MjE5LTAGCCsGAQQBwQECgRBqYWd1YXlvQGlzcGNoLmNsMEcGCCsGAQUFBwEBBDswOTA3
+BggrBgEFBQcwAYYraHR0cHM6Ly9hY2c0LmFjZXB0YS5jb20vYWNnNC9vY3NwL0NsYXNlMi1HNDA/
+BgNVHR8EODA2MDSgMqAwhi5odHRwczovL2FjZzQuYWNlcHRhLmNvbS9hY2c0L2NybC9DbGFzZTIt
+RzQuY3JsMA0GCSqGSIb3DQEBCwUAA4IBAQB5r6YJQxl7x+t/EJ7O0U9vbfv4dXo//hoL9WdSToc7
+4VkgTMydX+iqAtJtY5JWy0De2rF7do5iB9ZDm+Uwm3/NZunanGWHtk6Gg5msZCuccjxXfqKCHRPY
+lak3MGBjHg9XnUEBSRV7NQSp03Hpb7pHrQ24RFSGUING2pcha+81rbWhcODSPqsz3ZGofh61HlbX
+DwPVas8S7x3cv25Cc8Cjl0AQccOiltRZXw4zmyPoqoir40QexElIpbZX2Kux1y81DP9mSxj9gdPD
+zegubSGWNrFVYIXywa8V8Oz5Eu180IOnsqU3imtwmvqPz89plFbVNKdXRBHAtk4L2OHhk1C0</X509Certificate>
+		</X509Data>
+	</KeyInfo>
+</Signature>
+    </DTE></SetDTE>
+</EnvioDTE>

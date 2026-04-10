@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" version="1.0"> <SetDTE ID="ID8da86d7029f34b88b287ed1cc69aef2a"><Caratula version="1.0">    <RutEmisor>76120063-1</RutEmisor>    <RutEnvia>10669446-K</RutEnvia>    <RutReceptor>77783690-0</RutReceptor>    <FchResol>2014-08-22</FchResol>    <NroResol>80</NroResol>    <TmstFirmaEnv>2021-07-15T20:13:27</TmstFirmaEnv>      <SubTotDTE><TpoDTE>34</TpoDTE><NroDTE>1</NroDTE></SubTotDTE></Caratula><DTE version="1.0"><Documento ID="D034F36174">
+<!-- DTE vs. 2.1.61-->
+<Encabezado>
+<IdDoc>
+<TipoDTE>34</TipoDTE>
+<Folio>36174</Folio>
+<FchEmis>2021-07-02</FchEmis>
+<TpoTranVenta>1</TpoTranVenta>
+<FmaPago>2</FmaPago>
+<TermPagoGlosa>CONTADO</TermPagoGlosa>
+<FchVenc>2021-07-02</FchVenc>
+</IdDoc>
+<Emisor>
+<RUTEmisor>76120063-1</RUTEmisor>
+<RznSoc>MULTIAVAL DOS S.A.G.R.</RznSoc>
+<GiroEmis>Garantias Reciprocas</GiroEmis>
+<Acteco>663091</Acteco>
+<Acteco>702000</Acteco>
+<Acteco>829900</Acteco>
+<DirOrigen>Avenida Providencia 1208 Oficina 1803</DirOrigen>
+<CmnaOrigen>Providencia</CmnaOrigen>
+<CiudadOrigen>Santiago</CiudadOrigen>
+</Emisor>
+<Receptor>
+<RUTRecep>77783690-0</RUTRecep>
+<CdgIntRecep>77783690</CdgIntRecep>
+<RznSocRecep>DOLPHIN MEDICAL SPA</RznSocRecep>
+<GiroRecep>61 Comercio al por mayor</GiroRecep>
+<DirRecep>CALLAO 2970 2970</DirRecep>
+<CmnaRecep>Las Condes</CmnaRecep>
+<CiudadRecep>Santiago</CiudadRecep>
+<CiudadPostal>8320000</CiudadPostal>
+</Receptor>
+<Totales>
+<MntExe>75461</MntExe>
+<MntTotal>75461</MntTotal>
+</Totales>
+</Encabezado>
+<Detalle>
+<NroLinDet>1</NroLinDet>
+<CdgItem>
+<TpoCodigo>INT1</TpoCodigo>
+<VlrCodigo>CFT ON LINE</VlrCodigo>
+</CdgItem>
+<IndExe>1</IndExe>
+<NmbItem>CERTIFICADO FIANZA TECNICA ON LINE</NmbItem>
+<DscItem>CERTIFICADO DE FIANZA TECNICA ONLINE CF</DscItem>
+<QtyItem>1</QtyItem>
+<PrcItem>75461</PrcItem>
+<MontoItem>75461</MontoItem>
+</Detalle>
+<TED version="1.0"><DD><RE>76120063-1</RE><TD>34</TD><F>36174</F><FE>2021-07-02</FE><RR>77783690-0</RR><RSR>DOLPHIN MEDICAL SPA</RSR><MNT>75461</MNT><IT1>CERTIFICADO FIANZA TECNICA ON LINE</IT1><CAF version="1.0"><DA><RE>76120063-1</RE><RS>MULTIAVAL DOS SOCIEDAD ANONIMA DE GARANT</RS><TD>34</TD><RNG><D>35931</D><H>36930</H></RNG><FA>2021-06-29</FA><RSAPK><M>4sEAU95roLSDJov/u8l/No5KBP/E8IVqmiLWXkKxHr72s9P2IaxWW3ZMtpbhNC/43vAh6qM2nOoa26ITq3ArkQ==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">GyL8/6CNWJTNDLJHsjTLKRmpQ22cfbHAjuqcHPSBEg7gDCwWaMBitXRLghwC7asSHAub3DB5PAoPKlDxYzw1vg==</FRMA></CAF><TSTED>2021-07-02T10:08:31</TSTED></DD><FRMT algoritmo="SHA1withRSA">2LAPG9TBQrFAWSaSUP65VkXWvW/uui/5ZBmdLtYRZWeAy9dJNl4+yx/veJe6EbbJy/PJ71cty8fGQX4FFYqsTw==</FRMT></TED><TmstFirma>2021-07-02T10:08:31</TmstFirma></Documento><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI="#D034F36174"><Transforms><Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>kj/TM/EjdX+x0sHWo+rFa2js7fc=</DigestValue></Reference></SignedInfo><SignatureValue>bus8XTJ6eDNiK/jf9JS7Mh7h7pHmiIFNYvJCVWvBf5ukzrRa7kPhcMPzC9FRXkQQDaTGieKfIEXZCUI5jm13FlD6Ph6WN5SHsiENs8l/EhL3Lax2KmA1h6jo8uEwpwVtlZ/R8qhwPXFx70P33pdl0+WYiO22TPD++ozTk7LU//E=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>u77adbBAfkz+xExW6vL+c0iZGsKbYBk3t+PeQGLfv6Y8fnmk4NWn1DictszFfp9oLqVbMnifvKNUCtTj52hNPQCiaMDChW6Kp5O92rON3x+/7fIl9PcIphe8c254mUa/JKERosvifMEpmXcQpIjEJcJAM1yQ5Rydkxfw6b1fXqU=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIGQzCCBSugAwIBAgIKI+2ofQAAABItKDANBgkqhkiG9w0BAQUFADCB0jELMAkGA1UEBhMCQ0wx
+HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE
+ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMTAwLgYDVQQD
+EydFLUNFUlRDSElMRSBDQSBGSVJNQSBFTEVDVFJPTklDQSBTSU1QTEUxJzAlBgkqhkiG9w0BCQEW
+GHNjbGllbnRlc0BlLWNlcnRjaGlsZS5jbDAeFw0yMDA4MzExMzExNThaFw0yMzA4MzExMzExNTha
+MIHEMQswCQYDVQQGEwJDTDEiMCAGA1UECBMZTUVUUk9QT0xJVEFOQSBERSBTQU5USUFHTzERMA8G
+A1UEBxMIU0FOVElBR08xKDAmBgNVBAoTH01VTFRJIFNFUlZJQ0lPUyBGSU5BTkNJRVJPUyBTUEEx
+CjAIBgNVBAsMASoxIzAhBgNVBAMTGkNSSVNUT0JBTCBCUlVORVRUSSBKRVFVSUVSMSMwIQYJKoZI
+hvcNAQkBFhRDQlJVTkVUVElATVVMVElTRi5DTDCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEA
+u77adbBAfkz+xExW6vL+c0iZGsKbYBk3t+PeQGLfv6Y8fnmk4NWn1DictszFfp9oLqVbMnifvKNU
+CtTj52hNPQCiaMDChW6Kp5O92rON3x+/7fIl9PcIphe8c254mUa/JKERosvifMEpmXcQpIjEJcJA
+M1yQ5Rydkxfw6b1fXqUCAwEAAaOCAqkwggKlMIIBTwYDVR0gBIIBRjCCAUIwggE+BggrBgEEAcNS
+BTCCATAwLQYIKwYBBQUHAgEWIWh0dHA6Ly93d3cuZS1jZXJ0Y2hpbGUuY2wvQ1BTLmh0bTCB/gYI
+KwYBBQUHAgIwgfEege4ARQBsACAAcgBlAHMAcABvAG4AZABlAHIAIABlAHMAdABlACAAZgBvAHIA
+bQB1AGwAYQByAGkAbwAgAGUAcwAgAHUAbgAgAHIAZQBxAHUAaQBzAGkAdABvACAAaQBuAGQAaQBz
+AHAAZQBuAHMAYQBiAGwAZQAgAHAAYQByAGEAIABkAGEAcgAgAGkAbgBpAGMAaQBvACAAYQBsACAA
+cAByAG8AYwBlAHMAbwAgAGQAZQAgAGMAZQByAHQAaQBmAGkAYwBhAGMAaQDzAG4ALgAgAFAAbwBz
+AHQAZQByAGkAbwByAG0AZQBuAHQAZQAsMB0GA1UdDgQWBBSNFwscD3DJJM2PHG6SqJg8IgO/EzAL
+BgNVHQ8EBAMCBPAwIwYDVR0RBBwwGqAYBggrBgEEAcEBAaAMFgoxMDY2OTQ0Ni1LMB8GA1UdIwQY
+MBaAFHjhPp/SErN6PI3NMA5Ts0MpB7NVMD4GA1UdHwQ3MDUwM6AxoC+GLWh0dHA6Ly9jcmwuZS1j
+ZXJ0Y2hpbGUuY2wvZWNlcnRjaGlsZWNhRkVTLmNybDA6BggrBgEFBQcBAQQuMCwwKgYIKwYBBQUH
+MAGGHmh0dHA6Ly9vY3NwLmVjZXJ0Y2hpbGUuY2wvb2NzcDA9BgkrBgEEAYI3FQcEMDAuBiYrBgEE
+AYI3FQiC3IMvhZOMZoXVnReC4twnge/sPGGBy54UhqiCWAIBZAIBBDAjBgNVHRIEHDAaoBgGCCsG
+AQQBwQECoAwWCjk2OTI4MTgwLTUwDQYJKoZIhvcNAQEFBQADggEBADPJIU/x6RxUqOgeypMloGTd
+jgS0vGe5E/3Sha5QHsdPi5R8Sa/tlGKE1e8vqeI2RtO48uFf8Vz5Sl7siuAh+i7waHIDUUSCh2Io
+5nHHtgdG345GxP9422eGxZpqEvKBPrcmYhIAYAKXutOO7himEmsDK3wKAar7Cn2p780HN3mJnVLy
+mWcY07tfl483MrIZUd5KA/0zr/mmb1uR6mw7YtAXoKV9DAchPjrPpTu6X+FG11QwTrJysWV7hCBo
+tMLyF1tRyhH0ln86CZ3fIlH744s3ZMKgybg8u/9id5UQlx5BLqCT1LSUxk3POtq/ni/IP8WRpbuf
+E7A52sgL6MzWljo=</X509Certificate></X509Data></KeyInfo></Signature></DTE></SetDTE></EnvioDTE>

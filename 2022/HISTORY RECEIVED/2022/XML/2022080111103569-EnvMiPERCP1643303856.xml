@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd">
+<SetDTE ID="SDTE1643303856">
+  <Caratula version="1.0">
+    <RutEmisor>77415093-5</RutEmisor>
+    <RutEnvia>77415093-5</RutEnvia>
+    <RutReceptor>77783690-0</RutReceptor>
+    <FchResol>2014-10-21</FchResol>
+    <NroResol>99</NroResol>
+    <TmstFirmaEnv>2022-08-01T11:09:36</TmstFirmaEnv>
+    <SubTotDTE>
+      <TpoDTE>34</TpoDTE>
+      <NroDTE>1</NroDTE>
+    </SubTotDTE>
+  </Caratula>
+<DTE version="1.0" xmlns="http://www.sii.cl/SiiDte">
+  <!-- O Win32 Chrome 103 central VERSION: v20190409 -->
+<Documento ID="MiPE77415093-8571">
+    <Encabezado>
+      <IdDoc>
+        <TipoDTE>34</TipoDTE>
+        <Folio>187</Folio>
+        <FchEmis>2022-07-29</FchEmis>
+        <TpoTranCompra>1</TpoTranCompra>
+        <TpoTranVenta>1</TpoTranVenta>
+        <FmaPago>2</FmaPago>
+        <MntPagos>
+          <FchPago>2022-08-29</FchPago>
+          <MntPago>9066715</MntPago>
+          <GlosaPagos>CREDITO 30 DIAS</GlosaPagos>
+        </MntPagos>
+      </IdDoc>
+      <Emisor>
+        <RUTEmisor>77415093-5</RUTEmisor>
+        <RznSoc>DECO CARGO LOGISTICS SPA</RznSoc>
+        <GiroEmis>ASESORIAS EN SERVICIOS DE TRANSPORTES Y COMERCIO EXTERIOR.</GiroEmis>
+        <CorreoEmisor>JORGE.DELACERDA23@GMAIL.COM</CorreoEmisor>
+        <Acteco>522190</Acteco>
+        <CdgSIISucur>087173324</CdgSIISucur>
+        <DirOrigen>SUECIA 0142 OF 202 2P</DirOrigen>
+        <CmnaOrigen>PROVIDENCIA</CmnaOrigen>
+        <CiudadOrigen>SANTIAGO</CiudadOrigen>
+      </Emisor>
+      <Receptor>
+        <RUTRecep>77783690-0</RUTRecep>
+        <RznSocRecep>DOLPHIN MEDICAL SPA</RznSocRecep>
+        <GiroRecep>VENTA AL POR MAYOR DE INSTRUMENTOS CIENT</GiroRecep>
+        <DirRecep>CALLAO 2970 OF 806</DirRecep>
+        <CmnaRecep>LAS CONDES</CmnaRecep>
+        <CiudadRecep>SANTIAGO</CiudadRecep>
+      </Receptor>
+      <Totales>
+        <MntExe>9066715</MntExe>
+        <MntTotal>9066715</MntTotal>
+      </Totales>
+    </Encabezado>
+    <Detalle>
+      <NroLinDet>1</NroLinDet>
+      <NmbItem>AIR FREIGHT USD 8855.11</NmbItem>
+      <QtyItem>1.00</QtyItem>
+      <PrcItem>8703068.00</PrcItem>
+      <MontoItem>8703068</MontoItem>
+    </Detalle>
+    <Detalle>
+      <NroLinDet>2</NroLinDet>
+      <NmbItem>EXW CHARGES USD 370.00</NmbItem>
+      <DscItem>
+AWB DSI2207156
+REF CLIENTE PEDIDO N° 1076
+REF DECO0200
+
+T/C 982.83
+</DscItem>
+      <QtyItem>1.00</QtyItem>
+      <PrcItem>363647.00</PrcItem>
+      <MontoItem>363647</MontoItem>
+    </Detalle>
+<TED version="1.0"><DD><RE>77415093-5</RE><TD>34</TD><F>187</F><FE>2022-07-29</FE><RR>77783690-0</RR><RSR>DOLPHIN MEDICAL SPA</RSR><MNT>9066715</MNT><IT1>AIR FREIGHT USD 8855.11</IT1><CAF version="1.0"><DA><RE>77415093-5</RE><RS>DECO CARGO LOGISTICS SPA</RS><TD>34</TD><RNG><D>187</D><H>187</H></RNG><FA>2022-08-01</FA><RSAPK><M>w0fxOdeUsZBBg7pKWYsysQNABN5SG3I8+RRZrOqNuNE5W+TA22PiSRVAlbNX3OFzL09CJojUFDtHUFFea7KDPQ==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">QMlEbKtMez3YuazCjFm8lOhlU4fwulU2x9KdSK6f+/t9k3cqIOuToKTunz6ekl8I4Q/9cSuSbfqieVWsaoifNA==</FRMA></CAF><TSTED>2022-08-01T11:09:22</TSTED></DD><FRMT algoritmo="SHA1withRSA">sd+AGCox/jyOSl1tiMMDQeiO/D7KGMrngrtnMCpjJQVlfFtjBzyaRlpunLxlex8aNQjw8GiHyA3cfNScLMMC+A==</FRMT></TED>
+    <TmstFirma>2022-08-01T11:09:22</TmstFirma>
+
+  </Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+<Reference URI="#MiPE77415093-8571">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+<DigestValue>S6ljqVSpLaEAcJ06Yq8FxbIecTs=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue>
+gvCIcV2r6gBYoWsTNF0fHO/Se/cpKRMLB8G1MMQ6cpK06xZr2LdypgBiv8TE+Z2aVwZ89OUXozNR
+fg5K4ME/L7yvf2XMfZcqspBTI8FVcTt+Ifp9CQFmtHBzSuI6qsAL9AbcPjzbYnk0Cc+F0SkKdZLY
+gWkL1l4fj8HS2tPd5y0=
+</SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus>
+1UG1tJJMWlcb3URB9hDzNGxC20maUpZYpNh2G17j6itC70f66aU5GZQaoSq8CjMuuE8bh/dqTKpg
+ZqqtZbTxJT9Z3k20NlBQ2CXX/7KV/ioz8FZhVd2vq+caxsNeDYlTxBHQuq1Fr/4Fg1hVWdN0Zd5b
+jN12DkIKVkE06bJ/2lc=
+</Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate>
+MIIGRzCCBS+gAwIBAgIKXXQ1sgAAABZSMDANBgkqhkiG9w0BAQUFADCB0jELMAkGA1UEBhMCQ0wx
+HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE
+ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMTAwLgYDVQQD
+EydFLUNFUlRDSElMRSBDQSBGSVJNQSBFTEVDVFJPTklDQSBTSU1QTEUxJzAlBgkqhkiG9w0BCQEW
+GHNjbGllbnRlc0BlLWNlcnRjaGlsZS5jbDAeFw0yMTA5MDIxNTM5NTJaFw0yNDA5MDExNTM5NTJa
+MIHIMQswCQYDVQQGEwJDTDEiMCAGA1UECBMZTUVUUk9QT0xJVEFOQSBERSBTQU5USUFHTzERMA8G
+A1UEBxMIU0FOVElBR08xITAfBgNVBAoTGERFQ08gQ0FSR08gTE9HSVNUSUNTIFNQQTEKMAgGA1UE
+CwwBKjErMCkGA1UEAxMiSk9SR0UgSUdOQUNJTyBERSBMQSBDRVJEQSBNQVJDSEFOVDEmMCQGCSqG
+SIb3DQEJARYXQ0xVTkEuQVVESUNPTkBHTUFJTC5DT00wgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJ
+AoGBANVBtbSSTFpXG91EQfYQ8zRsQttJmlKWWKTYdhte4+orQu9H+umlORmUGqEqvAozLrhPG4f3
+akyqYGaqrWW08SU/Wd5NtDZQUNgl1/+ylf4qM/BWYVXdr6vnGsbDXg2JU8QR0LqtRa/+BYNYVVnT
+dGXeW4zddg5CClZBNOmyf9pXAgMBAAGjggKpMIICpTCCAU8GA1UdIASCAUYwggFCMIIBPgYIKwYB
+BAHDUgUwggEwMC0GCCsGAQUFBwIBFiFodHRwOi8vd3d3LmUtY2VydGNoaWxlLmNsL0NQUy5odG0w
+gf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBzAHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYA
+bwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4AIAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBk
+AGkAcwBwAGUAbgBzAGEAYgBsAGUAIABwAGEAcgBhACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEA
+bAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUAcgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQ
+AG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAdBgNVHQ4EFgQUzKXTePzpt2CPAr8P+CO5ucVG
+6CswCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYIKwYBBAHBAQGgDBYKMTcxNjcxMTQtMDAfBgNV
+HSMEGDAWgBR44T6f0hKzejyNzTAOU7NDKQezVTA+BgNVHR8ENzA1MDOgMaAvhi1odHRwOi8vY3Js
+LmUtY2VydGNoaWxlLmNsL2VjZXJ0Y2hpbGVjYUZFUy5jcmwwOgYIKwYBBQUHAQEELjAsMCoGCCsG
+AQUFBzABhh5odHRwOi8vb2NzcC5lY2VydGNoaWxlLmNsL29jc3AwPQYJKwYBBAGCNxUHBDAwLgYm
+KwYBBAGCNxUIgtyDL4WTjGaF1Z0XguLcJ4Hv7DxhgcueFIaoglgCAWQCAQQwIwYDVR0SBBwwGqAY
+BggrBgEEAcEBAqAMFgo5NjkyODE4MC01MA0GCSqGSIb3DQEBBQUAA4IBAQBLLSlA6USguC0caJZA
+z7+DqkDHg6VT4olFuHNXzn8UfzolCUJRkNqqwJm5kTwrRTZvtKIQXGWxM9zLlJ8Up0VpxLha6e/l
+skw/KjS/hy+gipYVXwe0EGQI8o14j7p0PoN6rjqKPC6joGPdb8fUilRPxuEzOwEIIcYf20vfxC58
+1Z6Q9wGHqckLwJazZz3kxPHBwUFSwflplfBLpi6dv2Yxs5AIRBoVBI/RnYe3mHeRlC/+sCGaR3Es
+Jg9AT4NwWi0f2wobOt8PyDicMZuM0M5prZCicOGnnLSc9oekGM4a+FZjevgsHymXIA9x5HEuQ60J
+oqZdDfkEMVIzb/Xj+1V4
+</X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature></DTE></SetDTE>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+<Reference URI="#SDTE1643303856">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+<DigestValue>RNnXSQC+GmSz21yKRoeimHeg45M=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue>
+wRiCT44p0ZOaqYXqiUnq/v43coO3ESr5FHiWIG+Ds56IEH/34dd59IrEX0Tk0h6gTbazIHdG92U9
+JNGXJ9XwPAkGSn85HfQsAQspkHP3gYzL+k9lElTqZOz8l/OqnxXqcvsm6sffG/i1hxKkDrDjSW1N
+72s5luE90SsZ5r4tdW8=
+</SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus>
+1UG1tJJMWlcb3URB9hDzNGxC20maUpZYpNh2G17j6itC70f66aU5GZQaoSq8CjMuuE8bh/dqTKpg
+ZqqtZbTxJT9Z3k20NlBQ2CXX/7KV/ioz8FZhVd2vq+caxsNeDYlTxBHQuq1Fr/4Fg1hVWdN0Zd5b
+jN12DkIKVkE06bJ/2lc=
+</Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate>
+MIIGRzCCBS+gAwIBAgIKXXQ1sgAAABZSMDANBgkqhkiG9w0BAQUFADCB0jELMAkGA1UEBhMCQ0wx
+HTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQHEwhTYW50aWFnbzEUMBIGA1UE
+ChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMTAwLgYDVQQD
+EydFLUNFUlRDSElMRSBDQSBGSVJNQSBFTEVDVFJPTklDQSBTSU1QTEUxJzAlBgkqhkiG9w0BCQEW
+GHNjbGllbnRlc0BlLWNlcnRjaGlsZS5jbDAeFw0yMTA5MDIxNTM5NTJaFw0yNDA5MDExNTM5NTJa
+MIHIMQswCQYDVQQGEwJDTDEiMCAGA1UECBMZTUVUUk9QT0xJVEFOQSBERSBTQU5USUFHTzERMA8G
+A1UEBxMIU0FOVElBR08xITAfBgNVBAoTGERFQ08gQ0FSR08gTE9HSVNUSUNTIFNQQTEKMAgGA1UE
+CwwBKjErMCkGA1UEAxMiSk9SR0UgSUdOQUNJTyBERSBMQSBDRVJEQSBNQVJDSEFOVDEmMCQGCSqG
+SIb3DQEJARYXQ0xVTkEuQVVESUNPTkBHTUFJTC5DT00wgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJ
+AoGBANVBtbSSTFpXG91EQfYQ8zRsQttJmlKWWKTYdhte4+orQu9H+umlORmUGqEqvAozLrhPG4f3
+akyqYGaqrWW08SU/Wd5NtDZQUNgl1/+ylf4qM/BWYVXdr6vnGsbDXg2JU8QR0LqtRa/+BYNYVVnT
+dGXeW4zddg5CClZBNOmyf9pXAgMBAAGjggKpMIICpTCCAU8GA1UdIASCAUYwggFCMIIBPgYIKwYB
+BAHDUgUwggEwMC0GCCsGAQUFBwIBFiFodHRwOi8vd3d3LmUtY2VydGNoaWxlLmNsL0NQUy5odG0w
+gf4GCCsGAQUFBwICMIHxHoHuAEUAbAAgAHIAZQBzAHAAbwBuAGQAZQByACAAZQBzAHQAZQAgAGYA
+bwByAG0AdQBsAGEAcgBpAG8AIABlAHMAIAB1AG4AIAByAGUAcQB1AGkAcwBpAHQAbwAgAGkAbgBk
+AGkAcwBwAGUAbgBzAGEAYgBsAGUAIABwAGEAcgBhACAAZABhAHIAIABpAG4AaQBjAGkAbwAgAGEA
+bAAgAHAAcgBvAGMAZQBzAG8AIABkAGUAIABjAGUAcgB0AGkAZgBpAGMAYQBjAGkA8wBuAC4AIABQ
+AG8AcwB0AGUAcgBpAG8AcgBtAGUAbgB0AGUALDAdBgNVHQ4EFgQUzKXTePzpt2CPAr8P+CO5ucVG
+6CswCwYDVR0PBAQDAgTwMCMGA1UdEQQcMBqgGAYIKwYBBAHBAQGgDBYKMTcxNjcxMTQtMDAfBgNV
+HSMEGDAWgBR44T6f0hKzejyNzTAOU7NDKQezVTA+BgNVHR8ENzA1MDOgMaAvhi1odHRwOi8vY3Js
+LmUtY2VydGNoaWxlLmNsL2VjZXJ0Y2hpbGVjYUZFUy5jcmwwOgYIKwYBBQUHAQEELjAsMCoGCCsG
+AQUFBzABhh5odHRwOi8vb2NzcC5lY2VydGNoaWxlLmNsL29jc3AwPQYJKwYBBAGCNxUHBDAwLgYm
+KwYBBAGCNxUIgtyDL4WTjGaF1Z0XguLcJ4Hv7DxhgcueFIaoglgCAWQCAQQwIwYDVR0SBBwwGqAY
+BggrBgEEAcEBAqAMFgo5NjkyODE4MC01MA0GCSqGSIb3DQEBBQUAA4IBAQBLLSlA6USguC0caJZA
+z7+DqkDHg6VT4olFuHNXzn8UfzolCUJRkNqqwJm5kTwrRTZvtKIQXGWxM9zLlJ8Up0VpxLha6e/l
+skw/KjS/hy+gipYVXwe0EGQI8o14j7p0PoN6rjqKPC6joGPdb8fUilRPxuEzOwEIIcYf20vfxC58
+1Z6Q9wGHqckLwJazZz3kxPHBwUFSwflplfBLpi6dv2Yxs5AIRBoVBI/RnYe3mHeRlC/+sCGaR3Es
+Jg9AT4NwWi0f2wobOt8PyDicMZuM0M5prZCicOGnnLSc9oekGM4a+FZjevgsHymXIA9x5HEuQ60J
+oqZdDfkEMVIzb/Xj+1V4
+</X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature></EnvioDTE>

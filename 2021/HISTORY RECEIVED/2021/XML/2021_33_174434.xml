@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd">
+<SetDTE ID="ID2f825786fb50422c9b1c95499957e249">
+<Caratula version="1.0">
+<RutEmisor>93259000-K</RutEmisor>
+<RutEnvia>13272698-1</RutEnvia>
+<RutReceptor>77783690-0</RutReceptor>
+<FchResol>2013-01-31</FchResol>
+<NroResol>15</NroResol>
+<TmstFirmaEnv>2021-01-29T16:41:54</TmstFirmaEnv>
+
+<SubTotDTE><TpoDTE>33</TpoDTE><NroDTE>1</NroDTE></SubTotDTE></Caratula>
+<DTE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0">
+      <Documento ID="T33F174434">
+        <Encabezado>
+          <IdDoc>
+            <TipoDTE>33</TipoDTE>
+            <Folio>174434</Folio>
+            <FchEmis>2021-01-29</FchEmis>
+            <FchVenc>2021-02-28</FchVenc>
+          </IdDoc>
+          <Emisor>
+            <RUTEmisor>93259000-K</RUTEmisor>
+            <RznSoc>AUTOMOTORES FRANCO CHILENA S.A.</RznSoc>
+            <GiroEmis>DIST.AUTOMOVILES, VENTAS, EST.SERVICIO</GiroEmis>
+            <Acteco>501020</Acteco>
+            <DirOrigen>AV. AMERICO VESPUCIO N°785</DirOrigen>
+            <CmnaOrigen>HUECHURABA</CmnaOrigen>
+            <CiudadOrigen>SANTIAGO PONIENTE</CiudadOrigen>
+          </Emisor>
+          <Receptor>
+            <RUTRecep>77783690-0</RUTRecep>
+            <RznSocRecep>DOLPHIN MEDICAL SPA</RznSocRecep>
+            <GiroRecep>INSUMOS MEDICOS</GiroRecep>
+            <DirRecep>CALLAO 2970 OF 806</DirRecep>
+            <CmnaRecep>LAS CONDES</CmnaRecep>
+            <CiudadRecep>SANTIAGO</CiudadRecep>
+          </Receptor>
+          <Totales>
+            <MntNeto>71429</MntNeto>
+            <TasaIVA>19</TasaIVA>
+            <IVA>13572</IVA>
+            <MntTotal>85001</MntTotal>
+          </Totales>
+        </Encabezado>
+        <Detalle>
+          <NroLinDet>1</NroLinDet>
+          <CdgItem>
+            <TpoCodigo>INT1</TpoCodigo>
+            <VlrCodigo>ARMADO</VlrCodigo>
+          </CdgItem>
+          <NmbItem>*ARMADO: REPARACION GUANTERA DE TABLERO</NmbItem>
+          <QtyItem>1.5</QtyItem>
+          <UnmdItem>Hora</UnmdItem>
+          <PrcItem>45000</PrcItem>
+          <RecargoPct>5.82</RecargoPct>
+          <RecargoMonto>3929</RecargoMonto>
+          <MontoItem>71429</MontoItem>
+        </Detalle>
+        <TED version="1.0">
+          <DD>
+            <RE>93259000-K</RE>
+            <TD>33</TD>
+            <F>174434</F>
+            <FE>2021-01-29</FE>
+            <RR>77783690-0</RR>
+            <RSR>DOLPHIN MEDICAL SPA</RSR>
+            <MNT>85001</MNT>
+            <IT1>*ARMADO: REPARACION GUANTERA DE TABLERO</IT1>
+            <CAF version="1.0">
+              <DA>
+                <RE>93259000-K</RE>
+                <RS>AUTOMOTORES FRANCO CHILENA S A</RS>
+                <TD>33</TD>
+                <RNG>
+                  <D>172809</D>
+                  <H>176808</H>
+                </RNG>
+                <FA>2020-12-07</FA>
+                <RSAPK>
+                  <M>2FFBo83Jqa4lQm/jcxqPPF220ZTKXRbsQNHFVRKIfWGk1hz+s7RBakWpK8LvzL2NPUI4BVofzjDhjlTHsEXJFQ==</M>
+                  <E>Aw==</E>
+                </RSAPK>
+                <IDK>300</IDK>
+              </DA>
+              <FRMA algoritmo="SHA1withRSA">SlVBo7RHwVr9Q9Enbu81YwzZl2h9fAx9fkkBfiNRzjmfYzaoyjaUKiLrUBYV3EtSvu6slh/z4VzGVMu1hogaLw==</FRMA>
+            </CAF>
+            <TSTED>2021-01-29T16:38:25</TSTED>
+          </DD>
+          <FRMT algoritmo="SHA1withRSA">cYHQGhye/acpNiBSyNdndGQRol6W0KmsHio190YGkwVsvpjvU2qdDrGZP24zSwE7BcCaazDLS45V
+K+l5hCK21Q==</FRMT>
+        </TED>
+        <TmstFirma>2021-01-29T16:38:25</TmstFirma>
+      </Documento>
+      <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+	<SignedInfo>
+		<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+		<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+		<Reference URI="#T33F174434">
+			<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+			<DigestValue>RUvOeASamTnXWo1l6b3/WF4MJeo=</DigestValue>
+		</Reference>
+	</SignedInfo>
+	<SignatureValue>Ne5f1Jj3K85y6XJhogx3LHt4sinYoNwjbBLmbmyJ3MAFjideTLV/qJbMkznxetrL9BTM67eLKZDH
+JePvjtJZxiOGw+fpDKUutO+73/z4GujT1f0qWnKJ1w9xRtXkh0HabJBwBxDr+1GG3SH/dkeU0x4k
+bUH57Do3DzFIdJZjfHI0xaMSsliaWtnnnaR4OBUrqXtRLhBM7iQhMN1MbN/0RnnBlD9V7p22KJgT
+Ydl6VUlkBl548yZBVQCMgk0cJTiAdWzCg/OQFi1FwlRPyOkG/wPaRpNlkH2dnUxqpkw6LKHJGBuc
+48ELL4N14W0pglsMtshKDSXfmBpr7nFLUqgGKw==</SignatureValue>
+	<KeyInfo>
+		<KeyValue>
+			<RSAKeyValue>
+				<Modulus>6c+pIqphNFN7o2LXXr04YehHsNrh31RXWQOvKvoQoLOE8TKaDiW6Gox0Quzg59k1TdutbIwuCrJD
+goF9DN2aaRwSnnGHaVLPB5MLvyQlLSUgR4qOuYl3r5RmaTzl020xiFtFQD1g5xGy/uqOr36/wAC0
+WUWGXmDd5/zE1c/lC9Wl3LNkbpeWQl2GST43IGkB0OnKuFhDpyryvqkekiJfrPrEImxj0EGNWhZT
+oa7bNpXtCkQQX+y/HE3CIYSjZOXaw8v+eH9bKkjuf1bfx8R7nZsFSN8lNK+Rg7ILjQGt04sS0cvY
+SMdS3E4/irwQb9dHLJxvzREbAf69E82z2JXDfQ==</Modulus>
+				<Exponent>AQAB</Exponent>
+			</RSAKeyValue>
+		</KeyValue>
+		<X509Data>
+			<X509Certificate>MIIGgDCCBWigAwIBAgIDAtSpMA0GCSqGSIb3DQEBCwUAMIGmMQswCQYDVQQGEwJDTDEYMBYGA1UE
+ChMPQWNlcHRhLmNvbSBTLkEuMUgwRgYDVQQDEz9BY2VwdGEuY29tIEF1dG9yaWRhZCBDZXJ0aWZp
+Y2Fkb3JhIENsYXNlIDIgUGVyc29uYSBOYXR1cmFsIC0gRzQxHjAcBgkqhkiG9w0BCQEWD2luZm9A
+YWNlcHRhLmNvbTETMBEGA1UEBRMKOTY5MTkwNTAtODAeFw0xOTAxMDcxNTU1MTRaFw0yMjAxMDcx
+NTU1MTRaMIGSMQswCQYDVQQGEwJDTDEYMBYGA1UEDBMPUEVSU09OQSBOQVRVUkFMMSowKAYDVQQD
+EyFNQVJJQSBDQVJPTElOQSBDT1JORUxJVVMgQVBQQVJDRUwxKDAmBgkqhkiG9w0BCQEWGWludGVn
+cmFjaW9uZmVAYXVkYXRleC5jb20xEzARBgNVBAUTCjEyNzU1ODc4LTcwggEiMA0GCSqGSIb3DQEB
+AQUAA4IBDwAwggEKAoIBAQDpz6kiqmE0U3ujYtdevThh6Eew2uHfVFdZA68q+hCgs4TxMpoOJboa
+jHRC7ODn2TVN261sjC4KskOCgX0M3ZppHBKecYdpUs8Hkwu/JCUtJSBHio65iXevlGZpPOXTbTGI
+W0VAPWDnEbL+6o6vfr/AALRZRYZeYN3n/MTVz+UL1aXcs2Rul5ZCXYZJPjcgaQHQ6cq4WEOnKvK+
+qR6SIl+s+sQibGPQQY1aFlOhrts2le0KRBBf7L8cTcIhhKNk5drDy/54f1sqSO5/Vt/HxHudmwVI
+3yU0r5GDsguNAa3TixLRy9hIx1LcTj+KvBBv10csnG/NERsB/r0TzbPYlcN9AgMBAAGjggLHMIIC
+wzAfBgNVHSMEGDAWgBRlpas+P8i2UW0Rfl/DCgfmQ6AItjAdBgNVHQ4EFgQUP+PrA1AF+zTk6Odk
+Je4MNdoBZiQwCwYDVR0PBAQDAgTwMB0GA1UdJQQWMBQGCCsGAQUFBwMCBggrBgEFBQcDBDARBglg
+hkgBhvhCAQEEBAMCBaAwgfUGA1UdIASB7TCB6jCB5wYIKwYBBAG1awIwgdowMQYIKwYBBQUHAgEW
+JWh0dHBzOi8vYWNnNC5hY2VwdGEuY29tL0NQUy1BY2VwdGFjb20wgaQGCCsGAQUFBwICMIGXMBYW
+D0FjZXB0YS5jb20gUy5BLjADAgEJGn1FbCB0aXR1bGFyIGhhIHNpZG8gdmFsaWRhZG8gZW4gZm9y
+bWEgb25saW5lLCBxdWVkYW5kbyBoYWJpbGl0YWRvIGVsIENlcnRpZmljYWRvIHBhcmEgdXNvIHRy
+aWJ1dGFyaW8sIHBhZ29zLCBjb21lcmNpbyB5IG90cm9zLjBaBgNVHRIEUzBRoBgGCCsGAQQBwQEC
+oAwWCjk2OTE5MDUwLTigJAYIKwYBBQUHCAOgGDAWDAo5NjkxOTA1MC04BggrBgEEAcEBAoEPaW5m
+b0BhY2VwdGEuY29tMGQGA1UdEQRdMFugGAYIKwYBBAHBAQGgDBYKMTI3NTU4NzgtN6AkBggrBgEF
+BQcIA6AYMBYMCjEyNzU1ODc4LTcGCCsGAQQBwQECgRlpbnRlZ3JhY2lvbmZlQGF1ZGF0ZXguY29t
+MEcGCCsGAQUFBwEBBDswOTA3BggrBgEFBQcwAYYraHR0cHM6Ly9hY2c0LmFjZXB0YS5jb20vYWNn
+NC9vY3NwL0NsYXNlMi1HNDA/BgNVHR8EODA2MDSgMqAwhi5odHRwczovL2FjZzQuYWNlcHRhLmNv
+bS9hY2c0L2NybC9DbGFzZTItRzQuY3JsMA0GCSqGSIb3DQEBCwUAA4IBAQCemN/LA2ERaH0s3rzn
+UXETYu44FnA8nP1T+PDLL8I17b/ZUzj4LUMj6mSCD3nhMrB75llpvEEUq27CUz1yWOnK/NWUR9B5
+0MtZwVjrty+8RUokLK50FFywydLQjxfwAlD1QVECEQBHuW5F7WjD+RrxR8/i8OaTp4MK8Xx5t1Nz
+VObhvJFIL3R7q1di2vc0C5WPBtRZec6/KLhmYq82nEKFoZvSoWdFoo1C/7TPmlXHK2MdxuYHhx0X
+W23ph5rSNt/sVyVj4Foxxy/s+fSjlE/Wz6JLZXCGh9od6tYe49UipBok7CdkLE8CGVpuoOb2YGWF
+H2z/bOdoAurqxgq4awWe</X509Certificate>
+		</X509Data>
+	</KeyInfo>
+</Signature>
+    </DTE></SetDTE>
+</EnvioDTE>

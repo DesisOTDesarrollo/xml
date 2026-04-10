@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns:envio="http://www.sii.cl/SiiDte" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" version="1.0">
+	<SetDTE ID="RE77329342-2_RR77783690-0_TS2023-10-05T193122">
+	<Caratula version="1.0">
+	<RutEmisor>77329342-2</RutEmisor>
+	<RutEnvia>19904944-5</RutEnvia>
+	<RutReceptor>77783690-0</RutReceptor>
+	<FchResol>2014-08-22</FchResol>
+	<NroResol>80</NroResol>
+	<TmstFirmaEnv>2023-10-05T19:31:22</TmstFirmaEnv>
+	<SubTotDTE>
+	<TpoDTE>33</TpoDTE>
+	<NroDTE>1</NroDTE>
+	</SubTotDTE>
+	</Caratula>
+	
+<DTE version="1.0">
+	<Documento ID="F3608T33">
+          <Encabezado>
+            <IdDoc>
+              <TipoDTE>33</TipoDTE>
+              <Folio>3608</Folio>
+              <FchEmis>2023-10-05</FchEmis>
+              <FmaPago>2</FmaPago>
+              <FchVenc>2023-10-05</FchVenc>
+            </IdDoc>
+            <Emisor>
+              <RUTEmisor>77329342-2</RUTEmisor>
+              <RznSoc>IMPORTADORA Y COMERCIALIZADORA MARDANI SPA</RznSoc>
+              <GiroEmis>IMPORT Y COMERC ART TECNOLOGICOS VENTA ALIMENTOS DE MASCOTA</GiroEmis>
+              <Acteco>464902</Acteco>
+              <DirOrigen>AV IRARRAZAVAL 1372</DirOrigen>
+              <CmnaOrigen>NUNOA</CmnaOrigen>
+              <CiudadOrigen>SANTIAGO</CiudadOrigen>
+            </Emisor>
+            <Receptor>
+              <RUTRecep>77783690-0</RUTRecep>
+              <RznSocRecep>DOLPHIN MEDICAL Y CIA.LTDA.</RznSocRecep>
+              <GiroRecep>IMPORTACION Y COMERCIALIZACION DE INSUMO</GiroRecep>
+              <DirRecep>CALLAO 2970 OF 806</DirRecep>
+              <CmnaRecep>LAS CONDES</CmnaRecep>
+              <CiudadRecep>SANTIAGO</CiudadRecep>
+            </Receptor>
+            <Totales>
+              <MntNeto>30227</MntNeto>
+              <MntExe>0</MntExe>
+              <TasaIVA>19</TasaIVA>
+              <IVA>5743</IVA>
+              <MntTotal>35970</MntTotal>
+            </Totales>
+          </Encabezado>
+          <Detalle>
+            <NroLinDet>1</NroLinDet>
+            <NmbItem>FOCO EMBUTIDO 18W REDONDO 6500K - AVC 0</NmbItem>
+            <DscItem>FOCO EMBUTIDO 18W REDONDO 6500K - AVC 0</DscItem>
+            <QtyItem>3.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>4201.68</PrcItem>
+            <MontoItem>12605</MontoItem>
+          </Detalle>
+          <Detalle>
+            <NroLinDet>2</NroLinDet>
+            <NmbItem>FOCO SOBREPUESTO 18W REDONDO 6500K - AVC 0</NmbItem>
+            <DscItem>FOCO SOBREPUESTO 18W REDONDO 6500K - AVC 0</DscItem>
+            <QtyItem>3.000000</QtyItem>
+            <UnmdItem>UN</UnmdItem>
+            <PrcItem>5873.95</PrcItem>
+            <MontoItem>17622</MontoItem>
+          </Detalle>
+        		<TED version="1.0"><DD><RE>77329342-2</RE><TD>33</TD><F>3608</F><FE>2023-10-05</FE><RR>77783690-0</RR><RSR>DOLPHIN MEDICAL Y CIA.LTDA.</RSR><MNT>35970</MNT><IT1>FOCO EMBUTIDO 18W REDONDO 6500K - AVC 0</IT1><CAF version="1.0"><DA><RE>77329342-2</RE><RS>IMPORTADORA Y COMERCIALIZADORA MARDANI S</RS><TD>33</TD><RNG><D>3018</D><H>3663</H></RNG><FA>2023-06-09</FA><RSAPK><M>tKzEpfX3lTTXQ5xje0F3pat2pYHDULdpFs3AHKw671VykxEXcSVLvdfEEXUz9O/hUEeoMi92d6XfRKQdIaXXqw==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">ehi+CzNTJPqONghyFdIRoed0ZUCn1qoD6ZdnDlQJHwYV7Y9b+CdpttDjVkIVFZLA45BuY17dhH8HhlSjePE+HA==</FRMA></CAF><TSTED>2023-10-05T16:31:17</TSTED></DD><FRMT algoritmo="SHA1withRSA">JTrCsOmd1XyhecREDuuRw59OzwLubpDhjSxCTd6MzMxsakJWoh98+q2I3MBMG4UoOGQqa43cInquLfcIcPwtEA==</FRMT></TED>
+			<TmstFirma>2023-10-05T16:31:17</TmstFirma>
+	</Documento>
+	<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+	<SignedInfo>
+	<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+	<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+	<Reference URI="#F3608T33">
+	<Transforms>
+	<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+	</Transforms>
+	<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+	<DigestValue>vP2s+ML5qRDRWyUdisikCr1hDlk=</DigestValue>
+	</Reference>
+	</SignedInfo>
+	<SignatureValue>BHUPRQyarAkOR06xpyw5eVztSe63Fs9RABITV7/kW2GODo++1qPysqbVBPSWZrNq
+j/o/oogBBSDWC5f3yC8QuxHxgGE2SyynwmhfjbDLgSn5PqJTtVelxm8OEmRapB5I
+5O/Wt77Bnng+uhA0YYxavaXE57772iCBYfClLR83Jso8rukxxENeBtfzegyl3LIv
+v4gjfHUnvXPEbY/12ciau5Ca6o/14bmJol2cfSiAV/9JoO1F9quL2/1lgZI3eMSz
+kx3QKF4v0G4UOdLdLKzs7SnDRrO3ibpHiNfpjoRdXpNquLR5iLuiEpaPO4T1W9hM
+gRMqG4HcZmhgYey9dsbbzw==</SignatureValue>
+	<KeyInfo>
+	<KeyValue>
+<RSAKeyValue>
+<Modulus>
+pjrLqJt/55Di0WvCokM0jxzXj4Qrao+E2ZlYV1U0WILdFqhZxQ1p/fY5f4MOQp7L
+MybV+cKXv/W7biKjEnJySeFHwPr2cvTY5Brsrqcg4DG6Ehgmn/6kYInPQUVLp8og
+queERO1gEOh6JwgRBtHhDvSnXRbFpU4AYakKPbUwIlHtY3URK/c9F2/yA/G4y+7p
+U13gAo8iTZB1PvOCP5XSPerTvIiqGQJwZS6b3xI0UJRe75HV4TeVywVr+2Zh5ZmO
+F9fiiEQy/I/vX2m2kphJNnIjfin6X8aGBBOr4lt++Nfq+c2UgJgspIJt8ERrKiRz
+SH6vJoFVkTwf8cGZhg5GRQ==
+</Modulus>
+<Exponent>
+AQAB
+</Exponent>
+</RSAKeyValue>
+</KeyValue>
+	<X509Data>
+<X509Certificate>MIIF+jCCBOKgAwIBAgIIDHy4pY+o4RYwDQYJKoZIhvcNAQELBQAwgboxHjAcBgkq
+hkiG9w0BCQEWD3NvcG9ydGVAaWRvay5jbDEiMCAGA1UEAwwZSURPSyBGSVJNQSBF
+TEVDVFJPTklDQSBWMjEXMBUGA1UECwwOUlVULTc2NjEwNzE4LTQxIDAeBgNVBAsM
+F0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMRkwFwYDVQQKDBBCUE8gQWR2aXNvcnMg
+U3BBMREwDwYDVQQHDAhTYW50aWFnbzELMAkGA1UEBhMCQ0wwHhcNMjIwODExMjE1
+OTEwWhcNMjQwODEwMjE1OTEwWjBvMR0wGwYDVQQDDBRBTklUQSBNQVJET05FUyBC
+QUVaQTEfMB0GCSqGSIb3DQEJARYQYW5pdGFAbWFyZGFuaS5jbDETMBEGA1UEBRMK
+MTk5MDQ5NDQtNTELMAkGA1UEBhMCQ0wxCzAJBgNVBAcMAlJNMIIBIjANBgkqhkiG
+9w0BAQEFAAOCAQ8AMIIBCgKCAQEApjrLqJt/55Di0WvCokM0jxzXj4Qrao+E2ZlY
+V1U0WILdFqhZxQ1p/fY5f4MOQp7LMybV+cKXv/W7biKjEnJySeFHwPr2cvTY5Brs
+rqcg4DG6Ehgmn/6kYInPQUVLp8ogqueERO1gEOh6JwgRBtHhDvSnXRbFpU4AYakK
+PbUwIlHtY3URK/c9F2/yA/G4y+7pU13gAo8iTZB1PvOCP5XSPerTvIiqGQJwZS6b
+3xI0UJRe75HV4TeVywVr+2Zh5ZmOF9fiiEQy/I/vX2m2kphJNnIjfin6X8aGBBOr
+4lt++Nfq+c2UgJgspIJt8ERrKiRzSH6vJoFVkTwf8cGZhg5GRQIDAQABo4ICTDCC
+AkgwCQYDVR0TBAIwADAfBgNVHSMEGDAWgBTwbDO/rJeTWHqh4M6e7Oje+2U++jCB
+mAYDVR0gBIGQMIGNMIGKBgorBgEEAYOMHgEEMHwwLAYIKwYBBQUHAgEWIGh0dHBz
+Oi8vcHNjLmlkb2suY2wvb3Blbi9jcHMucGRmMEwGCCsGAQUFBwICMEAePgBDAGUA
+cgB0AGkAZgBpAGMAYQBkAG8AIABwAGEAcgBhACAAdQBzAG8AIABUAHIAaQBiAHUA
+dABhAHIAaQBvMIIBBwYDVR0fBIH/MIH8MIH5oDegNYYzaHR0cHM6Ly9wc2MuaWRv
+ay5jbC9vcGVuL0lET0tfRklSTUFfRUxFQ1RST05JQ0EuY3JsooG9pIG6MIG3MR4w
+HAYJKoZIhvcNAQkBFg9zb3BvcnRlQGlkb2suY2wxHzAdBgNVBAMMFklET0sgRklS
+TUEgRUxFQ1RST05JQ0ExFzAVBgNVBAsMDlJVVC03NjYxMDcxOC00MSAwHgYDVQQL
+DBdBdXRvcmlkYWQgQ2VydGlmaWNhZG9yYTEZMBcGA1UECgwQQlBPIEFkdmlzb3Jz
+IFNwQTERMA8GA1UEBwwIU2FudGlhZ28xCzAJBgNVBAYTAkNMMB0GA1UdDgQWBBR/
+my2m2UxSF4blhEVVJs1I6MYd5jALBgNVHQ8EBAMCBJAwIwYDVR0SBBwwGqAYBggr
+BgEEAcEBAqAMFgo3NjYxMDcxOC00MCMGA1UdEQQcMBqgGAYIKwYBBAHBAQGgDBYK
+MTk5MDQ5NDQtNTANBgkqhkiG9w0BAQsFAAOCAQEAeaxWp0IP/1j69w46a4CRGjDO
+4r81TdEec5YBvJm1UMeSS/qS3kp931cup0X57qBKSoeXQn1x0jgERUu3FrX7gxHU
+FTMIynSNjA1b7IsR/tF+N+kW6ZuHhiFCZfSZ1302NXREB/B3L9n3Qq2oNWpIC4dL
+vcFtRhHH70Ii176UVT8PzHmTX8mXIbCMSUpI6ss1hlsBmvgzsSjNeqkoOb5v4SF4
+6qcmghqcUMbapjsRabUUDtXeGbZyVT/8XcZFEOKcNo1nCUFbduwpJbv7/ihfgBuO
+7azaJt1mecOuZZuVtZAIQskQsZCs902gVFfi3Qqb9FxUEXw4FxNh0QarD/tXrA==</X509Certificate>
+</X509Data>
+	</KeyInfo>
+	</Signature>
+	</DTE>
+
+	</SetDTE>
+	<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+	<SignedInfo>
+	<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+	<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+	<Reference URI="#RE77329342-2_RR77783690-0_TS2023-10-05T193122">
+	<Transforms>
+	<Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+	</Transforms>
+	<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+	<DigestValue>zm7nIgF1niyryKYWeXY/rIBqrKY=</DigestValue>
+	</Reference>
+	</SignedInfo>
+	<SignatureValue>A+yMueEb1j8f/5P+jhhILrTP3ze7ZtSf2I9E8IaQ5swEtp28hBouXkqWKgYbK6oV
+Ambdv4OshYVCJQw2Y0G4CAB7XrnVL61HqlAKci3ggwH+3u0UZUz5Z9Pn7cjtaTlm
+5N18zGz+5SO0ZGb125tzMhF9yt1rUXFYV06KYqU5kXxGI0m8e/F8sEoalTDk/tX7
+AlcHFoF+E1DdCcu/a5kblCzYkRyO1ODb8ZlzXnNL45K6owjMnZowg9SjKW9rNIeO
+BwMEyy2cj03bPu30c/KoXqy4UtHJQYY1yggt2qIgFb5f/jrS8rgfzDDQV7+e20VI
+78QR4nFht6rZtSaSBMSG7Q==</SignatureValue>
+	<KeyInfo>
+	<KeyValue>
+<RSAKeyValue>
+<Modulus>
+pjrLqJt/55Di0WvCokM0jxzXj4Qrao+E2ZlYV1U0WILdFqhZxQ1p/fY5f4MOQp7L
+MybV+cKXv/W7biKjEnJySeFHwPr2cvTY5Brsrqcg4DG6Ehgmn/6kYInPQUVLp8og
+queERO1gEOh6JwgRBtHhDvSnXRbFpU4AYakKPbUwIlHtY3URK/c9F2/yA/G4y+7p
+U13gAo8iTZB1PvOCP5XSPerTvIiqGQJwZS6b3xI0UJRe75HV4TeVywVr+2Zh5ZmO
+F9fiiEQy/I/vX2m2kphJNnIjfin6X8aGBBOr4lt++Nfq+c2UgJgspIJt8ERrKiRz
+SH6vJoFVkTwf8cGZhg5GRQ==
+</Modulus>
+<Exponent>
+AQAB
+</Exponent>
+</RSAKeyValue>
+</KeyValue>
+	<X509Data>
+<X509Certificate>MIIF+jCCBOKgAwIBAgIIDHy4pY+o4RYwDQYJKoZIhvcNAQELBQAwgboxHjAcBgkq
+hkiG9w0BCQEWD3NvcG9ydGVAaWRvay5jbDEiMCAGA1UEAwwZSURPSyBGSVJNQSBF
+TEVDVFJPTklDQSBWMjEXMBUGA1UECwwOUlVULTc2NjEwNzE4LTQxIDAeBgNVBAsM
+F0F1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhMRkwFwYDVQQKDBBCUE8gQWR2aXNvcnMg
+U3BBMREwDwYDVQQHDAhTYW50aWFnbzELMAkGA1UEBhMCQ0wwHhcNMjIwODExMjE1
+OTEwWhcNMjQwODEwMjE1OTEwWjBvMR0wGwYDVQQDDBRBTklUQSBNQVJET05FUyBC
+QUVaQTEfMB0GCSqGSIb3DQEJARYQYW5pdGFAbWFyZGFuaS5jbDETMBEGA1UEBRMK
+MTk5MDQ5NDQtNTELMAkGA1UEBhMCQ0wxCzAJBgNVBAcMAlJNMIIBIjANBgkqhkiG
+9w0BAQEFAAOCAQ8AMIIBCgKCAQEApjrLqJt/55Di0WvCokM0jxzXj4Qrao+E2ZlY
+V1U0WILdFqhZxQ1p/fY5f4MOQp7LMybV+cKXv/W7biKjEnJySeFHwPr2cvTY5Brs
+rqcg4DG6Ehgmn/6kYInPQUVLp8ogqueERO1gEOh6JwgRBtHhDvSnXRbFpU4AYakK
+PbUwIlHtY3URK/c9F2/yA/G4y+7pU13gAo8iTZB1PvOCP5XSPerTvIiqGQJwZS6b
+3xI0UJRe75HV4TeVywVr+2Zh5ZmOF9fiiEQy/I/vX2m2kphJNnIjfin6X8aGBBOr
+4lt++Nfq+c2UgJgspIJt8ERrKiRzSH6vJoFVkTwf8cGZhg5GRQIDAQABo4ICTDCC
+AkgwCQYDVR0TBAIwADAfBgNVHSMEGDAWgBTwbDO/rJeTWHqh4M6e7Oje+2U++jCB
+mAYDVR0gBIGQMIGNMIGKBgorBgEEAYOMHgEEMHwwLAYIKwYBBQUHAgEWIGh0dHBz
+Oi8vcHNjLmlkb2suY2wvb3Blbi9jcHMucGRmMEwGCCsGAQUFBwICMEAePgBDAGUA
+cgB0AGkAZgBpAGMAYQBkAG8AIABwAGEAcgBhACAAdQBzAG8AIABUAHIAaQBiAHUA
+dABhAHIAaQBvMIIBBwYDVR0fBIH/MIH8MIH5oDegNYYzaHR0cHM6Ly9wc2MuaWRv
+ay5jbC9vcGVuL0lET0tfRklSTUFfRUxFQ1RST05JQ0EuY3JsooG9pIG6MIG3MR4w
+HAYJKoZIhvcNAQkBFg9zb3BvcnRlQGlkb2suY2wxHzAdBgNVBAMMFklET0sgRklS
+TUEgRUxFQ1RST05JQ0ExFzAVBgNVBAsMDlJVVC03NjYxMDcxOC00MSAwHgYDVQQL
+DBdBdXRvcmlkYWQgQ2VydGlmaWNhZG9yYTEZMBcGA1UECgwQQlBPIEFkdmlzb3Jz
+IFNwQTERMA8GA1UEBwwIU2FudGlhZ28xCzAJBgNVBAYTAkNMMB0GA1UdDgQWBBR/
+my2m2UxSF4blhEVVJs1I6MYd5jALBgNVHQ8EBAMCBJAwIwYDVR0SBBwwGqAYBggr
+BgEEAcEBAqAMFgo3NjYxMDcxOC00MCMGA1UdEQQcMBqgGAYIKwYBBAHBAQGgDBYK
+MTk5MDQ5NDQtNTANBgkqhkiG9w0BAQsFAAOCAQEAeaxWp0IP/1j69w46a4CRGjDO
+4r81TdEec5YBvJm1UMeSS/qS3kp931cup0X57qBKSoeXQn1x0jgERUu3FrX7gxHU
+FTMIynSNjA1b7IsR/tF+N+kW6ZuHhiFCZfSZ1302NXREB/B3L9n3Qq2oNWpIC4dL
+vcFtRhHH70Ii176UVT8PzHmTX8mXIbCMSUpI6ss1hlsBmvgzsSjNeqkoOb5v4SF4
+6qcmghqcUMbapjsRabUUDtXeGbZyVT/8XcZFEOKcNo1nCUFbduwpJbv7/ihfgBuO
+7azaJt1mecOuZZuVtZAIQskQsZCs902gVFfi3Qqb9FxUEXw4FxNh0QarD/tXrA==</X509Certificate>
+</X509Data>
+	</KeyInfo>
+	</Signature>
+	</EnvioDTE>

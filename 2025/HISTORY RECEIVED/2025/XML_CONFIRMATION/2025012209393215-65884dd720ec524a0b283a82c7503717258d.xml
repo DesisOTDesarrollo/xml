@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioRecibos version="1.0" xmlns="http://www.sii.cl/SiiDte">
+    <SetRecibos ID="SET-RM57a57a4d-d39f-4141-814d-44fc0c9ce9c6">
+        <Caratula version="1.0">
+            <RutResponde>61103007-K</RutResponde>
+            <RutRecibe>77783690-0</RutRecibe>
+            <TmstFirmaEnv>2025-01-22T09:41:23</TmstFirmaEnv>
+        </Caratula>
+        <Recibo version="1.0">
+            <DocumentoRecibo ID="RM-RMaa7fe1b2-927d-4832-b1a2-6fa1e8334d18">
+                <TipoDoc>33</TipoDoc>
+                <Folio>64824</Folio>
+                <FchEmis>2025-01-20</FchEmis>
+                <RUTEmisor>77783690-0</RUTEmisor>
+                <RUTRecep>61103007-K</RUTRecep>
+                <MntTotal>222411</MntTotal>
+                <Recinto>Av. Las Condes #8631</Recinto>
+                <RutFirma>14172951-9</RutFirma>
+                <Declaracion>El acuse de recibo que se declara en este acto, de acuerdo a lo dispuesto en la letra b) del Art. 4, y la letra c) del Art. 5 de la Ley 19.983, acredita que la entrega de mercaderias o servicio(s) prestado(s) ha(n) sido recibido(s).</Declaracion>
+                <TmstFirmaRecibo>2025-01-22T09:41:23</TmstFirmaRecibo>
+            </DocumentoRecibo>
+        <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+<Reference URI="#RM-RMaa7fe1b2-927d-4832-b1a2-6fa1e8334d18">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" />
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+<DigestValue>vs8qL3WFMdF9C2zae2J5empicCY=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue>
+ECNa3rlIExlCFsn1UY9XtucBVft3eHAuHPf8BqQcnQb4u+K7MMEXHvhfJvIj+qgufNXad9zmoKP4
+dB8vdwTfGf5hwbdZyoTfm+BxdPu805Pz3AHM5oXQSDlKS571IA5wEh15jjaNx39ueb4xBv6btaBJ
+i4w/Y+zauOpPUXQRdBDp1sW0Bm8s8kudyBC3ZoNC3amIOcLiED7lVmM02hPCT34nQmccADXwk7tY
+CaCOG3RuNffSh770WAx1woffBctuXm8NgL2gP6SU+oV7s5yC49It/hx4LZ64QyRkOPNGcb2vKMq6
+g25vzgYK4Z4gWsi+hH/+1nQmroc9I3dKzvy4nQ==
+</SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus>
+pa4ZD0D9fkX4MExkkFAo0apCwJQfD4kRpnw7s0sBCxv6arWL0fUNgf2+IRjTc+hp74q7QOHAd4jn
+0C/6U1mZBZlTGah4YF96rKufjkP/cyrGlgXUtC5aV+EcGxE50dtnSil8YCSQ0NsdyQFl4xQetNBz
+rhS5h/SJ4K7pfRk8J+zejk4FI+T1Ps0npIce8Nvq1vMPRhNvpJnZMJJCCDUJ8SHU8PDKmlVN8dxb
+kQwX+I1nnKL30ew68NxMYK1uy2oqj5hIX7UoqQ8CZUYQSJDvKHsQA8MbeJr5J/BpTRglxov/JXbg
+JKeGvB/mExJ8o/9Aqy2XWB5oGopPbIjrGmeVGQ==
+</Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate>
+MIIGUTCCBTmgAwIBAgIIFQFFWUhUpJ8wDQYJKoZIhvcNAQELBQAwga8xCzAJBgNVBAYTAkNMMRQw
+EgYDVQQKDAtFLVNpZ24gUy5BLjE5MDcGA1UECwwwVGVybXMgb2YgdXNlIGF0IHd3dy5lc2lnbi1s
+YS5jb20vYWN1ZXJkb3RlcmNlcm9zMSswKQYDVQQDDCJFLVNpZ24gQ2xhc3MgMiBGaXJtYSBUcmli
+dXRhcmlhIENBMSIwIAYJKoZIhvcNAQkBFhNlLXNpZ25AZXNpZ24tbGEuY29tMB4XDTIzMDUzMTE2
+NDkwMFoXDTI2MDUzMDE2NDkwMFowgbAxCzAJBgNVBAYTAkNMMRQwEgYDVQQKDAtFLVNpZ24gUy5B
+LjE5MDcGA1UECwwwVGVybXMgb2YgdXNlIGF0IHd3dy5lc2lnbi1sYS5jb20vYWN1ZXJkb3RlcmNl
+cm9zMS8wLQYDVQQDDCZCcmF1bGlvIEVucmlxdWUgU0FOVElCw4M/w4M/RVogTsO6w7FlejEfMB0G
+CSqGSIb3DQEJARYQYnJhdWxpb0BmZWJvcy5pbzCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoC
+ggEBAKWuGQ9A/X5F+DBMZJBQKNGqQsCUHw+JEaZ8O7NLAQsb+mq1i9H1DYH9viEY03Poae+Ku0Dh
+wHeI59Av+lNZmQWZUxmoeGBfeqyrn45D/3MqxpYF1LQuWlfhHBsROdHbZ0opfGAkkNDbHckBZeMU
+HrTQc64UuYf0ieCu6X0ZPCfs3o5OBSPk9T7NJ6SHHvDb6tbzD0YTb6SZ2TCSQgg1CfEh1PDwyppV
+TfHcW5EMF/iNZ5yi99HsOvDcTGCtbstqKo+YSF+1KKkPAmVGEEiQ7yh7EAPDG3ia+SfwaU0YJcaL
+/yV24CSnhrwf5hMSfKP/QKstl1geaBqKT2yI6xpnlRkCAwEAAaOCAmwwggJoMIGABggrBgEFBQcB
+AQR0MHIwSgYIKwYBBQUHMAKGPmh0dHA6Ly9wa2kuZXNpZ24tbGEuY29tL2NhY2VydHMvcGtpQ2xh
+c3MyRmlybWFUcmlidXRhcmlhQ0EuY3J0MCQGCCsGAQUFBzABhhhodHRwOi8vb2NzcC5lc2lnbi1s
+YS5jb20wHQYDVR0OBBYEFD07cT/K7eOem9SONpFcP5UFgMIdMAwGA1UdEwEB/wQCMAAwHwYDVR0j
+BBgwFoAU+Ur6wsduwucSnFdFNYQabSjpSqQwgcgGA1UdIASBwDCBvTCBugYMKwYBBAGCymoBBAEC
+MIGpMH4GCCsGAQUFBwICMHIecABDAGUAcgB0AGkAZgBpAGMAYQBkAG8AIABwAGEAcgBhACAAdQBz
+AG8AIABUAHIAaQBiAHUAdABhAHIAaQBvACwAIABDAG8AbQBlAHIAYwBpAG8ALAAgAFAAYQBnAG8A
+cwAgAHkAIABPAHQAcgBvAHMwJwYIKwYBBQUHAgEWG2h0dHA6Ly93d3cuZXNpZ24tbGEuY29tL2Nw
+czBRBgNVHR8ESjBIMEagRKBChkBodHRwOi8vcGtpLmVzaWduLWxhLmNvbS9jcmwvcGtpQ2xhc3My
+RmlybWFUcmlidXRhcmlhL2VuZHVzZXIuY3JsMA4GA1UdDwEB/wQEAwIFoDAdBgNVHSUEFjAUBggr
+BgEFBQcDAgYIKwYBBQUHAwQwIwYDVR0RBBwwGqAYBggrBgEEAcEBAaAMFgoxNDE3Mjk1MS05MCMG
+A1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTk1NTE3NDAtSzANBgkqhkiG9w0BAQsFAAOCAQEAUpiN
+GXfUGsD2OcTDH7wM7GQDgEG+k4fJHFPlmqBCvgCyREqthmY0DkPLEGtXtSZPwlH+r+Te7wPanzTa
+1dgDGKothm8kJ27lOcxF4/YeVM1RuVYI/mWFafCdSWMBahqNzWzTKT38uzajtjylPWCOh/Gecard
+jYWRbmlaWONyZO+vvcgDI8PvZc7RIde93XyQn2dmNtYX2UWcGgKLMI6YYE99Cz5rx53X5SUWhZTw
+R2HG8fdTugsjCh5WzYByjmhXoWHukBEAqmcPEyzrNf7la25GT85DMoj6BYLzDPsZr8V+XeGaB8cC
+ETj6sBcsNKhvANNIt9Zh5/ZeKq6m11VzpA==
+</X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature></Recibo>
+    </SetRecibos>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+<SignedInfo>
+<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+<Reference URI="#SET-RM57a57a4d-d39f-4141-814d-44fc0c9ce9c6">
+<Transforms>
+<Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" />
+</Transforms>
+<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+<DigestValue>bnPn5InygVsTLCKdlMAXX0q6h9w=</DigestValue>
+</Reference>
+</SignedInfo>
+<SignatureValue>
+XsWUNBVQL/k+UKTk2Dcbj/1mBqEGZooCpHstioFTUsOcHTZShl/0Ut/WEkY0BdWlfo9Ar8seM6Gr
+65BnwKu1C7/wggsJQSyhOKDa0+5ii4nyKZxED4+yMBXNCrnZe7lvWmEQXZGYyEEbHbrLUD0qS6vF
+KJ2FIn1Z2cU/pAqlMysOG7qIfkgRhuqrNp/WP2H45zrIDhDOpUZntprUNRNfBJDDVVwUd5EWdCZQ
+x4NPJVWNnyiSypcv/pT2pFmTrzj4wQrhXLRAJ7Wcy2sq6LwdLtNRaE67FLqonX2fA+ywHM1vgf7Q
+kvOS5uma4eOOJXXEgyx1ZJrcnjYNeYC64X0Mrw==
+</SignatureValue>
+<KeyInfo>
+<KeyValue>
+<RSAKeyValue>
+<Modulus>
+pa4ZD0D9fkX4MExkkFAo0apCwJQfD4kRpnw7s0sBCxv6arWL0fUNgf2+IRjTc+hp74q7QOHAd4jn
+0C/6U1mZBZlTGah4YF96rKufjkP/cyrGlgXUtC5aV+EcGxE50dtnSil8YCSQ0NsdyQFl4xQetNBz
+rhS5h/SJ4K7pfRk8J+zejk4FI+T1Ps0npIce8Nvq1vMPRhNvpJnZMJJCCDUJ8SHU8PDKmlVN8dxb
+kQwX+I1nnKL30ew68NxMYK1uy2oqj5hIX7UoqQ8CZUYQSJDvKHsQA8MbeJr5J/BpTRglxov/JXbg
+JKeGvB/mExJ8o/9Aqy2XWB5oGopPbIjrGmeVGQ==
+</Modulus>
+<Exponent>AQAB</Exponent>
+</RSAKeyValue>
+</KeyValue>
+<X509Data>
+<X509Certificate>
+MIIGUTCCBTmgAwIBAgIIFQFFWUhUpJ8wDQYJKoZIhvcNAQELBQAwga8xCzAJBgNVBAYTAkNMMRQw
+EgYDVQQKDAtFLVNpZ24gUy5BLjE5MDcGA1UECwwwVGVybXMgb2YgdXNlIGF0IHd3dy5lc2lnbi1s
+YS5jb20vYWN1ZXJkb3RlcmNlcm9zMSswKQYDVQQDDCJFLVNpZ24gQ2xhc3MgMiBGaXJtYSBUcmli
+dXRhcmlhIENBMSIwIAYJKoZIhvcNAQkBFhNlLXNpZ25AZXNpZ24tbGEuY29tMB4XDTIzMDUzMTE2
+NDkwMFoXDTI2MDUzMDE2NDkwMFowgbAxCzAJBgNVBAYTAkNMMRQwEgYDVQQKDAtFLVNpZ24gUy5B
+LjE5MDcGA1UECwwwVGVybXMgb2YgdXNlIGF0IHd3dy5lc2lnbi1sYS5jb20vYWN1ZXJkb3RlcmNl
+cm9zMS8wLQYDVQQDDCZCcmF1bGlvIEVucmlxdWUgU0FOVElCw4M/w4M/RVogTsO6w7FlejEfMB0G
+CSqGSIb3DQEJARYQYnJhdWxpb0BmZWJvcy5pbzCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoC
+ggEBAKWuGQ9A/X5F+DBMZJBQKNGqQsCUHw+JEaZ8O7NLAQsb+mq1i9H1DYH9viEY03Poae+Ku0Dh
+wHeI59Av+lNZmQWZUxmoeGBfeqyrn45D/3MqxpYF1LQuWlfhHBsROdHbZ0opfGAkkNDbHckBZeMU
+HrTQc64UuYf0ieCu6X0ZPCfs3o5OBSPk9T7NJ6SHHvDb6tbzD0YTb6SZ2TCSQgg1CfEh1PDwyppV
+TfHcW5EMF/iNZ5yi99HsOvDcTGCtbstqKo+YSF+1KKkPAmVGEEiQ7yh7EAPDG3ia+SfwaU0YJcaL
+/yV24CSnhrwf5hMSfKP/QKstl1geaBqKT2yI6xpnlRkCAwEAAaOCAmwwggJoMIGABggrBgEFBQcB
+AQR0MHIwSgYIKwYBBQUHMAKGPmh0dHA6Ly9wa2kuZXNpZ24tbGEuY29tL2NhY2VydHMvcGtpQ2xh
+c3MyRmlybWFUcmlidXRhcmlhQ0EuY3J0MCQGCCsGAQUFBzABhhhodHRwOi8vb2NzcC5lc2lnbi1s
+YS5jb20wHQYDVR0OBBYEFD07cT/K7eOem9SONpFcP5UFgMIdMAwGA1UdEwEB/wQCMAAwHwYDVR0j
+BBgwFoAU+Ur6wsduwucSnFdFNYQabSjpSqQwgcgGA1UdIASBwDCBvTCBugYMKwYBBAGCymoBBAEC
+MIGpMH4GCCsGAQUFBwICMHIecABDAGUAcgB0AGkAZgBpAGMAYQBkAG8AIABwAGEAcgBhACAAdQBz
+AG8AIABUAHIAaQBiAHUAdABhAHIAaQBvACwAIABDAG8AbQBlAHIAYwBpAG8ALAAgAFAAYQBnAG8A
+cwAgAHkAIABPAHQAcgBvAHMwJwYIKwYBBQUHAgEWG2h0dHA6Ly93d3cuZXNpZ24tbGEuY29tL2Nw
+czBRBgNVHR8ESjBIMEagRKBChkBodHRwOi8vcGtpLmVzaWduLWxhLmNvbS9jcmwvcGtpQ2xhc3My
+RmlybWFUcmlidXRhcmlhL2VuZHVzZXIuY3JsMA4GA1UdDwEB/wQEAwIFoDAdBgNVHSUEFjAUBggr
+BgEFBQcDAgYIKwYBBQUHAwQwIwYDVR0RBBwwGqAYBggrBgEEAcEBAaAMFgoxNDE3Mjk1MS05MCMG
+A1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTk1NTE3NDAtSzANBgkqhkiG9w0BAQsFAAOCAQEAUpiN
+GXfUGsD2OcTDH7wM7GQDgEG+k4fJHFPlmqBCvgCyREqthmY0DkPLEGtXtSZPwlH+r+Te7wPanzTa
+1dgDGKothm8kJ27lOcxF4/YeVM1RuVYI/mWFafCdSWMBahqNzWzTKT38uzajtjylPWCOh/Gecard
+jYWRbmlaWONyZO+vvcgDI8PvZc7RIde93XyQn2dmNtYX2UWcGgKLMI6YYE99Cz5rx53X5SUWhZTw
+R2HG8fdTugsjCh5WzYByjmhXoWHukBEAqmcPEyzrNf7la25GT85DMoj6BYLzDPsZr8V+XeGaB8cC
+ETj6sBcsNKhvANNIt9Zh5/ZeKq6m11VzpA==
+</X509Certificate>
+</X509Data>
+</KeyInfo>
+</Signature></EnvioRecibos>

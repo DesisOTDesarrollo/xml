@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<ResultadoConsumoFolios xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte ResultadoConsumoFolios_v10.xsd" version="1.0">
+    <DocumentoResultadoConsumoFolios ID="documento">
+        <Identificacion>
+            <Envio>
+                <TrackId>8038831096</TrackId>
+                <RutEmisor>77783690-0</RutEmisor>
+                <RutEnvia>7315781-1</RutEnvia>
+                <TmstRecepcion>2022-12-19T12:58:00</TmstRecepcion>
+                <TamanoArchivo>1</TamanoArchivo>
+                <TipoEnvio>Automatico</TipoEnvio>
+            </Envio>
+            <CaratulaConsumoFolios>
+                <FchInicio>2022-12-06</FchInicio>
+                <FchFinal>2022-12-06</FchFinal>
+                <SecEnvio>1</SecEnvio>
+                <TmstFirmaEnv>2022-12-19 12:57:38.0</TmstFirmaEnv>
+            </CaratulaConsumoFolios>
+        </Identificacion>
+        <Resultado>
+            <Estado>REPARO</Estado>
+            <CantidadReparos>1</CantidadReparos>
+            <Reparos>
+                <Reparo>
+                    <Codigo>250</Codigo>
+                    <Descripcion>Envio de RVD no es obligatorio desde agosto 2022</Descripcion>
+                    <Detalle>Caratula/FechaInicio(2022-12-06).RVD no es obligatorio desde 2022-08-01</Detalle>
+                </Reparo>
+            </Reparos>
+        </Resultado>
+    </DocumentoResultadoConsumoFolios>
+</ResultadoConsumoFolios>

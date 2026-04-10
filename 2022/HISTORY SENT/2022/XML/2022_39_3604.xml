@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioBOLETA version="1.0" xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioBOLETA_v11.xsd">
+  <SetDTE ID="SETDTEdd9febe2025b4d6f9504a9baa67aa024">
+    <Caratula version="1.0">
+      <RutEmisor>77783690-0</RutEmisor>
+      <RutEnvia>77783690-0</RutEnvia>
+      <RutReceptor>60803000-K</RutReceptor>
+      <FchResol>2014-08-22</FchResol>
+      <NroResol>80</NroResol>
+      <TmstFirmaEnv>2022-03-18T16:43:16</TmstFirmaEnv>
+      
+    <SubTotDTE><TpoDTE>39</TpoDTE><NroDTE>1</NroDTE></SubTotDTE></Caratula>
+    
+  <DTE version="1.0">
+      <Documento ID="F3604T39">
+        <Encabezado>
+          <IdDoc>
+            <TipoDTE>39</TipoDTE>
+            <Folio>3604</Folio>
+            <FchEmis>2022-03-18</FchEmis>
+            <IndServicio>3</IndServicio>
+            <FchVenc>2022-03-18</FchVenc>
+          </IdDoc>
+          <Emisor>
+            <RUTEmisor>77783690-0</RUTEmisor>
+            <RznSocEmisor>DOLPHIN MEDICAL SPA</RznSocEmisor>
+            <GiroEmisor>IMPORTACION, EXPORTACION, COMERCIALIZACION DE EQUIPOS</GiroEmisor>
+            <DirOrigen>Callao #2970 Of. 806</DirOrigen>
+            <CmnaOrigen>Las Condes</CmnaOrigen>
+            <CiudadOrigen>Santiago</CiudadOrigen>
+          </Emisor>
+          <Receptor>
+            <RUTRecep>66666666-6</RUTRecep>
+            <RznSocRecep>CLIENTE BOLETA</RznSocRecep>
+            <Contacto>+56 229520165</Contacto>
+            <DirRecep>Callao 2970 Oficina 806</DirRecep>
+            <CmnaRecep>LAS CONDES</CmnaRecep>
+            <CiudadRecep>SANTIAGO</CiudadRecep>
+          </Receptor>
+          <Totales>
+            <MntNeto>73949</MntNeto>
+            <IVA>14051</IVA>
+            <MntTotal>88000</MntTotal>
+          </Totales>
+        </Encabezado>
+        <Detalle>
+          <NroLinDet>1</NroLinDet>
+          <CdgItem>
+            <TpoCodigo>INT1</TpoCodigo>
+            <VlrCodigo>DMF000200</VlrCodigo>
+          </CdgItem>
+          <NmbItem>ELECTRODO TRIANG DOLPHIN L-18X15 MM</NmbItem>
+          <QtyItem>2</QtyItem>
+          <UnmdItem>UN</UnmdItem>
+          <PrcItem>18488</PrcItem>
+          <MontoItem>36975</MontoItem>
+        </Detalle>
+        <Detalle>
+          <NroLinDet>2</NroLinDet>
+          <CdgItem>
+            <TpoCodigo>INT1</TpoCodigo>
+            <VlrCodigo>DMF000100</VlrCodigo>
+          </CdgItem>
+          <NmbItem>ELECTRODO TRIANG DOLPHIN M-15X12 MM</NmbItem>
+          <QtyItem>2</QtyItem>
+          <UnmdItem>UN</UnmdItem>
+          <PrcItem>18488</PrcItem>
+          <MontoItem>36975</MontoItem>
+        </Detalle>
+        <TED version="1.0">
+          <DD>
+            <RE>77783690-0</RE>
+            <TD>39</TD>
+            <F>3604</F>
+            <FE>2022-03-18</FE>
+            <RR>66666666-6</RR>
+            <RSR>CLIENTE BOLETA</RSR>
+            <MNT>88000</MNT>
+            <IT1>ELECTRODO TRIANG DOLPHIN L-18X15 MM</IT1>
+            <CAF version="1.0">
+              <DA>
+                <RE>77783690-0</RE>
+                <RS>DOLPHIN MEDICAL SPA</RS>
+                <TD>39</TD>
+                <RNG>
+                  <D>3481</D>
+                  <H>4280</H>
+                </RNG>
+                <FA>2022-02-21</FA>
+                <RSAPK>
+                  <M>tCovmAgThBsAiTV3+faJxag3DTBNIuiYrMS23lrDzEToHd+tEbn6koUaPhOcIHwF+UWYFM33EgtB18/zIFuHnw==</M>
+                  <E>Aw==</E>
+                </RSAPK>
+                <IDK>300</IDK>
+              </DA>
+              <FRMA algoritmo="SHA1withRSA">BKWVh0uyAQhdW+5oskKvtl9mNS2aQ/PeL9q1gbD87cK5OuEYtMnbWKVe6EzxrdKW2hCtKCpQo8aP9JUqMdvs9g==</FRMA>
+            </CAF>
+            <TSTED>2022-03-18T16:43:16</TSTED>
+          </DD>
+          <FRMT algoritmo="SHA1withRSA">X0mudydc0m+MFU94vJlQ3q3nVmmnMa0RrH9BESuNV2hDB128fZIeexvl9lttQDqlMMxQvVoE2Gr1K17IHyG14w==</FRMT>
+        </TED>
+        <TmstFirma>2022-03-18T16:43:19</TmstFirma>
+      </Documento><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI="#F3604T39"><Transforms><Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>uEisDkr5N4NaAmwQB7vlrDWNqC8=</DigestValue></Reference></SignedInfo><SignatureValue>
+NCOl1sjupvq3t7lZqX7pcKCJUAtq2anQ9OsfZgWxB74Gm/UbZ8c0e3i0DMDKdYnt
+RAQgzltzAz7jUj0uYnC3Reum7OxPompNhbRgwFOXVq7+txSxKMmTwlHCcSgCx1Br
+qOcz/npZNJAwrTYA7gQep7lse8qShLEKno6quytku+3d0fv/RZ/93f+1g+wZTy2n
+tqaJuUmSmboczkU1clxqHLRTafG9f1M9V9mhGyelDntEKVt0sfqSjTFb8btONXXO
+unmcV9Vn6iz6z8LgrwkvO9VuT6ptixCawVFm5VGx1vQ28R53Gz3vIvcX1SwJiudW
+AHrXZl3WUJ+4BR7D7GUF2w==
+</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>
+kjVXSlsGQfZyBylZdc/SqPC+lJDFPvZU3ZLged7vpKDFxlQqxk/r2HIGdBEDoA4R
+f9UScO2E9t5+hzGaPamgs9x4kmwKvHhMjgbigNC1bp/qmRg7SHJN6jTOlv3rIUt6
+XZbaN0+CL2zhF/8JbgTsCtGDD9TUAadORLTVHd7hyazp6GvNNrh3jer8cd3mmdZY
+3jA6qnSwwHQfNswnOCpnZwpRWHbLbumPjvararvnh/hM12v/E44bWk0yW18KFKZV
+ySwY+hMvtTrJgPcU8AtIXtzlWkH+UYA0Jwi4wdQbJoW7eVQvOhVLer1egrq4+7+V
+n1weV61smWND7Md/surypQ==
+</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>
+MIIGTjCCBTagAwIBAgIISr5mlKGKCBwwDQYJKoZIhvcNAQELBQAwga8xCzAJBgNV
+BAYTAkNMMRQwEgYDVQQKDAtFLVNpZ24gUy5BLjE5MDcGA1UECwwwVGVybXMgb2Yg
+dXNlIGF0IHd3dy5lc2lnbi1sYS5jb20vYWN1ZXJkb3RlcmNlcm9zMSswKQYDVQQD
+DCJFLVNpZ24gQ2xhc3MgMiBGaXJtYSBUcmlidXRhcmlhIENBMSIwIAYJKoZIhvcN
+AQkBFhNlLXNpZ25AZXNpZ24tbGEuY29tMB4XDTIwMDQyNzE5MzEwMFoXDTIzMDQy
+NzE5MzEwMFowga4xCzAJBgNVBAYTAkNMMRQwEgYDVQQKDAtFLVNpZ24gUy5BLjE5
+MDcGA1UECwwwVGVybXMgb2YgdXNlIGF0IHd3dy5lc2lnbi1sYS5jb20vYWN1ZXJk
+b3RlcmNlcm9zMSQwIgYDVQQDDBtKT1JHRSBSSUNBUkRPIFZBUkFTIFZBU1FVRVox
+KDAmBgkqhkiG9w0BCQEWGWp2YXJhc0Bkb2xwaGlubWVkaWNhbC5jb20wggEiMA0G
+CSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCSNVdKWwZB9nIHKVl1z9Ko8L6UkMU+
+9lTdkuB53u+koMXGVCrGT+vYcgZ0EQOgDhF/1RJw7YT23n6HMZo9qaCz3HiSbAq8
+eEyOBuKA0LVun+qZGDtIck3qNM6W/eshS3pdlto3T4IvbOEX/wluBOwK0YMP1NQB
+p05EtNUd3uHJrOnoa802uHeN6vxx3eaZ1ljeMDqqdLDAdB82zCc4KmdnClFYdstu
+6Y+O9qtqu+eH+EzXa/8TjhtaTTJbXwoUplXJLBj6Ey+1OsmA9xTwC0he3OVaQf5R
+gDQnCLjB1Bsmhbt5VC86FUt6vV6Curj7v5WfXB5XrWyZY0Psx3+y6vKlAgMBAAGj
+ggJrMIICZzCBgAYIKwYBBQUHAQEEdDByMEoGCCsGAQUFBzAChj5odHRwOi8vcGtp
+LmVzaWduLWxhLmNvbS9jYWNlcnRzL3BraUNsYXNzMkZpcm1hVHJpYnV0YXJpYUNB
+LmNydDAkBggrBgEFBQcwAYYYaHR0cDovL29jc3AuZXNpZ24tbGEuY29tMB0GA1Ud
+DgQWBBQmNkaE/ixQmyKNd740fegWZabuoTAMBgNVHRMBAf8EAjAAMB8GA1UdIwQY
+MBaAFPlK+sLHbsLnEpxXRTWEGm0o6UqkMIHIBgNVHSAEgcAwgb0wgboGDCsGAQQB
+gspqAQQBAjCBqTB+BggrBgEFBQcCAjByHnAAQwBlAHIAdABpAGYAaQBjAGEAZABv
+ACAAcABhAHIAYQAgAHUAcwBvACAAVAByAGkAYgB1AHQAYQByAGkAbwAsACAAQwBv
+AG0AZQByAGMAaQBvACwAIABQAGEAZwBvAHMAIAB5ACAATwB0AHIAbwBzMCcGCCsG
+AQUFBwIBFhtodHRwOi8vd3d3LmVzaWduLWxhLmNvbS9jcHMwUQYDVR0fBEowSDBG
+oESgQoZAaHR0cDovL3BraS5lc2lnbi1sYS5jb20vY3JsL3BraUNsYXNzMkZpcm1h
+VHJpYnV0YXJpYS9lbmR1c2VyLmNybDAOBgNVHQ8BAf8EBAMCBaAwHQYDVR0lBBYw
+FAYIKwYBBQUHAwIGCCsGAQUFBwMEMCIGA1UdEQQbMBmgFwYIKwYBBAHBAQGgCxYJ
+NzMxNTc4MS0xMCMGA1UdEgQcMBqgGAYIKwYBBAHBAQKgDBYKOTk1NTE3NDAtSzAN
+BgkqhkiG9w0BAQsFAAOCAQEAWlGZQLEjPI4KZ5VPweEMbz0Nazv5vywLbFoc1juM
+rUOxEhV0uuPP2keK9zeoKYb/zjnxUW2i15xjmwsv48ylPlUn4Nh1yaMoB30ACfGO
+9ZavPQKj9cJ7exq+01R9hVHyhE8iFEyF5dufYrHmyET8dw1uI5Q+WUWSLkvb+1it
+bh0wTmWRrCf+Axsa//9Gz5VxeTofFrhwDy5OIDV7/Nj1YGQh65x0Gpnq1kPqNJ5Y
+G+3w0Ax0TGptGt1Dh290EjO9GzX8/b+8kLUtL58oZgtGrvxcRRLZ7p/0OtGCvPj7
+VaKLLOTaaRsYkygx+SoFUmnzWPzMJMxtKLxTc6GuK69uBg==
+</X509Certificate></X509Data></KeyInfo></Signature>
+    </DTE></SetDTE>
+  
+<Personalizados><DocPersonalizado DOCID="F3604T39" xmlns="http://www.sii.cl/SiiDte"><CamposUser_HDR><str_User1>Basado en Pedidos de cliente 19785.Dr. Hugo Castro</str_User1><str_User2>Dr. Hugo Castro</str_User2><str_User4>Contado</str_User4><str_User5>OFICINA</str_User5><int_User7>1</int_User7></CamposUser_HDR><CamposUser_DET><NumLinea>1</NumLinea></CamposUser_DET></DocPersonalizado></Personalizados></EnvioBOLETA>

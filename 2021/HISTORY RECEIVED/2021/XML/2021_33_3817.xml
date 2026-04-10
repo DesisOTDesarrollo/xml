@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" version="1.0">
+<SetDTE ID="ID497d17268d114b1f80eae723cfb4b0df">
+<Caratula version="1.0">
+<RutEmisor>76745780-4</RutEmisor>
+<RutEnvia>6000622-9</RutEnvia>
+<RutReceptor>77783690-0</RutReceptor>
+<FchResol>2014-08-22</FchResol>
+<NroResol>80</NroResol>
+<TmstFirmaEnv>2021-05-20T11:52:01</TmstFirmaEnv>
+
+
+<SubTotDTE><TpoDTE>33</TpoDTE><NroDTE>1</NroDTE></SubTotDTE></Caratula>
+<DTE version="1.0">
+<Documento ID="F3817T33">
+  <Encabezado>
+    <IdDoc>
+      <TipoDTE>33</TipoDTE>
+      <Folio>3817</Folio>
+      <FchEmis>2021-05-20</FchEmis>
+      <TpoTranCompra>1</TpoTranCompra>
+      <TpoTranVenta>1</TpoTranVenta>
+      <FmaPago>1</FmaPago>
+    </IdDoc>
+    <Emisor>
+      <RUTEmisor>76745780-4</RUTEmisor>
+      <RznSoc>CARGO NET LOGISTICS SOCIEDAD ANONIMA</RznSoc>
+      <GiroEmis>AGENTE DE CARGA Y SERVICIOS LOGISTICOS</GiroEmis>
+      <Acteco>829900</Acteco>
+      <DirOrigen>AMERICO VESPUCIO ORIENTE 1309 DP. 202</DirOrigen>
+      <CmnaOrigen>PUDAHUEL</CmnaOrigen>
+    </Emisor>
+    <Receptor>
+      <RUTRecep>77783690-0</RUTRecep>
+      <RznSocRecep>DOLPHIN MEDICAL SPA</RznSocRecep>
+      <GiroRecep>COMERCIALIZACION EQUIPOS E INSUMOS MEDIC</GiroRecep>
+      <DirRecep>CALLAO 2970, OFICINA 806, LAS CONDES, SANTIAGO, CHILE</DirRecep>
+      <CmnaRecep>LAS CONDES</CmnaRecep>
+    </Receptor>
+    <Totales>
+      <MntNeto>125709</MntNeto>
+      <TasaIVA>19</TasaIVA>
+      <IVA>23885</IVA>
+      <MntTotal>149594</MntTotal>
+    </Totales>
+  </Encabezado>
+  <Detalle>
+    <NroLinDet>1</NroLinDet>
+    <CdgItem>
+      <TpoCodigo>Interna</TpoCodigo>
+      <VlrCodigo>AP/M</VlrCodigo>
+    </CdgItem>
+    <NmbItem>APERTURA AL MANIFIESTO</NmbItem>
+    <QtyItem>1</QtyItem>
+    <PrcItem>15000</PrcItem>
+    <MontoItem>15000</MontoItem>
+  </Detalle>
+  <Detalle>
+    <NroLinDet>2</NroLinDet>
+    <CdgItem>
+      <TpoCodigo>Interna</TpoCodigo>
+      <VlrCodigo>DESC.</VlrCodigo>
+    </CdgItem>
+    <NmbItem>DESCONSOLIDACION</NmbItem>
+    <DscItem>
+
+
+
+SHENZHEN - SAN ANTONIO, CHILE
+HBL: SZSSNT104004509
+REF.: CNL2103178
+</DscItem>
+    <QtyItem>1</QtyItem>
+    <PrcItem>110709</PrcItem>
+    <MontoItem>110709</MontoItem>
+  </Detalle>
+<TED version="1.0"><DD><RE>76745780-4</RE><TD>33</TD><F>3817</F><FE>2021-05-20</FE><RR>77783690-0</RR><RSR>DOLPHIN MEDICAL SPA</RSR><MNT>149594</MNT><IT1>APERTURA AL MANIFIESTO</IT1><CAF version="1.0"><DA><RE>76745780-4</RE><RS>CARGO NET LOGISTICS SOCIEDAD ANONIMA</RS><TD>33</TD><RNG><D>3798</D><H>3839</H></RNG><FA>2021-05-05</FA><RSAPK><M>3+B4QVephXg8PVxmpSHCeSJOdHbeyl7N85wzOmS5+8tUYxecJg/pDvE0jItmERurWz5Fc2yExswj7Bu8412SqQ==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">Q2nNFZ2hphDH5sJ4X5d1fFtrLsniDMN4mXVO8YP4yWn84QVPMETdW8KGXRTcZgvY0e7qVItRm5t5sgNaC38JDw==</FRMA></CAF><TSTED>2021-05-20T11:38:21</TSTED></DD><FRMT algoritmo="SHA1withRSA">
+CUc8g6xLbt/4dGQ2RFyLuSYkUXiFPeeMsDODdU70o98j4LQr7gfxlcl+EvJUB7HmjsnLR2NCUKUHSUHbHsjf2A==
+</FRMT></TED><TmstFirma>2021-05-20T11:38:21</TmstFirma></Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI="#F3817T33"><Transforms><Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>72oHEX3mxBi8Y2kDQeThk7+hNow=</DigestValue></Reference></SignedInfo><SignatureValue>QwNadCNDSHORmNKz2xk1U6PA3rxCtPqk8z7UEjHSNEOChnexzZMTMBURr/JIarE7t4fBFojQu3D/wXRcHqNCk4O1JAjg1xFxeW2GbhZK7eME9mXk8rLFqwAnGSvNKJy+FftQSjQUBRUG7BUaDC5w05Rog2dmy28cSFBN1b9h9NY=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>w7lNG9ldaT9Q1C1sDa08FuRALARHWCiYsl2oaFAMb7JOEn4Uzh/1qzzWs522ATH/
+s2nQ1tNVQrlcz8wEkC5XOeBurA/Hb2vWVSMv1aLytM8e89pTXpJiDyfrMRrGGD34
+Wxz4UqvSWhH3YF0FUjEvVKNARfftGXkU9t74IvrfsS8=
+</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIGZjCCBU6gAwIBAgIKFC80AgAAABK/jjANBgkqhkiG9w0BAQUFADCB0jELMAkG
+A1UEBhMCQ0wxHTAbBgNVBAgTFFJlZ2lvbiBNZXRyb3BvbGl0YW5hMREwDwYDVQQH
+EwhTYW50aWFnbzEUMBIGA1UEChMLRS1DRVJUQ0hJTEUxIDAeBgNVBAsTF0F1dG9y
+aWRhZCBDZXJ0aWZpY2Fkb3JhMTAwLgYDVQQDEydFLUNFUlRDSElMRSBDQSBGSVJN
+QSBFTEVDVFJPTklDQSBTSU1QTEUxJzAlBgkqhkiG9w0BCQEWGHNjbGllbnRlc0Bl
+LWNlcnRjaGlsZS5jbDAeFw0yMDEwMzAxNTE5MTJaFw0yMzEwMzAxNTE5MTJaMIHn
+MQswCQYDVQQGEwJDTDEqMCgGA1UECAwhUkVHScOTTiBNRVRST1BPTElUQU5BIERF
+IFNBTlRJQUdPMREwDwYDVQQHEwhTYW50aWFnbzEcMBoGA1UEChMTQ0FSR08gTkVU
+IENFTlRFUiBTQTEoMCYGA1UECxMfU0VSVkVOIFRSQU5TUERFIENBUkdBIFZJQSBB
+RVJFQTEoMCYGA1UEAxMfTUlHVUVMIE9STEFORE8gR0FKQVJETyBBUkVMTEFOTzEn
+MCUGCSqGSIb3DQEJARYYaXJtYXMuZXNwaW5vemFAZ21haWwuY29tMIGfMA0GCSqG
+SIb3DQEBAQUAA4GNADCBiQKBgQDDuU0b2V1pP1DULWwNrTwW5EAsBEdYKJiyXaho
+UAxvsk4SfhTOH/WrPNaznbYBMf+zadDW01VCuVzPzASQLlc54G6sD8dva9ZVIy/V
+ovK0zx7z2lNekmIPJ+sxGsYYPfhbHPhSq9JaEfdgXQVSMS9Uo0BF9+0ZeRT23vgi
++t+xLwIDAQABo4ICqTCCAqUwggFPBgNVHSAEggFGMIIBQjCCAT4GCCsGAQQBw1IF
+MIIBMDAtBggrBgEFBQcCARYhaHR0cDovL3d3dy5lLWNlcnRjaGlsZS5jbC9DUFMu
+aHRtMIH+BggrBgEFBQcCAjCB8R6B7gBFAGwAIAByAGUAcwBwAG8AbgBkAGUAcgAg
+AGUAcwB0AGUAIABmAG8AcgBtAHUAbABhAHIAaQBvACAAZQBzACAAdQBuACAAcgBl
+AHEAdQBpAHMAaQB0AG8AIABpAG4AZABpAHMAcABlAG4AcwBhAGIAbABlACAAcABh
+AHIAYQAgAGQAYQByACAAaQBuAGkAYwBpAG8AIABhAGwAIABwAHIAbwBjAGUAcwBv
+ACAAZABlACAAYwBlAHIAdABpAGYAaQBjAGEAYwBpAPMAbgAuACAAUABvAHMAdABl
+AHIAaQBvAHIAbQBlAG4AdABlACwwHQYDVR0OBBYEFLMp/Pmf0HK5/G5R+3t+yE/w
+oihGMAsGA1UdDwQEAwIE8DAjBgNVHREEHDAaoBgGCCsGAQQBwQEBoAwWCjA2MDAw
+NjIyLTkwHwYDVR0jBBgwFoAUeOE+n9ISs3o8jc0wDlOzQykHs1UwPgYDVR0fBDcw
+NTAzoDGgL4YtaHR0cDovL2NybC5lLWNlcnRjaGlsZS5jbC9lY2VydGNoaWxlY2FG
+RVMuY3JsMDoGCCsGAQUFBwEBBC4wLDAqBggrBgEFBQcwAYYeaHR0cDovL29jc3Au
+ZWNlcnRjaGlsZS5jbC9vY3NwMD0GCSsGAQQBgjcVBwQwMC4GJisGAQQBgjcVCILc
+gy+Fk4xmhdWdF4Li3CeB7+w8YYHLnhSGqIJYAgFkAgEEMCMGA1UdEgQcMBqgGAYI
+KwYBBAHBAQKgDBYKOTY5MjgxODAtNTANBgkqhkiG9w0BAQUFAAOCAQEAGovovZ4A
+CqIumfHiOYFnI6j7gOAye+OuMGWzN3GT4fYEbDzBcOfvTciDy9awSpwGbUp3OpQ/
+sjPXEz+WZxHTfur9RVJZwXgiBbMt48c5QAoQ2AMxOMJttUT89SeW4OOKZGfCiOAa
+D9h49wwZvEwmC4l6hTE9y7lugdKjDIExR3ACiGIsg3+Px5tQZGlGgp6+kxhHC2AH
+4HiFNT5p3scw4dtKGxUFFHJRdp2pnMUI3G7uUYihxxHtERznXitGgJUKs7T7XR2j
+aPux0emWFJ+BEFEHwKS7Gt7OsEM+m53vinRROL6uwh57DfHhsg+gL4s0YXNzZSIF
+Nge/tm+QBv5jtw==
+</X509Certificate></X509Data></KeyInfo></Signature>
+</DTE></SetDTE></EnvioDTE>

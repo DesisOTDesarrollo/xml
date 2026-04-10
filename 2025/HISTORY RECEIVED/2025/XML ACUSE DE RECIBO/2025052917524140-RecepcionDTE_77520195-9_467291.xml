@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<RespuestaDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte RespuestaEnvioDTE_v10.xsd" version="1.0">
+  <Resultado ID="OpenFactura_ResultadoEnvio">
+    <Caratula version="1.0">
+      <RutResponde>77520195-9</RutResponde>
+      <RutRecibe>77783690-0</RutRecibe>
+      <IdRespuesta>467291</IdRespuesta>
+      <NroDetalles>1</NroDetalles>
+      <NmbContacto>Clínica Evamed</NmbContacto>
+      <MailContacto>workspace17636@haulmer.com</MailContacto>
+      <TmstFirmaResp>2025-05-29T17:51:35</TmstFirmaResp>
+    </Caratula>
+    <RecepcionEnvio>
+      <NmbEnvio>20253367942.xml</NmbEnvio>
+      <FchRecep>2025-05-29T17:51:35</FchRecep>
+      <CodEnvio>467291</CodEnvio>
+      <EnvioDTEID>ID4ce8f10ecca54157bca96f643904702a</EnvioDTEID>
+      <Digest>hP0yvEXlkwL7F5NTrwVlaiHsf38=</Digest>
+      <RutEmisor>77783690-0</RutEmisor>
+      <RutReceptor>77520195-9</RutReceptor>
+      <EstadoRecepEnv>0</EstadoRecepEnv>
+      <RecepEnvGlosa>Envío Recibido Conforme</RecepEnvGlosa>
+      <NroDTE>1</NroDTE>
+      <RecepcionDTE>
+        <TipoDTE>33</TipoDTE>
+        <Folio>67942</Folio>
+        <FchEmis>2025-05-29</FchEmis>
+        <RUTEmisor>77783690-0</RUTEmisor>
+        <RUTRecep>77520195-9</RUTRecep>
+        <MntTotal>185938</MntTotal>
+        <EstadoRecepDTE>0</EstadoRecepDTE>
+        <RecepDTEGlosa>DTE Recibido OK</RecepDTEGlosa>
+      </RecepcionDTE>
+    </RecepcionEnvio>
+  </Resultado>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo xmlns="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI="#OpenFactura_ResultadoEnvio"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>xrGpOfhaEHrg0UBr92LBVy6e970=</DigestValue></Reference></SignedInfo><SignatureValue>OIR8gnEniZ54VtAmxu6UB4EUKmOzCVkChspccUMHIxiJdiP2DzZKnP4UGLcAr1vG
+zSv8DS1YTe0fLCqe0nklkbJdz19uf6sqDM3Vpz3t0SKzS2FKT0xUBeoYPmSVdhoy
+HccuvhNKwvYsCp2xke6SJ8QnVEGHKbOQd5IBg2J6c5s6bazUwA/femvX42gbchTu
+pA2+5a3a7I02XZaKfVNrabjqdSFM95XSzWRHLB2cwii09xheFtGFioD1FqtV3dbs
+blqdmN02sTDtvN2auSoYbZQaxJrF9uQ+0eRcAx123K74duBP5s4wwjbYbM7UJxOw
+kfbOVnp4GpIiv52fB4zUJw==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>h01ktcjwl71ilxWgwgx6lIaPQZWmVFhbybke3n9M2XCJgDpZZ6tXP6pNsmpwVSnP
+6psUsAgN1b6hCDnIPpbR+95pPa2oMVxCFKwHFFNL9lH1Pxnr2hkFRLDJYy8p+KsC
++UANOccmJHJG/0khXxUYE0YqASPX61rzVJHlkgdPrcTWfOVZnuTLsbfAI0h/+zUR
+XExwUI+apCgCLTj9M1lv8KrnNBfKDvnhhyecJWXxKzZuTTxHUxLZYKTjyiIci9SS
+ewELnSiUJ6lpZpSXathIfZT4T3FV57kk2D0sy6MwKOmx+fJZTlrfzKk9qZyu/ReW
+zcaNZaPkzlWAwxY4YDuB+Q==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIG1DCCBbygAwIBAgIDBN7QMA0GCSqGSIb3DQEBCwUAMIGmMQswCQYDVQQGEwJD
+TDEYMBYGA1UEChMPQWNlcHRhLmNvbSBTLkEuMUgwRgYDVQQDEz9BY2VwdGEuY29t
+IEF1dG9yaWRhZCBDZXJ0aWZpY2Fkb3JhIENsYXNlIDMgUGVyc29uYSBOYXR1cmFs
+IC0gRzQxHjAcBgkqhkiG9w0BCQEWD2luZm9AYWNlcHRhLmNvbTETMBEGA1UEBRMK
+OTY5MTkwNTAtODAeFw0yNTAxMDkyMTQ4MzNaFw0yODAxMDkyMTQ4MzNaMIGSMQsw
+CQYDVQQGEwJDTDEYMBYGA1UEDBMPUEVSU09OQSBOQVRVUkFMMSwwKgYDVQQDEyNQ
+QVRSSUNJTyBBTEZSRURPIFNBTEFaQVIgRUxJU1NFVENIRTEmMCQGCSqGSIb3DQEJ
+ARYXUEFUT1NLSTIwMDhASE9UTUFJTC5DT00xEzARBgNVBAUTCjEyMjQwNzQyLUsw
+ggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCHTWS1yPCXvWKXFaDCDHqU
+ho9BlaZUWFvJuR7ef0zZcImAOllnq1c/qk2yanBVKc/qmxSwCA3VvqEIOcg+ltH7
+3mk9ragxXEIUrAcUU0v2UfU/GevaGQVEsMljLyn4qwL5QA05xyYkckb/SSFfFRgT
+RioBI9frWvNUkeWSB0+txNZ85Vme5Muxt8AjSH/7NRFcTHBQj5qkKAItOP0zWW/w
+quc0F8oO+eGHJ5wlZfErNm5NPEdTEtlgpOPKIhyL1JJ7AQudKJQnqWlmlJdq2Eh9
+lPhPcVXnuSTYPSzLozAo6bH58llOWt/MqT2pnK79F5bNxo1lo+TOVYDDFjhgO4H5
+AgMBAAGjggMbMIIDFzAJBgNVHRMEAjAAMB8GA1UdIwQYMBaAFKr9vcXpN032mU1X
+jsFxGvnrwwbjMB0GA1UdDgQWBBQ3KMl7sQf1xhssbnEDs0wB4AlcODALBgNVHQ8E
+BAMCBPAwHQYDVR0lBBYwFAYIKwYBBQUHAwIGCCsGAQUFBwMEMIH6BgNVHSAEgfIw
+ge8wgewGCCsGAQQBtWsCMIHfMDEGCCsGAQUFBwIBFiVodHRwczovL2FjZzQuYWNl
+cHRhLmNvbS9DUFMtQWNlcHRhY29tMIGpBggrBgEFBQcCAjCBnDAWFg9BY2VwdGEu
+Y29tIFMuQS4wAwIBAhqBgUVsIHRpdHVsYXIgaGEgc2lkbyB2YWxpZGFkbyBlbiBm
+b3JtYSBwcmVzZW5jaWFsLCBxdWVkYW5kbyBoYWJpbGl0YWRvIGVsIENlcnRpZmlj
+YWRvIHBhcmEgdXNvIHRyaWJ1dGFyaW8sIHBhZ29zLCBjb21lcmNpbyB5IG90cm9z
+LjBaBgNVHRIEUzBRoBgGCCsGAQQBwQECoAwWCjk2OTE5MDUwLTigJAYIKwYBBQUH
+CAOgGDAWDAo5NjkxOTA1MC04BggrBgEEAcEBAoEPaW5mb0BhY2VwdGEuY29tMGIG
+A1UdEQRbMFmgGAYIKwYBBAHBAQGgDBYKMTIyNDA3NDItS6AkBggrBgEFBQcIA6AY
+MBYMCjEyMjQwNzQyLUsGCCsGAQQBwQECgRdQQVRPU0tJMjAwOEBIT1RNQUlMLkNP
+TTCBnwYIKwYBBQUHAQEEgZIwgY8wVAYIKwYBBQUHMAKGSGh0dHBzOi8vYWNnNC5h
+Y2VwdGEuY29tL2Rlc2Nhcmdhcy9hY2VwdGEuY29tLmc0LkNsYXNlM1BlcnNvbmFO
+YXR1cmFsLmNydDA3BggrBgEFBQcwAYYraHR0cHM6Ly9hY2c0LmFjZXB0YS5jb20v
+YWNnNC9vY3NwL0NsYXNlMy1HNDA/BgNVHR8EODA2MDSgMqAwhi5odHRwczovL2Fj
+ZzQuYWNlcHRhLmNvbS9hY2c0L2NybC9DbGFzZTMtRzQuY3JsMA0GCSqGSIb3DQEB
+CwUAA4IBAQBSyxxMLDqH0g105uW0AoGFiJtDyVvJUf74h7MDqVKxzfxTNfz33Pdc
+OzKUGv1U76IMf3tC8PygDGROhr5IYHbkwmcZDDCdnqWnckBS1VwVjvkvlpxMMu9S
+UwJBvcUAso+hpwJfPRt43lhQuob4LM1HwnB33jadJeh7/VT9x1SXWQ8oghZsksz7
+jY6o5oqyL4YJu2wFilGSwmQIdf7/mrO69otqyVSG4cNa7KYOKS2LDggxLhuE0AD6
+bnyi7XpN2KzXhIkSEb+1l38gObb7WeeCdAIeAhtH5amQMo0FVO5B97xT/YXN4CO5
+Xtpky02bz3JM/AxV+Cmz/XY5rvJNrZIn</X509Certificate></X509Data></KeyInfo></Signature></RespuestaDTE>

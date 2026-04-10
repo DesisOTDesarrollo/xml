@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" version="1.0"> <SetDTE ID="ID3b9dc285856b436d92095532387730ab"><Caratula version="1.0">    <RutEmisor>76116780-4</RutEmisor>    <RutEnvia>13261662-0</RutEnvia>    <RutReceptor>77783690-0</RutReceptor>    <FchResol>2014-06-17</FchResol>    <NroResol>57</NroResol>    <TmstFirmaEnv>2023-01-03T10:21:37</TmstFirmaEnv>          <SubTotDTE><TpoDTE>52</TpoDTE><NroDTE>1</NroDTE></SubTotDTE></Caratula><DTE version="1.0"><Documento ID="D052F163367">
+<!-- DTE vs. 2.1.73-->
+<Encabezado>
+<IdDoc>
+<TipoDTE>52</TipoDTE>
+<Folio>163367</Folio>
+<FchEmis>2022-03-03</FchEmis>
+<IndTraslado>1</IndTraslado>
+<TpoTranVenta>1</TpoTranVenta>
+<FmaPago>1</FmaPago>
+</IdDoc>
+<Emisor>
+<RUTEmisor>76116780-4</RUTEmisor>
+<RznSoc>EGLO CHILE ILUMINACION LTDA.</RznSoc>
+<GiroEmis>IMP. EXP. COM. DIST. DE ART. ILUMINACION Y ACCESORIOS</GiroEmis>
+<Acteco>433000</Acteco>
+<Acteco>469000</Acteco>
+<Acteco>475909</Acteco>
+<Acteco>681012</Acteco>
+<DirOrigen>AVENIDA AMÉRICO VESPUCIO 1930</DirOrigen>
+<CmnaOrigen>CONCHALÍ</CmnaOrigen>
+<CiudadOrigen>SANTIAGO</CiudadOrigen>
+<CdgVendedor>000000000</CdgVendedor>
+</Emisor>
+<Receptor>
+<RUTRecep>77783690-0</RUTRecep>
+<CdgIntRecep>77783690</CdgIntRecep>
+<RznSocRecep>DOLPHIN MEDICAL SPA</RznSocRecep>
+<GiroRecep>PERSONA NATURAL</GiroRecep>
+<CorreoRecep>c_intercambio_empresas@gsuite.cl</CorreoRecep>
+<DirRecep>CALLAO 2970 806 </DirRecep>
+<CmnaRecep>Las Condes</CmnaRecep>
+<CiudadRecep>Santiago</CiudadRecep>
+<CiudadPostal>8320000</CiudadPostal>
+</Receptor>
+<Transporte>
+<DirDest>CALLAO 2970 806</DirDest>
+<CmnaDest>Las Condes</CmnaDest>
+<CiudadDest>Santiago</CiudadDest>
+</Transporte>
+<Totales>
+<MntNeto>368016</MntNeto>
+<TasaIVA>19</TasaIVA>
+<IVA>69923</IVA>
+<MntTotal>437939</MntTotal>
+</Totales>
+</Encabezado>
+<Detalle>
+<NroLinDet>1</NroLinDet>
+<CdgItem>
+<TpoCodigo>INT1</TpoCodigo>
+<VlrCodigo>96038</VlrCodigo>
+</CdgItem>
+<NmbItem>METRASS APLIQUE ALUMINIO PLAST. SATINADO 1X5,6W LED 680lm</NmbItem>
+<DscItem>METRASS APLIQUE ALUMINIO PLAST. SATINADO 1X5,6W LED 680lm</DscItem>
+<QtyItem>6</QtyItem>
+<UnmdItem>UN</UnmdItem>
+<PrcItem>61336</PrcItem>
+<MontoItem>368016</MontoItem>
+</Detalle>
+<TED version="1.0"><DD><RE>76116780-4</RE><TD>52</TD><F>163367</F><FE>2022-03-03</FE><RR>77783690-0</RR><RSR>DOLPHIN MEDICAL SPA</RSR><MNT>437939</MNT><IT1>METRASS APLIQUE ALUMINIO PLAST. SATINADO</IT1><CAF version="1.0"><DA><RE>76116780-4</RE><RS>EGLO CHILE ILUMINACION LIMITADA</RS><TD>52</TD><RNG><D>156001</D><H>166000</H></RNG><FA>2021-11-24</FA><RSAPK><M>sQL5T+ODw8bw0rNw57+ktz0rzN2xG/qh/N8p0LZHBE3pq4TN1eKPuNglNKu8o3ODff4+ZZwPEQ9PpnEG56yldw==</M><E>Aw==</E></RSAPK><IDK>300</IDK></DA><FRMA algoritmo="SHA1withRSA">GOYeTRrcvTCOG6EfwdqQgwNs1NphFzCRh9s+AMVTXR7sgShCEygrJnCNzLNL05KjB8RJlp/3os3LaJhnLZ+rDw==</FRMA></CAF><TSTED>2022-03-07T09:23:49</TSTED></DD><FRMT algoritmo="SHA1withRSA">JmLeAFoassZp6nCmInPLcDygEbZhKSaJa9zKnbosmr0rlXd5AFTmCqr5VvbeLkN0Ca9RlLyUNcRcaPDzF6CCvw==</FRMT></TED><TmstFirma>2022-03-07T09:23:49</TmstFirma></Documento><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI="#D052F163367"><Transforms><Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>G+PWEZ2s+Sk0kTrZ/7U9sO7oer4=</DigestValue></Reference></SignedInfo><SignatureValue>OJV52oDKvCQT7QFEWACu9swVLetQ0gug5ULAAXBA4kIWz4DHvSQ3bjHH/3OjLll33Qwbhr2flsxg5hmIB9wm9xi+eGTOZ3Wf6JC0OnW8h18rvXk8NJIC18CKrZYFYLQH8jtzRU+K4Wp1eq/H8EFv8sOAaNHiXVl66uOpm000AmfBSp1E+jQ9aYJ7JWgi1tRHDUvp083sZH88KZKQhvc8I5Li4MMFDIIuokcrTUbT+i0CE0+rS/cq3RafWX2Ou5GCJ0xksjJfyYYAd85GJn/wU4pXApffC6GcgWr59uROSiqB72zNFlSGKgsjkQeW/Tj/hg6PmaNGqHjHBznkXyE6vw==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>oUehe0zq4u3+1XjJSk+LvpcPo34AZCicJVZbbo9L6gfN8K5XWx51adLQjPQXRTwFoqpJvcaYbLGh3DxiCthG5mVASMp/+2EdmfT7SOVAiA5Ko4nsQxQfahTA683wfwUcblU+4fdGbaleY3IGSRLu4FkA17goLIy+qr+MAGOpxmkH3r4NjjV+LOpzS/zn9TzfA2j6StymCzCi2neZF8IjY9STy/+6qFWgE9RJovTTACc7rqd4S8C/nRUl18qmRrji6bh6qfBLitBOVO+9ZVpmgYzZ3UuhvDjH94kBrcIjR650rqa0DjNQp2kYMsQof4IDXOoeGdA0vHf78lHJmkLOuQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIGgjCCBWqgAwIBAgIDASlcMA0GCSqGSIb3DQEBCwUAMIGmMQswCQYDVQQGEwJDTDEYMBYGA1UE
+ChMPQWNlcHRhLmNvbSBTLkEuMUgwRgYDVQQDEz9BY2VwdGEuY29tIEF1dG9yaWRhZCBDZXJ0aWZp
+Y2Fkb3JhIENsYXNlIDMgUGVyc29uYSBOYXR1cmFsIC0gRzQxHjAcBgkqhkiG9w0BCQEWD2luZm9A
+YWNlcHRhLmNvbTETMBEGA1UEBRMKOTY5MTkwNTAtODAeFw0yMTA3MjMxODA0MThaFw0yNDA3MjMx
+ODA0MThaMIGPMQswCQYDVQQGEwJDTDEYMBYGA1UEDBMPUEVSU09OQSBOQVRVUkFMMScwJQYDVQQD
+Ex5NQVJJQSBBTEVKQU5EUkEgU0VQVUxWRURBIE1PWUExKDAmBgkqhkiG9w0BCQEWGUNPTlNUQU5a
+QS5FU0NPQkFSQEVHTE8uQ0wxEzARBgNVBAUTCjEzMjYxNjYyLTAwggEiMA0GCSqGSIb3DQEBAQUA
+A4IBDwAwggEKAoIBAQChR6F7TOri7f7VeMlKT4u+lw+jfgBkKJwlVltuj0vqB83wrldbHnVp0tCM
+9BdFPAWiqkm9xphssaHcPGIK2EbmZUBIyn/7YR2Z9PtI5UCIDkqjiexDFB9qFMDrzfB/BRxuVT7h
+90ZtqV5jcgZJEu7gWQDXuCgsjL6qv4wAY6nGaQfevg2ONX4s6nNL/Of1PN8DaPpK3KYLMKLad5kX
+wiNj1JPL/7qoVaAT1Emi9NMAJzuup3hLwL+dFSXXyqZGuOLpuHqp8EuK0E5U771lWmaBjNndS6G8
+OMf3iQGtwiNHrnSuprQOM1CnaRgyxCh/ggNc6h4Z0DS8d/vyUcmaQs65AgMBAAGjggLMMIICyDAf
+BgNVHSMEGDAWgBSq/b3F6TdN9plNV47BcRr568MG4zAdBgNVHQ4EFgQUyjYrOcRW872EmBPp0Apu
+6iWmZQ4wCwYDVR0PBAQDAgTwMB0GA1UdJQQWMBQGCCsGAQUFBwMCBggrBgEFBQcDBDARBglghkgB
+hvhCAQEEBAMCBaAwgfoGA1UdIASB8jCB7zCB7AYIKwYBBAG1awIwgd8wMQYIKwYBBQUHAgEWJWh0
+dHBzOi8vYWNnNC5hY2VwdGEuY29tL0NQUy1BY2VwdGFjb20wgakGCCsGAQUFBwICMIGcMBYWD0Fj
+ZXB0YS5jb20gUy5BLjADAgECGoGBRWwgdGl0dWxhciBoYSBzaWRvIHZhbGlkYWRvIGVuIGZvcm1h
+IHByZXNlbmNpYWwsIHF1ZWRhbmRvIGhhYmlsaXRhZG8gZWwgQ2VydGlmaWNhZG8gcGFyYSB1c28g
+dHJpYnV0YXJpbywgcGFnb3MsIGNvbWVyY2lvIHkgb3Ryb3MuMFoGA1UdEgRTMFGgGAYIKwYBBAHB
+AQKgDBYKOTY5MTkwNTAtOKAkBggrBgEFBQcIA6AYMBYMCjk2OTE5MDUwLTgGCCsGAQQBwQECgQ9p
+bmZvQGFjZXB0YS5jb20wZAYDVR0RBF0wW6AYBggrBgEEAcEBAaAMFgoxMzI2MTY2Mi0woCQGCCsG
+AQUFBwgDoBgwFgwKMTMyNjE2NjItMAYIKwYBBAHBAQKBGUNPTlNUQU5aQS5FU0NPQkFSQEVHTE8u
+Q0wwRwYIKwYBBQUHAQEEOzA5MDcGCCsGAQUFBzABhitodHRwczovL2FjZzQuYWNlcHRhLmNvbS9h
+Y2c0L29jc3AvQ2xhc2UzLUc0MD8GA1UdHwQ4MDYwNKAyoDCGLmh0dHBzOi8vYWNnNC5hY2VwdGEu
+Y29tL2FjZzQvY3JsL0NsYXNlMy1HNC5jcmwwDQYJKoZIhvcNAQELBQADggEBAIDMO7J7k3TtdOqD
+TIJ0eSUdzcElUuK0KnUKiuJKpcXd8MJQ5DGTpAd11v+T9JuhPYJ5R880ng7Jv9OVRsaaTlXhi7hS
+9Xfv2zFZ2AsKL5ViZbPvzY5laFkwQ1bhfZCKmwI6deVuNYfmYeEWWDUYlmfrkFlPIM5V4E0ywwov
+2Vs4CgeHrVMxba+9A7Y1Ulsl8UGlTgiO0PPmsgj4EP53kz42PPX2SWzyhRNN49HDtYaGOcSGERdj
+qkV0K8lKvnxT2DshCy7H91mEHsl9OT4HQZLYzzJ2TXHOgiXvqjbS/EtHonfqzy/c8Cmk6wXakwjD
+ndVXg6RFadS3MgqGFEOBX+U=</X509Certificate></X509Data></KeyInfo></Signature></DTE></SetDTE></EnvioDTE>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd">
+<SetDTE ID="ID969fd2f2322a4e5ab3df14dd77647651">
+<Caratula version="1.0">
+<RutEmisor>94058000-5</RutEmisor>
+<RutEnvia>13272698-1</RutEnvia>
+<RutReceptor>77783690-0</RutReceptor>
+<FchResol>2009-06-01</FchResol>
+<NroResol>80</NroResol>
+<TmstFirmaEnv>2022-07-07T09:46:14</TmstFirmaEnv>
+
+<SubTotDTE><TpoDTE>33</TpoDTE><NroDTE>1</NroDTE></SubTotDTE></Caratula>
+<DTE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0">
+      <Documento ID="T33F2789270">
+        <Encabezado>
+          <IdDoc>
+            <TipoDTE>33</TipoDTE>
+            <Folio>2789270</Folio>
+            <FchEmis>2022-07-07</FchEmis>
+            <FmaPago>1</FmaPago>
+          </IdDoc>
+          <Emisor>
+            <RUTEmisor>94058000-5</RUTEmisor>
+            <RznSoc>SERVICIOS AEROPORTUARIOS AEROSAN S.A</RznSoc>
+            <GiroEmis>SERVICIOS DE CARGA AEROPORTUARIAS</GiroEmis>
+            <Acteco>630390</Acteco>
+            <DirOrigen>CAPITAN MANUEL AVALOS PRADO # 1860 A.M.B</DirOrigen>
+            <CmnaOrigen>PUDAHUEL</CmnaOrigen>
+            <CiudadOrigen>SANTIAGO</CiudadOrigen>
+          </Emisor>
+          <Receptor>
+            <RUTRecep>77783690-0</RUTRecep>
+            <RznSocRecep>DOLPHIN MEDICAL SPA</RznSocRecep>
+            <GiroRecep>VENTA AL POR MAYOR DE OTROS PRODUCTOS N.</GiroRecep>
+            <DirRecep>CALLAO 2970 OF- 806</DirRecep>
+            <CmnaRecep>LAS CONDES</CmnaRecep>
+            <CiudadRecep>SANTIAGO</CiudadRecep>
+          </Receptor>
+          <Totales>
+            <MntNeto>74780</MntNeto>
+            <TasaIVA>19</TasaIVA>
+            <IVA>14208</IVA>
+            <MntTotal>88988</MntTotal>
+          </Totales>
+        </Encabezado>
+        <Detalle>
+          <NroLinDet>1</NroLinDet>
+          <NmbItem>RETIRO DE MERCANCIAS Nro.Regda: 2168328</NmbItem>
+          <DscItem>Manifiesto: 942146 06/07/2022 Pap.168835^Guia : 47141783^Doc.Salida: 101 278375 06/07/2022^1Bultos 168Kilos TEMPE-^2Día(s) US$1Cif 0Ajuste ^T/C.: US$905,32 PUERTA : 1^Agte.Aduana: 101 DORA ADELSDORFER ORELLANA ^</DscItem>
+          <MontoItem>74780</MontoItem>
+        </Detalle>
+        <TED version="1.0">
+          <DD>
+            <RE>94058000-5</RE>
+            <TD>33</TD>
+            <F>2789270</F>
+            <FE>2022-07-07</FE>
+            <RR>77783690-0</RR>
+            <RSR>DOLPHIN MEDICAL SPA</RSR>
+            <MNT>88988</MNT>
+            <IT1>RETIRO DE MERCANCIAS Nro.Regda: 2168328</IT1>
+            <CAF version="1.0">
+              <DA>
+                <RE>94058000-5</RE>
+                <RS>SERVICIOS AEROPORTUARIOS AEROSAN SA</RS>
+                <TD>33</TD>
+                <RNG>
+                  <D>2766311</D>
+                  <H>2811310</H>
+                </RNG>
+                <FA>2022-03-17</FA>
+                <RSAPK>
+                  <M>sij8oGxa/dcoCztQcMf05QBcqfdrOqG9cfI/0lgLO3FZ6MIY3jDQ0FSc1p7fXK8nbBR7LUugjYHBLWOCfkT13w==</M>
+                  <E>Aw==</E>
+                </RSAPK>
+                <IDK>300</IDK>
+              </DA>
+              <FRMA algoritmo="SHA1withRSA">InQ8m/xyGo0lBxzNFh406yG28D6JEY1jTKgbO7+rqvBOgrBFFWFHZeo65IGTdc9GaKp/I1zETxed0gkr7O4WMQ==</FRMA>
+            </CAF>
+            <TSTED>2022-07-07T09:43:35</TSTED>
+          </DD>
+          <FRMT algoritmo="SHA1withRSA">rOmkUAGT1cc6ga9WizF9nJ54JjCQHYNHhu3SjYamKBK0TVaCDR/x5N8+NIXCAtTxJ5KOyeBIh4qn
+AD/7GUOE+Q==</FRMT>
+        </TED>
+        <TmstFirma>2022-07-07T09:43:35</TmstFirma>
+      </Documento>
+      <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+	<SignedInfo>
+		<CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+		<SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+		<Reference URI="#T33F2789270">
+			<DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+			<DigestValue>OPN7Jd+OemShK4ydRChPJR3zatw=</DigestValue>
+		</Reference>
+	</SignedInfo>
+	<SignatureValue>voKJszYUUuXwGzq7yiu686KnWjHdPi0H01+m2h1XF1z1O4QReTBAq4cfHG53EfucOFBVRFBrtvYo
+FQJWP3w7D4dcwVPKwfc4rYnsmQZw4oHP6tFnDqpUxEWYysxONeY9h1cYYh2QgcD2zxbgdMNFOqmo
+usx4w5EGSHSweuCBu9hdud5bgEb+5BVLpO1Y012PuIAWIkp97irTBVWU/F5uMU2JruDPYS1dRzrW
+qQvFHrawYFniFyzZwmzgY5YVhWKdsOGyrkmqq2IMahDAdXSX9utxTsVHl3c4gfSD+A5CIZmEzYVZ
+MBisdn17XbDVEmdcAqFjBcQIHHSMNM8U3KN16w==</SignatureValue>
+	<KeyInfo>
+		<KeyValue>
+			<RSAKeyValue>
+				<Modulus>15qI/YlBc6zwaqqm9r3azbn7bd+4JXQXXaUhKxkWvAy/dWH9d2yXg7ddCddYyG1Ua8ycropj+cgY
++WLLIvzzhSJlFEF4zPQSyavSW8EYobDsaUPcG+74emMMHPvaQLpv/nO3pBndTO2bY1QmhAH7uC4n
+9Xyd2VbZDqyItY3dDC6ZrOuHnb4eK5HEgSPDMW8a7LSrm0sUw2aZVan0xdU+kJ6YcIS3jUdMnPba
+4aItDf/eWfRTbn/pfwSipSlMGxQJcwnHIIw64uf7hMg0E7LI20LNxR18+OUeCLdQlWOed+pFqpcu
+NuxF0FwsWzSl0g0bbEUfh4ZRNHAOpbk9Xi8rHw==</Modulus>
+				<Exponent>AQAB</Exponent>
+			</RSAKeyValue>
+		</KeyValue>
+		<X509Data>
+			<X509Certificate>MIIGeDCCBWCgAwIBAgIDBdxGMA0GCSqGSIb3DQEBCwUAMIGmMQswCQYDVQQGEwJDTDEYMBYGA1UE
+ChMPQWNlcHRhLmNvbSBTLkEuMUgwRgYDVQQDEz9BY2VwdGEuY29tIEF1dG9yaWRhZCBDZXJ0aWZp
+Y2Fkb3JhIENsYXNlIDIgUGVyc29uYSBOYXR1cmFsIC0gRzQxHjAcBgkqhkiG9w0BCQEWD2luZm9A
+YWNlcHRhLmNvbTETMBEGA1UEBRMKOTY5MTkwNTAtODAeFw0yMTA2MTAxOTM3MjBaFw0yNDA2MTAx
+OTM3MjBaMIGMMQswCQYDVQQGEwJDTDEYMBYGA1UEDBMPUEVSU09OQSBOQVRVUkFMMSUwIwYDVQQD
+ExxKQUlNRSBFRFVBUkRPIEFDRVZFRE8gTVVKSUNBMSgwJgYJKoZIhvcNAQkBFhlzbGl6YW1hY0Bh
+ZXJvc2FuZ3JvdXAuY29tMRIwEAYDVQQFEwk2ODQzNzU3LTEwggEiMA0GCSqGSIb3DQEBAQUAA4IB
+DwAwggEKAoIBAQDXmoj9iUFzrPBqqqb2vdrNuftt37gldBddpSErGRa8DL91Yf13bJeDt10J11jI
+bVRrzJyuimP5yBj5Yssi/POFImUUQXjM9BLJq9JbwRihsOxpQ9wb7vh6Ywwc+9pAum/+c7ekGd1M
+7ZtjVCaEAfu4Lif1fJ3ZVtkOrIi1jd0MLpms64edvh4rkcSBI8MxbxrstKubSxTDZplVqfTF1T6Q
+nphwhLeNR0yc9trhoi0N/95Z9FNuf+l/BKKlKUwbFAlzCccgjDri5/uEyDQTssjbQs3FHXz45R4I
+t1CVY5536kWqly427EXQXCxbNKXSDRtsRR+HhlE0cA6luT1eLysfAgMBAAGjggLFMIICwTAfBgNV
+HSMEGDAWgBRlpas+P8i2UW0Rfl/DCgfmQ6AItjAdBgNVHQ4EFgQU8pm5cIZkGJ8TaxFYeBPe3P9D
+kf8wCwYDVR0PBAQDAgTwMB0GA1UdJQQWMBQGCCsGAQUFBwMCBggrBgEFBQcDBDARBglghkgBhvhC
+AQEEBAMCBaAwgfUGA1UdIASB7TCB6jCB5wYIKwYBBAG1awIwgdowMQYIKwYBBQUHAgEWJWh0dHBz
+Oi8vYWNnNC5hY2VwdGEuY29tL0NQUy1BY2VwdGFjb20wgaQGCCsGAQUFBwICMIGXMBYWD0FjZXB0
+YS5jb20gUy5BLjADAgEJGn1FbCB0aXR1bGFyIGhhIHNpZG8gdmFsaWRhZG8gZW4gZm9ybWEgb25s
+aW5lLCBxdWVkYW5kbyBoYWJpbGl0YWRvIGVsIENlcnRpZmljYWRvIHBhcmEgdXNvIHRyaWJ1dGFy
+aW8sIHBhZ29zLCBjb21lcmNpbyB5IG90cm9zLjBaBgNVHRIEUzBRoBgGCCsGAQQBwQECoAwWCjk2
+OTE5MDUwLTigJAYIKwYBBQUHCAOgGDAWDAo5NjkxOTA1MC04BggrBgEEAcEBAoEPaW5mb0BhY2Vw
+dGEuY29tMGIGA1UdEQRbMFmgFwYIKwYBBAHBAQGgCxYJNjg0Mzc1Ny0xoCMGCCsGAQUFBwgDoBcw
+FQwJNjg0Mzc1Ny0xBggrBgEEAcEBAoEZc2xpemFtYWNAYWVyb3Nhbmdyb3VwLmNvbTBHBggrBgEF
+BQcBAQQ7MDkwNwYIKwYBBQUHMAGGK2h0dHBzOi8vYWNnNC5hY2VwdGEuY29tL2FjZzQvb2NzcC9D
+bGFzZTItRzQwPwYDVR0fBDgwNjA0oDKgMIYuaHR0cHM6Ly9hY2c0LmFjZXB0YS5jb20vYWNnNC9j
+cmwvQ2xhc2UyLUc0LmNybDANBgkqhkiG9w0BAQsFAAOCAQEAqPU5rgw26nbkn2qFsK3ezIahhYAN
+u0N/+B9XU7TETkKv4x9r3KuIMFhqCt3AFGaTo9+URXcZu83LSolv3Dj0nDOOvIFEKPQ297rJUcGP
+S80bvWekB/KcYLJL9eeIZDBR4EpD1OjKwJu5vFeAyZ1/ZgyyNKv+ijLSyGCL4xlBoziNcpaiGDV6
+yVPtCxIx4/37XKdb3tQpTGmdApaS2McP+5AerE5fSXIja1qjWFacyi+hyFY7uVaZny/3JvUYD0Qu
+PPE35uJHbgd7Uyf/nF8WUFBj//OB2AEX+PEbPLvvn2bOX4vqDy0y1XBHlzgki7URMtv2LNgNs8G7
+1q+92qcDqw==</X509Certificate>
+		</X509Data>
+	</KeyInfo>
+</Signature>
+    </DTE></SetDTE>
+</EnvioDTE>

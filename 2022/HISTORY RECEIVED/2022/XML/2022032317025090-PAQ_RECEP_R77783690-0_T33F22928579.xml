@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<EnvioDTE version="1.0" xsi:schemaLocation="http://www.sii.cl/SiiDte EnvioDTE_v10.xsd" xmlns="http://www.sii.cl/SiiDte" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<SetDTE ID="SetDoc">
+<Caratula version="1.0">
+<RutEmisor>97006000-6</RutEmisor>
+<RutEnvia>9456751-3</RutEnvia>
+<RutReceptor>77783690-0</RutReceptor>
+<FchResol>2005-04-29</FchResol>
+<NroResol>43</NroResol>
+<TmstFirmaEnv>2022-03-23T10:23:01</TmstFirmaEnv>
+<SubTotDTE>
+<TpoDTE>33</TpoDTE>
+<NroDTE>1</NroDTE>
+</SubTotDTE>
+</Caratula>
+<DTE version="1.0">
+  <Documento ID="F22928579T33">
+    <Encabezado>
+      <IdDoc>
+        <TipoDTE>33</TipoDTE>
+        <Folio>22928579</Folio>
+        <FchEmis>2022-03-22</FchEmis>
+       <FmaPago>1</FmaPago>
+   </IdDoc>
+      <Emisor>
+        <RUTEmisor>97006000-6</RUTEmisor>
+        <RznSoc>BANCO DE CREDITO E INVERSIONES</RznSoc>
+        <GiroEmis>BANCO COMERCIAL</GiroEmis>
+        <Acteco>81011</Acteco>
+        <Sucursal>LA CISTERNA</Sucursal>
+        <CdgSIISucur>9331727</CdgSIISucur>
+        <DirOrigen>AV. J.M. CARRERA 8445 SANTIAGO</DirOrigen>
+        <CmnaOrigen>LA CISTERNA</CmnaOrigen>
+      </Emisor>
+      <Receptor>
+        <RUTRecep>77783690-0</RUTRecep>
+        <RznSocRecep>DOLPHIN MEDICAL SPA</RznSocRecep>
+        <GiroRecep>VTA. X MYR. NO ESPECIALIZADA</GiroRecep>
+        <DirRecep>CALLAO 2970 OF 806</DirRecep>
+        <CmnaRecep>LAS CONDES</CmnaRecep>
+        <CiudadRecep>SANTIAGO</CiudadRecep>
+      </Receptor>
+      <Totales>
+        <MntNeto>1598</MntNeto>
+        <TasaIVA>19.0</TasaIVA>
+        <IVA>304</IVA>
+        <MntTotal>1902</MntTotal>
+        <MontoNF>0</MontoNF>
+        <SaldoAnterior>0</SaldoAnterior>
+        <VlrPagar>0</VlrPagar>
+      </Totales>
+    </Encabezado>
+    <Detalle>
+      <NroLinDet>1</NroLinDet>
+      <NmbItem>COMISION TARJETA VISA</NmbItem>
+      <MontoItem>1598</MontoItem>
+    </Detalle>
+    <TED version="1.0">
+      <DD>
+        <RE>97006000-6</RE>
+        <TD>33</TD>
+        <F>22928579</F>
+        <FE>2022-03-22</FE>
+        <RR>77783690-0</RR>
+        <RSR>DOLPHIN MEDICAL SPA</RSR>
+        <MNT>1902</MNT>
+        <IT1>COMISION TARJETA VISA</IT1>
+        <CAF version="1.0">
+          <DA>
+            <RE>97006000-6</RE>
+            <RS>BANCO DE CREDITO E INVERSIONES</RS>
+            <TD>33</TD>
+            <RNG>
+              <D>22422996</D>
+              <H>23002995</H>
+            </RNG>
+            <FA>2021-11-08</FA>
+            <RSAPK>
+              <M>vjIh3NlSiep7fAzJJNszWThLb5h41Nxv18UVBy71Nn4NwDvCILW23tGu7HdPVZxK5JwfkU95XOrlua7gyUDmow==</M>
+              <E>Aw==</E>
+            </RSAPK>
+            <IDK>300</IDK>
+          </DA>
+          <FRMA algoritmo="SHA1withRSA">M2L+y7/oUFVGlZgHCQTspbQx/9s89ZUR5//Xp4ncSXtFQlOSLyUeJMlVRRIQ+1aw2+uZT6fv5IDHjFjbSJiWjw==</FRMA>
+        </CAF>
+        <TSTED>2022-03-22T23:59:00</TSTED>
+      </DD>
+      <FRMT algoritmo="SHA1withRSA">dm/xPW8iWCNjynxkvhuB+4iiugwfbOPqTPEFPElFrSoBa0w4wUSYvG2QcdxShTbHq5K4My+tjo9KPrRqUCfjKg==</FRMT>
+    </TED>
+    <TmstFirma>2022-03-22T23:59:00</TmstFirma>
+  </Documento>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI="#F22928579T33"><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>ETfolmDzPZU/1FL8sdcQyUTmR7I=</DigestValue></Reference></SignedInfo><SignatureValue>TJaJk24w4A1g0fCA7J4wvVUBE2SDKlb/dBTdaY3hi7aD7Elh9bEHT7KveKwqh2FysUr9Z79ZN13IkTyI5tKrQVIapwr3BBH9Tea9r0b5ZZTsRCDbuvkNIE51Xqc/Keg4yQfWyHJLL5oLF3gFxjbv37qtF+ogDHKE7SISlqsKFsY=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>ufClNfeG8Ps8CvVDeswxHc16SKPBRSc9VyfSXxNlfcNC1uHLLyLGlWD3Zh4aNRrPOyZKMMRE6Vh72Xdxr2Ks/Vqaf4goU183K50CdQwzx8RyajXTwg6hdhnbnDRJBAbuPP2ySp2P7eK+mcPL2O7kdPZS7UfeVjihw1tM/N/e1lk=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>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</X509Certificate></X509Data></KeyInfo></Signature></DTE>
+
+</SetDTE><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" /><Reference URI="#SetDoc"><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><DigestValue>58Tk3Ab+F6cvwn8SNwqMWVJgAdM=</DigestValue></Reference></SignedInfo><SignatureValue>XvMtn2FustbBb9GFBEEgPTRYVGRWAhBoRnswwfqkbSmpZ++x9IEC6wtrdTfypJrsaQl6atmkROr9pCBQSw/xixwuEErXIBNOZ4YhJJMFTmMDT9RMKS3n52G81Ewm2xWI2YLGjakvi20ThQpPYPDWZhoDQENdSNEZVACigd/wkk8=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>ufClNfeG8Ps8CvVDeswxHc16SKPBRSc9VyfSXxNlfcNC1uHLLyLGlWD3Zh4aNRrPOyZKMMRE6Vh72Xdxr2Ks/Vqaf4goU183K50CdQwzx8RyajXTwg6hdhnbnDRJBAbuPP2ySp2P7eK+mcPL2O7kdPZS7UfeVjihw1tM/N/e1lk=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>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</X509Certificate></X509Data></KeyInfo></Signature></EnvioDTE>
